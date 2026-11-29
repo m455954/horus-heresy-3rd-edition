@@ -10,6 +10,44 @@
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [{"name": "Special Rules", "id": "0a98-8ac6-661c-817b", "targetId": "106b-693b-99f2-00c3", "type": "catalogue"}],
+    "sharedProfiles": [
+      {
+        "name": "Bolter (Primary)",
+        "id": "5aa0-dda1-1e3a-3479",
+        "hidden": false,
+        "page": "339",
+        "publicationId": "b905-0414-1057-bb34",
+        "typeId": "c591-09ed-3e6f-eb2b",
+        "typeName": "Ranged Weapon",
+        "characteristics": [
+          {"name": "R", "$text": "24", "typeId": "cdb0-8654-6840-1037"},
+          {"name": "FP", "$text": "2", "typeId": "5037-1f27-1790-e355"},
+          {"name": "RS", "$text": "4", "typeId": "b9da-ee13-79f9-fa63"},
+          {"name": "AP", "$text": "5", "typeId": "7a23-0248-2b94-5951"},
+          {"name": "D", "$text": "1", "typeId": "88c3-1ca5-7dc1-f291"},
+          {"name": "Special Rules", "$text": "Combi", "typeId": "5aad-137a-8ee2-63fd"},
+          {"name": "Traits", "$text": "Bolt", "typeId": "1247-79d2-6cc1-8a03"}
+        ]
+      },
+      {
+        "name": "Particle shredder",
+        "id": "2a46-f113-88c3-d2e6",
+        "hidden": false,
+        "page": "343",
+        "publicationId": "b905-0414-1057-bb34",
+        "typeId": "c591-09ed-3e6f-eb2b",
+        "typeName": "Ranged Weapon",
+        "characteristics": [
+          {"name": "R", "$text": "Template", "typeId": "cdb0-8654-6840-1037"},
+          {"name": "FP", "$text": "1", "typeId": "5037-1f27-1790-e355"},
+          {"name": "RS", "$text": "6", "typeId": "b9da-ee13-79f9-fa63"},
+          {"name": "AP", "$text": "3", "typeId": "7a23-0248-2b94-5951"},
+          {"name": "D", "$text": "1", "typeId": "88c3-1ca5-7dc1-f291"},
+          {"name": "Special Rules", "$text": "Template, Breaching (6+), Overload (1)", "typeId": "5aad-137a-8ee2-63fd"},
+          {"name": "Traits", "$text": "Assault, Particle", "typeId": "1247-79d2-6cc1-8a03"}
+        ]
+      }
+    ],
     "sharedSelectionEntries": [
       {
         "name": "Bolt pistol",
@@ -23,7 +61,7 @@
             "name": "Bolt pistol",
             "id": "8942-0add-2a97-19f2",
             "hidden": false,
-            "page": "320",
+            "page": "339",
             "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
@@ -50,6 +88,8 @@
             "name": "Saturnine disruption fist",
             "id": "ac11-12db-d413-2ae4",
             "hidden": false,
+            "page": "347",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -87,6 +127,8 @@
             "name": "Disintegrator pistol",
             "id": "e478-ec04-af68-0b20",
             "hidden": false,
+            "page": "340",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -123,6 +165,8 @@
             "name": "Disintegrator rifle",
             "id": "7c5f-8070-e491-8712",
             "hidden": false,
+            "page": "340",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -168,6 +212,8 @@
             "name": "Heavy disintegrator",
             "id": "8bba-189e-4806-f7e1",
             "hidden": false,
+            "page": "340",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -204,6 +250,8 @@
             "name": "Disintegrator blaster",
             "id": "e329-2f62-d6f4-714c",
             "hidden": false,
+            "page": "340",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -229,7 +277,7 @@
             "name": "Bolter",
             "id": "1ec7-f2ae-0123-5766",
             "hidden": false,
-            "page": "320",
+            "page": "339",
             "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
@@ -286,7 +334,7 @@
             "name": "Plasma pistol (Sustained)",
             "id": "d37a-cbef-57b7-ce14",
             "hidden": false,
-            "page": "325",
+            "page": "344",
             "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
@@ -304,7 +352,7 @@
             "name": "Plasma pistol (Maximal)",
             "id": "8da8-cce8-1320-2454",
             "hidden": false,
-            "page": "325",
+            "page": "344",
             "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
@@ -378,6 +426,8 @@
             "name": "Plasma bombard (Sustained)",
             "id": "eb89-a498-0824-0d29",
             "hidden": false,
+            "page": "344",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -394,6 +444,8 @@
             "name": "Plasma bombard (Maximal)",
             "id": "2bf9-2214-2116-606d",
             "hidden": false,
+            "page": "344",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -430,6 +482,8 @@
             "name": "Saturnine concussion hammer",
             "id": "74f9-de9d-8866-1483",
             "hidden": false,
+            "page": "347",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -466,6 +520,8 @@
             "name": "Saturnine war axe",
             "id": "0ef2-782e-37a7-6d5b",
             "hidden": false,
+            "page": "347",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -521,6 +577,8 @@
             "id": "d47c-d15b-2d77-6114",
             "hidden": false,
             "noindex": false,
+            "page": "344",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -537,6 +595,8 @@
             "name": "Plasma blaster (Maximal)",
             "id": "8304-ac6e-85f9-8199",
             "hidden": false,
+            "page": "344",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -609,6 +669,8 @@
             "name": "Heavy plasma bombard (Sustained)",
             "id": "6313-e65b-a8d2-0db6",
             "hidden": false,
+            "page": "344",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -625,6 +687,8 @@
             "name": "Heavy plasma bombard (Maximal)",
             "id": "2e67-cf72-3a35-f741",
             "hidden": false,
+            "page": "344",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -661,6 +725,8 @@
             "name": "Disintegrator cannon",
             "id": "8f36-b387-6e22-5748",
             "hidden": false,
+            "page": "340",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -698,6 +764,8 @@
             "name": "Photonic incinerator",
             "id": "7005-02dd-acc9-7584",
             "hidden": false,
+            "page": "341",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -734,8 +802,8 @@
             "name": "Power sword",
             "id": "b4c9-1636-e1a3-7033",
             "hidden": false,
-            "page": 57,
-            "publicationId": "a5ca-d2f8-fa5a-c120",
+            "page": "347",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -772,8 +840,8 @@
             "name": "Power axe",
             "id": "72e7-3f12-3b44-206b",
             "hidden": false,
-            "page": 57,
-            "publicationId": "a5ca-d2f8-fa5a-c120",
+            "page": "347",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -799,7 +867,7 @@
             "name": "Power fist",
             "id": "1ac2-7865-9237-8752",
             "hidden": false,
-            "page": "328",
+            "page": "347",
             "publicationId": "b905-0414-1057-bb34",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
@@ -837,8 +905,8 @@
             "name": "Meltagun",
             "id": "aeb8-603b-e47e-a1ac",
             "hidden": false,
-            "page": 53,
-            "publicationId": "a5ca-d2f8-fa5a-c120",
+            "page": "342",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -876,8 +944,8 @@
             "name": "Lascannon",
             "id": "373a-45f3-143c-a89a",
             "hidden": false,
-            "page": 52,
-            "publicationId": "a5ca-d2f8-fa5a-c120",
+            "page": "341",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -914,8 +982,8 @@
             "name": "Heavy bolter",
             "id": "48a1-da66-0ca7-1610",
             "hidden": false,
-            "page": 52,
-            "publicationId": "a5ca-d2f8-fa5a-c120",
+            "page": "339",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -941,6 +1009,8 @@
             "name": "Basic close combat weapon",
             "id": "a935-f18c-bd50-13f8",
             "hidden": false,
+            "page": "264",
+            "publicationId": "7d63-5df4-c656-52de",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -986,8 +1056,8 @@
             "name": "Charnabal sabre",
             "id": "bf3b-b74a-06fe-8796",
             "hidden": false,
-            "page": 56,
-            "publicationId": "a5ca-d2f8-fa5a-c120",
+            "page": "346",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -1008,6 +1078,20 @@
         "hidden": false,
         "import": true,
         "type": "upgrade",
+        "entryLinks": [
+          {
+            "name": "Saturnine disruption fist",
+            "id": "53f1-a531-2c9f-fab1",
+            "hidden": false,
+            "import": true,
+            "targetId": "487c-7be9-48db-e02a",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "98f6-0605-c840-7372", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "8467-9759-e26c-c66a", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ]
+          }
+        ],
         "infoLinks": [
           {
             "name": "Overload (X)",
@@ -1027,41 +1111,8 @@
             "targetId": "b094-0b64-eb57-aed6",
             "type": "rule",
             "modifiers": [{"field": "name", "type": "set", "value": "Breaching (6+) (Sustained)"}]
-          }
-        ],
-        "profiles": [
-          {
-            "name": "Saturnine disruption fist",
-            "id": "7ef6-4745-e038-c93c",
-            "hidden": false,
-            "typeId": "3587-6dcd-005c-c263",
-            "typeName": "Melee Weapon",
-            "characteristics": [
-              {"name": "IM", "$text": "-2", "typeId": "6eec-4093-f946-1014"},
-              {"name": "AM", "$text": "A", "typeId": "03d0-6094-84f0-e27e"},
-              {"name": "SM", "$text": "+2", "typeId": "4505-de6f-d4ae-6280"},
-              {"name": "AP", "$text": "2", "typeId": "a014-126b-3b7b-27e8"},
-              {"name": "D", "$text": "3", "typeId": "6a9d-4feb-065a-33e7"},
-              {"name": "Special Rules", "$text": "-", "typeId": "ebe0-7b28-b40c-694e"},
-              {"name": "Traits", "$text": "Power", "typeId": "76e3-c188-bc65-3467"}
-            ]
           },
-          {
-            "name": "Particle shredder",
-            "id": "7c24-2240-61c9-3d03",
-            "hidden": false,
-            "typeId": "c591-09ed-3e6f-eb2b",
-            "typeName": "Ranged Weapon",
-            "characteristics": [
-              {"name": "R", "$text": "Template", "typeId": "cdb0-8654-6840-1037"},
-              {"name": "FP", "$text": "1", "typeId": "5037-1f27-1790-e355"},
-              {"name": "RS", "$text": "6", "typeId": "b9da-ee13-79f9-fa63"},
-              {"name": "AP", "$text": "3", "typeId": "7a23-0248-2b94-5951"},
-              {"name": "D", "$text": "1", "typeId": "88c3-1ca5-7dc1-f291"},
-              {"name": "Special Rules", "$text": "Template, Breaching (6+), Overload (1)", "typeId": "5aad-137a-8ee2-63fd"},
-              {"name": "Traits", "$text": "Assault, Particle", "typeId": "1247-79d2-6cc1-8a03"}
-            ]
-          }
+          {"name": "Particle shredder", "id": "c932-6599-0cab-4b5c", "hidden": false, "targetId": "2a46-f113-88c3-d2e6", "type": "profile"}
         ]
       },
       {
@@ -1086,6 +1137,8 @@
             "name": "Twin heavy disintegrator",
             "id": "4c6d-5dfd-e6c9-5123",
             "hidden": false,
+            "page": "340",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -1131,6 +1184,8 @@
             "name": "Inversion beamer (Short)",
             "id": "7d8d-fa8c-e5a4-ac78",
             "hidden": false,
+            "page": "340",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -1147,6 +1202,8 @@
             "name": "Inversion beamer (Long)",
             "id": "e298-ee5f-9d1b-c10c",
             "hidden": false,
+            "page": "340",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -1219,6 +1276,8 @@
             "name": "Graviton pulveriser",
             "id": "7687-6f66-0a10-c799",
             "hidden": false,
+            "page": "340",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -1265,6 +1324,8 @@
             "name": "Concussive resonator",
             "id": "d6d2-0507-bbeb-4dee",
             "hidden": false,
+            "page": "345",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -1311,6 +1372,8 @@
             "name": "Heavy particle shredder",
             "id": "c023-f7f5-d1e8-f92e",
             "hidden": false,
+            "page": "343",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -1374,8 +1437,8 @@
             "name": "Demolisher cannon",
             "id": "3295-4d54-ff6a-3e22",
             "hidden": false,
-            "page": 50,
-            "publicationId": "a5ca-d2f8-fa5a-c120",
+            "page": "337",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -1439,6 +1502,8 @@
             "name": "Morbus bombard (HE shell)",
             "id": "2c15-a95a-80ad-e9d6",
             "hidden": false,
+            "page": "337",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -1512,6 +1577,8 @@
             "id": "6736-dfe4-8b9e-662b",
             "hidden": false,
             "noindex": false,
+            "page": "337",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -1528,6 +1595,8 @@
             "name": "Quad launcher (Shatter)",
             "id": "6d70-74f2-afd2-66ca",
             "hidden": false,
+            "page": "337",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -1591,6 +1660,8 @@
             "name": "Dreadhammer siege cannon",
             "id": "6518-af47-b900-9730",
             "hidden": false,
+            "page": "337",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -1628,6 +1699,8 @@
             "name": "Archeotech pistol",
             "id": "31d2-22ec-4d6b-2940",
             "hidden": false,
+            "page": "337",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -1673,6 +1746,8 @@
             "name": "Conversion beam cannon (Long)",
             "id": "6acc-3d5a-021c-d006",
             "hidden": false,
+            "page": "340",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -1689,6 +1764,8 @@
             "name": "Conversion beam cannon (Short)",
             "id": "f451-eb52-b2ed-cbef",
             "hidden": false,
+            "page": "340",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -1705,6 +1782,8 @@
             "name": "Conversion beam cannon (Medium)",
             "id": "faed-1e0c-c039-7df5",
             "hidden": false,
+            "page": "340",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -1750,6 +1829,8 @@
             "name": "Heavy conversion beam cannon (Short)",
             "id": "1b2a-63ff-58d7-0a99",
             "hidden": false,
+            "page": "340",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -1766,6 +1847,8 @@
             "name": "Heavy conversion beam cannon (Medium)",
             "id": "af36-4c71-f72c-fee8",
             "hidden": false,
+            "page": "340",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -1782,6 +1865,8 @@
             "name": "Heavy conversion beam cannon (Long)",
             "id": "2e59-2818-48cb-9067",
             "hidden": false,
+            "page": "340",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -1845,6 +1930,8 @@
             "name": "Graviton gun",
             "id": "5741-c876-7b3d-46d4",
             "hidden": false,
+            "page": "340",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -1917,6 +2004,8 @@
             "name": "Graviton cannon",
             "id": "5548-e28e-8ffe-ce10",
             "hidden": false,
+            "page": "340",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -1998,6 +2087,8 @@
             "name": "Graviton-charge cannon",
             "id": "4eab-78c8-db78-2e27",
             "hidden": false,
+            "page": "340",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -2070,6 +2161,8 @@
             "name": "Grav-flux bombard",
             "id": "ff13-bc66-18b3-ff1f",
             "hidden": false,
+            "page": "340",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -2107,8 +2200,8 @@
             "name": "Flamer",
             "id": "029d-540b-90d7-f8e6",
             "hidden": false,
-            "page": 52,
-            "publicationId": "a5ca-d2f8-fa5a-c120",
+            "page": "341",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -2146,8 +2239,8 @@
             "name": "Heavy flamer",
             "id": "3603-ea72-5ea2-1a79",
             "hidden": false,
-            "page": 52,
-            "publicationId": "a5ca-d2f8-fa5a-c120",
+            "page": "341",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -2177,6 +2270,8 @@
             "name": "Hand Flamer",
             "id": "6c82-0dd5-e850-83dd",
             "hidden": false,
+            "page": "341",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -2214,8 +2309,8 @@
             "name": "Twin heavy flamer",
             "id": "61f7-f701-e7a9-d2ee",
             "hidden": false,
-            "page": 52,
-            "publicationId": "a5ca-d2f8-fa5a-c120",
+            "page": "341",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -2253,6 +2348,8 @@
             "name": "Flamestorm cannon",
             "id": "11bb-5792-301a-99f5",
             "hidden": false,
+            "page": "341",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -2290,8 +2387,8 @@
             "name": "Twin lascannon",
             "id": "c251-0454-3dae-7012",
             "hidden": false,
-            "page": 52,
-            "publicationId": "a5ca-d2f8-fa5a-c120",
+            "page": "341",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -2318,6 +2415,8 @@
             "name": "Lascannon array",
             "id": "8e2a-4b24-4ddb-5098",
             "hidden": false,
+            "page": "341",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -2356,6 +2455,8 @@
             "name": "Arachnus heavy lascannon battery",
             "id": "1a32-bb9a-40c9-9a8d",
             "hidden": false,
+            "page": "341",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -2393,8 +2494,8 @@
             "name": "Laser destroyer",
             "id": "34e6-782c-c3e0-5ac6",
             "hidden": false,
-            "page": 52,
-            "publicationId": "a5ca-d2f8-fa5a-c120",
+            "page": "341",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -2432,6 +2533,8 @@
             "name": "Magna laser destroyer",
             "id": "bc10-38a3-9c83-ea2a",
             "hidden": false,
+            "page": "341",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -2487,6 +2590,8 @@
             "name": "Neutron laser battery",
             "id": "31b8-7f01-c65f-aa17",
             "hidden": false,
+            "page": "341",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -2533,6 +2638,8 @@
             "name": "Neutron blaster",
             "id": "49ec-91e9-077d-ec26",
             "hidden": false,
+            "page": "341",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -2579,6 +2686,8 @@
             "name": "Neutron beam laser",
             "id": "d638-3bf9-3d65-128a",
             "hidden": false,
+            "page": "341",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -2625,6 +2734,8 @@
             "name": "Neutron wave cannon",
             "id": "2cda-2d06-f611-75cb",
             "hidden": false,
+            "page": "341",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -2662,6 +2773,8 @@
             "name": "Turbo-laser destructor",
             "id": "c2a4-9bf2-86e8-42e2",
             "hidden": false,
+            "page": "341",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -2707,8 +2820,8 @@
             "name": "Multi-melta",
             "id": "191c-70af-fe38-3a69",
             "hidden": false,
-            "page": 53,
-            "publicationId": "a5ca-d2f8-fa5a-c120",
+            "page": "342",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -2754,6 +2867,8 @@
             "name": "Twin multi-melta",
             "id": "a3e0-ec4d-a902-8e99",
             "hidden": false,
+            "page": "342",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -2799,6 +2914,8 @@
             "name": "Gravis melta cannon",
             "id": "376b-2930-58af-0391",
             "hidden": false,
+            "page": "342",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -2844,6 +2961,8 @@
             "name": "Magna-melta cannon",
             "id": "7d44-cd0d-23c0-40a0",
             "hidden": false,
+            "page": "342",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -2889,6 +3008,8 @@
             "name": "Cyclonic melta lance",
             "id": "a37c-6e8a-e737-7953",
             "hidden": false,
+            "page": "342",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -2943,6 +3064,8 @@
             "name": "Siege-melta array",
             "id": "74b9-3ebd-958d-abed",
             "hidden": false,
+            "page": "342",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -2997,6 +3120,8 @@
             "name": "Melta cutters",
             "id": "77cf-2b64-4833-081d",
             "hidden": false,
+            "page": "342",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -3042,6 +3167,8 @@
             "name": "Melta blast-gun",
             "id": "af4b-a933-9aba-4ff8",
             "hidden": false,
+            "page": "342",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -3087,6 +3214,8 @@
             "name": "Sentry melta array",
             "id": "1b81-fe68-bc42-d5f6",
             "hidden": false,
+            "page": "342",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -3150,6 +3279,8 @@
             "name": "Missile launcher (Flak)",
             "id": "765d-0e67-bbe3-2056",
             "hidden": false,
+            "page": "342",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -3166,6 +3297,8 @@
             "name": "Missile launcher (Krak)",
             "id": "8284-4ac4-dc47-e512",
             "hidden": false,
+            "page": "342",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -3182,6 +3315,8 @@
             "name": "Missile launcher (Frag)",
             "id": "41fe-02a3-6781-78b5",
             "hidden": false,
+            "page": "342",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -3218,6 +3353,8 @@
             "name": "Vengeance launcher",
             "id": "3b99-3cf7-6b5b-799e",
             "hidden": false,
+            "page": "342",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -3263,6 +3400,8 @@
             "name": "Havoc launcher",
             "id": "5a25-b8fa-5ae7-4e6b",
             "hidden": false,
+            "page": "342",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -3300,8 +3439,8 @@
             "name": "Hunter-killer missile",
             "id": "97cf-fa1d-7974-9a96",
             "hidden": false,
-            "page": 53,
-            "publicationId": "a5ca-d2f8-fa5a-c120",
+            "page": "342",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -3339,8 +3478,8 @@
             "name": "Hellstrike missile",
             "id": "1cb6-c00f-5798-529e",
             "hidden": false,
-            "page": 53,
-            "publicationId": "a5ca-d2f8-fa5a-c120",
+            "page": "342",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -3377,6 +3516,8 @@
             "name": "Deathstorm missile launcher",
             "id": "3771-a309-f36d-4832",
             "hidden": false,
+            "page": "342",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -3413,6 +3554,8 @@
             "name": "Kharybdis missile launcher",
             "id": "be59-5f8e-9279-131d",
             "hidden": false,
+            "page": "342",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -3438,6 +3581,8 @@
             "name": "Rotary missile launcher",
             "id": "eb39-df19-3502-72d9",
             "hidden": false,
+            "page": "342",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -3483,6 +3628,8 @@
             "name": "Sabre missile",
             "id": "383f-5b6a-b5dd-274b",
             "hidden": false,
+            "page": "342",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -3520,6 +3667,8 @@
             "name": "Tempest rocket",
             "id": "6e6a-27de-85f4-696b",
             "hidden": false,
+            "page": "342",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -3574,6 +3723,8 @@
             "name": "Aiolos missile launcher",
             "id": "fdb5-a741-1c8c-58f9",
             "hidden": false,
+            "page": "342",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -3612,6 +3763,8 @@
             "name": "Boreas air defence missile",
             "id": "d978-410e-d5a0-cf65",
             "hidden": false,
+            "page": "342",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -3666,6 +3819,8 @@
             "name": "Spicula rocket system",
             "id": "db95-7bf8-efbe-ba3f",
             "hidden": false,
+            "page": "342",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -3747,6 +3902,8 @@
             "name": "Arcus missile launcher (Arcus)",
             "id": "b1d2-88ec-82c5-ef0e",
             "hidden": false,
+            "page": "342",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -3763,6 +3920,8 @@
             "name": "Arcus missile launcher (Skyspear)",
             "id": "183f-6800-0044-f084",
             "hidden": false,
+            "page": "342",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -3779,6 +3938,8 @@
             "name": "Arcus missile launcher (Pyrax)",
             "id": "a9e0-5eab-bf03-e80d",
             "hidden": false,
+            "page": "342",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -3795,6 +3956,8 @@
             "name": "Arcus missile launcher (Neutron-flux)",
             "id": "4d49-7ebc-6e8e-5f52",
             "hidden": false,
+            "page": "342",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -3858,6 +4021,8 @@
             "name": "Cyclone missile launcher (Flak)",
             "id": "84ec-8dda-00e4-d8ce",
             "hidden": false,
+            "page": "342",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -3874,6 +4039,8 @@
             "name": "Cyclone missile launcher (Krak)",
             "id": "2430-a221-4ddb-5f73",
             "hidden": false,
+            "page": "342",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -3890,6 +4057,8 @@
             "name": "Cyclone missile launcher (Frag)",
             "id": "035f-1332-ea96-7b08",
             "hidden": false,
+            "page": "342",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -3953,6 +4122,8 @@
             "name": "Scorpius missile launcher",
             "id": "4169-dc2f-fbbd-b42c",
             "hidden": false,
+            "page": "342",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -3982,6 +4153,8 @@
             "name": "Hyperios missile launcher",
             "id": "77fc-3740-1d19-3600",
             "hidden": false,
+            "page": "342",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -4036,6 +4209,8 @@
             "name": "Orias frag missile",
             "id": "e6b3-1249-056e-ec42",
             "hidden": false,
+            "page": "342",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -4072,6 +4247,8 @@
             "name": "Astartes shotgun",
             "id": "dfbf-203f-9d62-ff11",
             "hidden": false,
+            "page": "338",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -4117,8 +4294,8 @@
             "name": "Rotor cannon",
             "id": "7d63-ed78-b429-9601",
             "hidden": false,
-            "page": 51,
-            "publicationId": "a5ca-d2f8-fa5a-c120",
+            "page": "338",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -4164,8 +4341,8 @@
             "name": "Autocannon",
             "id": "6116-80b6-a76e-7f1e",
             "hidden": false,
-            "page": 51,
-            "publicationId": "a5ca-d2f8-fa5a-c120",
+            "page": "338",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -4211,6 +4388,8 @@
             "name": "Reaper autocannon",
             "id": "d4ee-49c9-79e7-f21d",
             "hidden": false,
+            "page": "338",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -4256,6 +4435,8 @@
             "name": "Kheres assault cannon",
             "id": "46c9-7d60-dcbe-729b",
             "hidden": false,
+            "page": "338",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -4301,8 +4482,8 @@
             "name": "Gravis autocannon",
             "id": "1669-67d2-6862-cfb1",
             "hidden": false,
-            "page": 51,
-            "publicationId": "a5ca-d2f8-fa5a-c120",
+            "page": "338",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -4348,6 +4529,8 @@
             "name": "Gravis autocannon battery",
             "id": "d792-b428-e41c-913c",
             "hidden": false,
+            "page": "338",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -4393,6 +4576,8 @@
             "name": "Predator cannon",
             "id": "84e4-8cc0-d782-4248",
             "hidden": false,
+            "page": "338",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -4438,6 +4623,8 @@
             "name": "Punisher rotary cannon",
             "id": "cbd7-889c-7c0c-bb9e",
             "hidden": false,
+            "page": "338",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -4476,6 +4663,8 @@
             "name": "Twin accelerator autocannon",
             "id": "7dd0-7d2c-351f-29d4",
             "hidden": false,
+            "page": "338",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -4514,6 +4703,8 @@
             "name": "Quad accelerator autocannon",
             "id": "62d9-cfc4-f69c-8403",
             "hidden": false,
+            "page": "338",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -4577,6 +4768,8 @@
             "name": "Fellblade accelerator cannon (HE shell)",
             "id": "81f0-7038-b67a-edec",
             "hidden": false,
+            "page": "338",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -4593,6 +4786,8 @@
             "name": "Fellblade accelerator cannon (AE shell)",
             "id": "7611-780c-eee3-e2cf",
             "hidden": false,
+            "page": "338",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -4622,6 +4817,8 @@
             "name": "Skyreaper battery",
             "id": "45b0-a429-f351-b446",
             "hidden": false,
+            "page": "338",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -4660,6 +4857,8 @@
             "name": "Anvillus autocannon battery",
             "id": "e0f8-c4cd-a2a3-a999",
             "hidden": false,
+            "page": "338",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -4696,6 +4895,8 @@
             "name": "Anvillus snub autocannon",
             "id": "75b8-0393-35b7-ae67",
             "hidden": false,
+            "page": "338",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -4741,6 +4942,8 @@
             "name": "Leviathan storm cannon",
             "id": "518f-5662-77cd-8077",
             "hidden": false,
+            "page": "338",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -4813,6 +5016,8 @@
             "name": "Kratos battle cannon (HE shells)",
             "id": "b93a-74a9-a061-bf00",
             "hidden": false,
+            "page": "338",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -4829,6 +5034,8 @@
             "name": "Kratos battle cannon (AP shells)",
             "id": "db56-e4e2-3c99-7cdd",
             "hidden": false,
+            "page": "338",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -4862,6 +5069,8 @@
                 "name": "Kratos battle cannon (Flashburn shells)",
                 "id": "33c4-daec-f344-e049",
                 "hidden": false,
+                "page": "338",
+                "publicationId": "b905-0414-1057-bb34",
                 "typeId": "c591-09ed-3e6f-eb2b",
                 "typeName": "Ranged Weapon",
                 "characteristics": [
@@ -4889,6 +5098,8 @@
             "name": "Twin bolter",
             "id": "f00d-f9cd-adfb-34bd",
             "hidden": false,
+            "page": "339",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -4914,8 +5125,8 @@
             "name": "Combi-bolter",
             "id": "eb55-e6b1-eec1-301f",
             "hidden": false,
-            "page": 52,
-            "publicationId": "a5ca-d2f8-fa5a-c120",
+            "page": "339",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -4953,6 +5164,8 @@
             "name": "Kraken bolter",
             "id": "3087-41c3-8c3e-15dd",
             "hidden": false,
+            "page": "339",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -5016,6 +5229,8 @@
             "name": "Nemesis bolter",
             "id": "2925-bb5e-36b2-2e5f",
             "hidden": false,
+            "page": "339",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -5041,8 +5256,8 @@
             "name": "Twin heavy bolter",
             "id": "e10d-6b01-fae7-dd30",
             "hidden": false,
-            "page": 52,
-            "publicationId": "a5ca-d2f8-fa5a-c120",
+            "page": "339",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -5079,6 +5294,8 @@
             "name": "Gravis bolt cannon",
             "id": "67d6-bcde-a30f-a3a8",
             "hidden": false,
+            "page": "339",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -5115,6 +5332,8 @@
             "name": "Gravis heavy bolter battery",
             "id": "7272-8bee-f82f-f986",
             "hidden": false,
+            "page": "339",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -5151,6 +5370,8 @@
             "name": "Twin avenger bolt cannon",
             "id": "54cf-1196-f9c3-68c7",
             "hidden": false,
+            "page": "339",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -5191,29 +5412,16 @@
             "targetId": "fe57-5bea-a3de-1e60",
             "type": "rule",
             "modifiers": [{"field": "name", "type": "set", "value": "Limited (1)"}]
-          }
+          },
+          {"name": "Bolter (Primary)", "id": "dd8d-071d-bce4-416a", "hidden": false, "targetId": "5aa0-dda1-1e3a-3479", "type": "profile"}
         ],
         "profiles": [
-          {
-            "name": "Bolter (Primary)",
-            "id": "4fb5-b6c7-fe0c-e853",
-            "hidden": false,
-            "typeId": "c591-09ed-3e6f-eb2b",
-            "typeName": "Ranged Weapon",
-            "characteristics": [
-              {"name": "R", "$text": "24", "typeId": "cdb0-8654-6840-1037"},
-              {"name": "FP", "$text": "2", "typeId": "5037-1f27-1790-e355"},
-              {"name": "RS", "$text": "4", "typeId": "b9da-ee13-79f9-fa63"},
-              {"name": "AP", "$text": "5", "typeId": "7a23-0248-2b94-5951"},
-              {"name": "D", "$text": "1", "typeId": "88c3-1ca5-7dc1-f291"},
-              {"name": "Special Rules", "$text": "Combi", "typeId": "5aad-137a-8ee2-63fd"},
-              {"name": "Traits", "$text": "Bolt", "typeId": "1247-79d2-6cc1-8a03"}
-            ]
-          },
           {
             "name": "Flamer (Secondary)",
             "id": "faed-44e8-4994-740f",
             "hidden": false,
+            "page": "339",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -5253,29 +5461,16 @@
             "targetId": "fe57-5bea-a3de-1e60",
             "type": "rule",
             "modifiers": [{"field": "name", "type": "set", "value": "Limited (1)"}]
-          }
+          },
+          {"name": "Bolter (Primary)", "id": "cadb-b7aa-96e5-0ca8", "hidden": false, "targetId": "5aa0-dda1-1e3a-3479", "type": "profile"}
         ],
         "profiles": [
-          {
-            "name": "Bolter (Primary)",
-            "id": "a974-362f-ed15-9c50",
-            "hidden": false,
-            "typeId": "c591-09ed-3e6f-eb2b",
-            "typeName": "Ranged Weapon",
-            "characteristics": [
-              {"name": "R", "$text": "24", "typeId": "cdb0-8654-6840-1037"},
-              {"name": "FP", "$text": "2", "typeId": "5037-1f27-1790-e355"},
-              {"name": "RS", "$text": "4", "typeId": "b9da-ee13-79f9-fa63"},
-              {"name": "AP", "$text": "5", "typeId": "7a23-0248-2b94-5951"},
-              {"name": "D", "$text": "1", "typeId": "88c3-1ca5-7dc1-f291"},
-              {"name": "Special Rules", "$text": "Combi", "typeId": "5aad-137a-8ee2-63fd"},
-              {"name": "Traits", "$text": "Bolt", "typeId": "1247-79d2-6cc1-8a03"}
-            ]
-          },
           {
             "name": "Meltagun (Secondary)",
             "id": "0eaf-ee19-296f-c6e0",
             "hidden": false,
+            "page": "339",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -5296,28 +5491,17 @@
         "hidden": false,
         "import": true,
         "type": "upgrade",
-        "infoLinks": [{"name": "Combi", "id": "00b9-beba-08e1-0667", "hidden": false, "targetId": "26a0-aaea-5b18-4de6", "type": "rule"}],
+        "infoLinks": [
+          {"name": "Combi", "id": "00b9-beba-08e1-0667", "hidden": false, "targetId": "26a0-aaea-5b18-4de6", "type": "rule"},
+          {"name": "Bolter (Primary)", "id": "aafe-2949-0a81-da6f", "hidden": false, "targetId": "5aa0-dda1-1e3a-3479", "type": "profile"}
+        ],
         "profiles": [
-          {
-            "name": "Bolter (Primary)",
-            "id": "cca5-b2f4-6aad-56b3",
-            "hidden": false,
-            "typeId": "c591-09ed-3e6f-eb2b",
-            "typeName": "Ranged Weapon",
-            "characteristics": [
-              {"name": "R", "$text": "24", "typeId": "cdb0-8654-6840-1037"},
-              {"name": "FP", "$text": "2", "typeId": "5037-1f27-1790-e355"},
-              {"name": "RS", "$text": "4", "typeId": "b9da-ee13-79f9-fa63"},
-              {"name": "AP", "$text": "5", "typeId": "7a23-0248-2b94-5951"},
-              {"name": "D", "$text": "1", "typeId": "88c3-1ca5-7dc1-f291"},
-              {"name": "Special Rules", "$text": "Combi", "typeId": "5aad-137a-8ee2-63fd"},
-              {"name": "Traits", "$text": "Bolt", "typeId": "1247-79d2-6cc1-8a03"}
-            ]
-          },
           {
             "name": "Grenade launcher (Secondary) (Krak)",
             "id": "1ec6-8a4c-6791-efa6",
             "hidden": false,
+            "page": "339",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -5348,29 +5532,16 @@
             "targetId": "f4a0-f206-0dba-7d81",
             "type": "rule",
             "modifiers": [{"field": "name", "type": "set", "value": "Deflagrate (5)"}]
-          }
+          },
+          {"name": "Bolter (Primary)", "id": "c76d-b7b8-ce40-b628", "hidden": false, "targetId": "5aa0-dda1-1e3a-3479", "type": "profile"}
         ],
         "profiles": [
-          {
-            "name": "Bolter (Primary)",
-            "id": "8dcf-a93d-7830-9841",
-            "hidden": false,
-            "typeId": "c591-09ed-3e6f-eb2b",
-            "typeName": "Ranged Weapon",
-            "characteristics": [
-              {"name": "R", "$text": "24", "typeId": "cdb0-8654-6840-1037"},
-              {"name": "FP", "$text": "2", "typeId": "5037-1f27-1790-e355"},
-              {"name": "RS", "$text": "4", "typeId": "b9da-ee13-79f9-fa63"},
-              {"name": "AP", "$text": "5", "typeId": "7a23-0248-2b94-5951"},
-              {"name": "D", "$text": "1", "typeId": "88c3-1ca5-7dc1-f291"},
-              {"name": "Special Rules", "$text": "Combi", "typeId": "5aad-137a-8ee2-63fd"},
-              {"name": "Traits", "$text": "Bolt", "typeId": "1247-79d2-6cc1-8a03"}
-            ]
-          },
           {
             "name": "Volkite charger (Secondary)",
             "id": "b693-ac14-2903-f114",
             "hidden": false,
+            "page": "339",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -5410,29 +5581,16 @@
             "targetId": "fe57-5bea-a3de-1e60",
             "type": "rule",
             "modifiers": [{"field": "name", "type": "set", "value": "Limited (1)"}]
-          }
+          },
+          {"name": "Bolter (Primary)", "id": "c786-0e96-95e5-60b3", "hidden": false, "targetId": "5aa0-dda1-1e3a-3479", "type": "profile"}
         ],
         "profiles": [
-          {
-            "name": "Bolter (Primary)",
-            "id": "230d-080c-9acb-67f3",
-            "hidden": false,
-            "typeId": "c591-09ed-3e6f-eb2b",
-            "typeName": "Ranged Weapon",
-            "characteristics": [
-              {"name": "R", "$text": "24", "typeId": "cdb0-8654-6840-1037"},
-              {"name": "FP", "$text": "2", "typeId": "5037-1f27-1790-e355"},
-              {"name": "RS", "$text": "4", "typeId": "b9da-ee13-79f9-fa63"},
-              {"name": "AP", "$text": "5", "typeId": "7a23-0248-2b94-5951"},
-              {"name": "D", "$text": "1", "typeId": "88c3-1ca5-7dc1-f291"},
-              {"name": "Special Rules", "$text": "Combi", "typeId": "5aad-137a-8ee2-63fd"},
-              {"name": "Traits", "$text": "Bolt", "typeId": "1247-79d2-6cc1-8a03"}
-            ]
-          },
           {
             "name": "Disintegrator (Secondary)",
             "id": "aed0-7110-6e45-2730",
             "hidden": false,
+            "page": "339",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -5499,29 +5657,16 @@
             "targetId": "fe57-5bea-a3de-1e60",
             "type": "rule",
             "modifiers": [{"field": "name", "type": "set", "value": "Limited (1)"}]
-          }
+          },
+          {"name": "Bolter (Primary)", "id": "7adf-0732-f197-b9bd", "hidden": false, "targetId": "5aa0-dda1-1e3a-3479", "type": "profile"}
         ],
         "profiles": [
-          {
-            "name": "Bolter (Primary)",
-            "id": "7384-3d81-de33-0e6f",
-            "hidden": false,
-            "typeId": "c591-09ed-3e6f-eb2b",
-            "typeName": "Ranged Weapon",
-            "characteristics": [
-              {"name": "R", "$text": "24", "typeId": "cdb0-8654-6840-1037"},
-              {"name": "FP", "$text": "2", "typeId": "5037-1f27-1790-e355"},
-              {"name": "RS", "$text": "4", "typeId": "b9da-ee13-79f9-fa63"},
-              {"name": "AP", "$text": "5", "typeId": "7a23-0248-2b94-5951"},
-              {"name": "D", "$text": "1", "typeId": "88c3-1ca5-7dc1-f291"},
-              {"name": "Special Rules", "$text": "Combi", "typeId": "5aad-137a-8ee2-63fd"},
-              {"name": "Traits", "$text": "Bolt", "typeId": "1247-79d2-6cc1-8a03"}
-            ]
-          },
           {
             "name": "Graviton gun (Secondary)",
             "id": "ed6a-3555-0270-8d88",
             "hidden": false,
+            "page": "339",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -5561,30 +5706,17 @@
             "targetId": "b094-0b64-eb57-aed6",
             "type": "rule",
             "modifiers": [{"field": "name", "type": "set", "value": "Breaching (6+) (Sustained)"}]
-          }
+          },
+          {"name": "Bolter (Primary)", "id": "3fab-e734-14af-6d6d", "hidden": false, "targetId": "5aa0-dda1-1e3a-3479", "type": "profile"}
         ],
         "profiles": [
-          {
-            "name": "Bolter (Primary)",
-            "id": "4a80-dcfb-fce4-97b1",
-            "hidden": false,
-            "typeId": "c591-09ed-3e6f-eb2b",
-            "typeName": "Ranged Weapon",
-            "characteristics": [
-              {"name": "R", "$text": "24", "typeId": "cdb0-8654-6840-1037"},
-              {"name": "FP", "$text": "2", "typeId": "5037-1f27-1790-e355"},
-              {"name": "RS", "$text": "4", "typeId": "b9da-ee13-79f9-fa63"},
-              {"name": "AP", "$text": "5", "typeId": "7a23-0248-2b94-5951"},
-              {"name": "D", "$text": "1", "typeId": "88c3-1ca5-7dc1-f291"},
-              {"name": "Special Rules", "$text": "Combi", "typeId": "5aad-137a-8ee2-63fd"},
-              {"name": "Traits", "$text": "Bolt", "typeId": "1247-79d2-6cc1-8a03"}
-            ]
-          },
           {
             "name": "Plasma gun (Secondary)",
             "id": "04ea-5f37-2a93-a2e8",
             "hidden": false,
             "noindex": false,
+            "page": "339",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -5639,6 +5771,8 @@
             "name": "Plasma gun (Maximal)",
             "id": "4ed6-4deb-e1d5-7e91",
             "hidden": false,
+            "page": "344",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -5656,6 +5790,8 @@
             "id": "9e32-f0f6-e817-c901",
             "hidden": false,
             "noindex": false,
+            "page": "344",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -5701,8 +5837,8 @@
             "name": "Charnabal tabar",
             "id": "6ca8-0077-58da-4fe9",
             "hidden": false,
-            "page": 56,
-            "publicationId": "a5ca-d2f8-fa5a-c120",
+            "page": "346",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -5840,6 +5976,8 @@
             "name": "Phosphex discharger",
             "id": "285e-2b3b-056f-1595",
             "hidden": false,
+            "page": "324",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -5885,7 +6023,7 @@
             "name": "Rad grenades",
             "id": "cd07-ddf1-caeb-fcdd",
             "hidden": false,
-            "page": "326",
+            "page": "345",
             "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
@@ -5923,8 +6061,8 @@
             "name": "Volkite charger",
             "id": "4ee3-d4fc-ecc4-032b",
             "hidden": false,
-            "page": 55,
-            "publicationId": "a5ca-d2f8-fa5a-c120",
+            "page": "345",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -5962,8 +6100,8 @@
             "name": "Volkite serpenta",
             "id": "3cc3-1f89-9c76-b3c7",
             "hidden": false,
-            "page": 55,
-            "publicationId": "a5ca-d2f8-fa5a-c120",
+            "page": "345",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -6010,6 +6148,8 @@
             "name": "Overcharged volkite serpenta",
             "id": "4601-222b-419f-5b73",
             "hidden": false,
+            "page": "345",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -6046,6 +6186,8 @@
             "name": "Twin volkite charger",
             "id": "6260-d2e0-1235-a82e",
             "hidden": false,
+            "page": "345",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -6082,8 +6224,8 @@
             "name": "Volkite caliver",
             "id": "d1cc-6453-48e1-48c8",
             "hidden": false,
-            "page": 55,
-            "publicationId": "a5ca-d2f8-fa5a-c120",
+            "page": "345",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -6129,6 +6271,8 @@
             "name": "Twin volkite caliver",
             "id": "4cc1-f785-529c-ee43",
             "hidden": false,
+            "page": "345",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -6174,8 +6318,8 @@
             "name": "Volkite culverin",
             "id": "4760-277e-c2d2-eeca",
             "hidden": false,
-            "page": 55,
-            "publicationId": "a5ca-d2f8-fa5a-c120",
+            "page": "345",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -6221,6 +6365,8 @@
             "name": "Twin volkite culverin",
             "id": "2be5-7225-fc3a-9528",
             "hidden": false,
+            "page": "345",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -6266,6 +6412,8 @@
             "name": "Volkite falconet",
             "id": "d01d-1cf0-dce0-8541",
             "hidden": false,
+            "page": "345",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -6302,6 +6450,8 @@
             "name": "Volkite saker",
             "id": "ba59-aa6c-3ab4-757a",
             "hidden": false,
+            "page": "345",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -6338,6 +6488,8 @@
             "name": "Volkite macro saker",
             "id": "1a86-5391-45e8-17d5",
             "hidden": false,
+            "page": "345",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -6374,6 +6526,8 @@
             "name": "Volkite carronade",
             "id": "cfb7-9743-1d47-bfbb",
             "hidden": false,
+            "page": "345",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -6419,6 +6573,8 @@
             "name": "Volkite cardanelle",
             "id": "0c23-b3a2-d646-624e",
             "hidden": false,
+            "page": "345",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -6464,7 +6620,7 @@
             "name": "Grenade harness",
             "id": "a767-65aa-71ba-cc22",
             "hidden": false,
-            "page": "326",
+            "page": "345",
             "publicationId": "4e8d-9c4c-93a6-aea2",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
@@ -6502,6 +6658,8 @@
             "name": "Grenade launcher (Frag)",
             "id": "7a1f-b1e0-8025-4acd",
             "hidden": false,
+            "page": "345",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -6518,6 +6676,8 @@
             "name": "Grenade launcher (Krak)",
             "id": "b015-a75d-dc85-2352",
             "hidden": false,
+            "page": "345",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -6555,6 +6715,8 @@
             "name": "Lascutter (Ranged)",
             "id": "e5ba-a129-a60a-5df4",
             "hidden": false,
+            "page": "345",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -6571,6 +6733,8 @@
             "name": "Lascutter (Melee)",
             "id": "84f9-967d-649f-0667",
             "hidden": false,
+            "page": "347",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -6607,8 +6771,8 @@
             "name": "Paragon blade",
             "id": "adb6-1c31-a7f9-5be5",
             "hidden": false,
-            "page": 56,
-            "publicationId": "a5ca-d2f8-fa5a-c120",
+            "page": "347",
+            "publicationId": "4e8d-9c4c-93a6-aea2",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -6655,6 +6819,8 @@
             "name": "Overcharged plasma pistol",
             "id": "15d9-1e0e-81c7-1bcd",
             "hidden": false,
+            "page": "344",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -6709,6 +6875,8 @@
             "name": "Twin plasma gun (Maximal)",
             "id": "5d3e-b379-c25d-65f4",
             "hidden": false,
+            "page": "344",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -6726,6 +6894,8 @@
             "id": "a4d8-b21f-c748-010c",
             "hidden": false,
             "noindex": false,
+            "page": "344",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -6798,6 +6968,8 @@
             "name": "Plasma cannon (Maximal)",
             "id": "f7f1-cf8a-3f90-62da",
             "hidden": false,
+            "page": "344",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -6815,6 +6987,8 @@
             "id": "ba9c-bc54-385b-5998",
             "hidden": false,
             "noindex": false,
+            "page": "344",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -6887,6 +7061,8 @@
             "name": "Gravis plasma cannon (Maximal)",
             "id": "6952-517b-f256-0835",
             "hidden": false,
+            "page": "344",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -6904,6 +7080,8 @@
             "id": "b3ee-8393-3b61-9146",
             "hidden": false,
             "noindex": false,
+            "page": "344",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -6967,6 +7145,8 @@
             "name": "Executioner plasma destroyer (Sustained)",
             "id": "abe9-f116-d75a-06b2",
             "hidden": false,
+            "page": "344",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -6983,6 +7163,8 @@
             "name": "Executioner plasma destroyer (Maximal)",
             "id": "c2da-8dfa-7274-27a7",
             "hidden": false,
+            "page": "344",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -7046,6 +7228,8 @@
             "name": "Hellfire plasma cannonade (Sustained)",
             "id": "af0b-060a-4c77-92e1",
             "hidden": false,
+            "page": "344",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -7062,6 +7246,8 @@
             "name": "Hellfire plasma cannonade (Maximal)",
             "id": "c031-b241-de34-f059",
             "hidden": false,
+            "page": "344",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -7125,6 +7311,8 @@
             "name": "Omega plasma array (Sustained)",
             "id": "1879-81ca-6d50-dd97",
             "hidden": false,
+            "page": "344",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -7141,6 +7329,8 @@
             "name": "Omega plasma array (Maximal)",
             "id": "69a3-80df-a020-fafc",
             "hidden": false,
+            "page": "344",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -7177,8 +7367,8 @@
             "name": "Power maul",
             "id": "d29d-e197-8e9a-c558",
             "hidden": false,
-            "page": 57,
-            "publicationId": "a5ca-d2f8-fa5a-c120",
+            "page": "347",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -7215,8 +7405,8 @@
             "name": "Power lance",
             "id": "7aee-99e0-fbbe-fcc9",
             "hidden": false,
-            "page": 57,
-            "publicationId": "a5ca-d2f8-fa5a-c120",
+            "page": "347",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -7242,6 +7432,8 @@
             "name": "Gravis power fist",
             "id": "5c1b-ad8c-2b6a-9880",
             "hidden": false,
+            "page": "347",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -7267,6 +7459,8 @@
             "name": "Paired Gravis power fist",
             "id": "eb32-08d5-3647-11c6",
             "hidden": false,
+            "page": "347",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -7292,8 +7486,8 @@
             "name": "Thunder hammer",
             "id": "51fb-a2c2-3677-5a11",
             "hidden": false,
-            "page": 57,
-            "publicationId": "a5ca-d2f8-fa5a-c120",
+            "page": "347",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -7330,6 +7524,8 @@
             "name": "Crozius arcanum",
             "id": "0953-6695-3c1b-05ce",
             "hidden": false,
+            "page": "347",
+            "publicationId": "4e8d-9c4c-93a6-aea2",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -7375,6 +7571,8 @@
             "name": "Lightning claw",
             "id": "99e7-5d4f-b2dd-9d95",
             "hidden": false,
+            "page": "347",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -7420,6 +7618,8 @@
             "name": "Pair of lightning claws",
             "id": "c11e-d806-35af-b041",
             "hidden": false,
+            "page": "347",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -7446,7 +7646,7 @@
             "name": "Krak grenades",
             "id": "18b8-b0a0-a95e-3236",
             "hidden": false,
-            "page": "328",
+            "page": "347",
             "publicationId": "b905-0414-1057-bb34",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
@@ -7477,7 +7677,7 @@
             "name": "Melta bombs",
             "id": "d0b8-6aa6-9753-e0d9",
             "hidden": false,
-            "page": "328",
+            "page": "347",
             "publicationId": "b905-0414-1057-bb34",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
@@ -7504,6 +7704,8 @@
             "name": "Leviathan siege claw",
             "id": "5cc5-908e-4d99-b755",
             "hidden": false,
+            "page": "347",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -7529,6 +7731,8 @@
             "name": "Paired Leviathan siege claws",
             "id": "e5b3-e40d-06e2-5c13",
             "hidden": false,
+            "page": "347",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -7555,6 +7759,8 @@
             "name": "Leviathan siege drill",
             "id": "694f-174a-dbac-6c43",
             "hidden": false,
+            "page": "347",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -7581,6 +7787,8 @@
             "name": "Paired Leviathan siege drills",
             "id": "6cfa-f92a-7049-5e31",
             "hidden": false,
+            "page": "347",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -7606,8 +7814,8 @@
             "name": "Bayonet",
             "id": "71e6-cbe2-7673-24f7",
             "hidden": false,
-            "page": 57,
-            "publicationId": "a5ca-d2f8-fa5a-c120",
+            "page": "347",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -7644,8 +7852,8 @@
             "name": "Chainsword",
             "id": "d9c9-3e13-6cbc-fa26",
             "hidden": false,
-            "page": 56,
-            "publicationId": "a5ca-d2f8-fa5a-c120",
+            "page": "346",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -7682,8 +7890,8 @@
             "name": "Chainaxe",
             "id": "2d70-6a02-5104-edd2",
             "hidden": false,
-            "page": 56,
-            "publicationId": "a5ca-d2f8-fa5a-c120",
+            "page": "346",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -7720,6 +7928,8 @@
             "name": "Heavy chainsword",
             "id": "9df7-9396-9dee-63fd",
             "hidden": false,
+            "page": "346",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -7756,6 +7966,8 @@
             "name": "Heavy chainaxe",
             "id": "b31b-2021-270b-2a80",
             "hidden": false,
+            "page": "346",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -7793,6 +8005,8 @@
             "name": "Chainfist",
             "id": "0b21-9073-dffa-0df5",
             "hidden": false,
+            "page": "346",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -7830,6 +8044,8 @@
             "name": "Gravis chainfist",
             "id": "1c1a-043a-302a-c974",
             "hidden": false,
+            "page": "346",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -7867,6 +8083,8 @@
             "name": "Paired Gravis chainfists",
             "id": "ac9e-ad5d-b82e-ddd5",
             "hidden": false,
+            "page": "346",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -7903,6 +8121,8 @@
             "name": "Chain bayonet",
             "id": "4de6-8ad8-3d57-360e",
             "hidden": false,
+            "page": "346",
+            "publicationId": "4e8d-9c4c-93a6-aea2",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -7939,6 +8159,8 @@
             "name": "Force axe",
             "id": "a982-f5a5-a449-457a",
             "hidden": false,
+            "page": "346",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -7975,6 +8197,8 @@
             "name": "Force sword",
             "id": "b676-37a6-25b9-89be",
             "hidden": false,
+            "page": "346",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -8011,6 +8235,8 @@
             "name": "Force maul",
             "id": "ea68-026b-12e9-1159",
             "hidden": false,
+            "page": "346",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -8047,6 +8273,8 @@
             "name": "Force staff",
             "id": "9b87-fdc9-fc21-e7f4",
             "hidden": false,
+            "page": "346",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -8186,6 +8414,8 @@
             "name": "Corposant stave",
             "id": "ed19-4d1a-a09f-f891",
             "hidden": false,
+            "page": "111",
+            "publicationId": "4dc3-3347-238d-99b5",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -8196,57 +8426,6 @@
               {"name": "D", "$text": "1", "typeId": "6a9d-4feb-065a-33e7"},
               {"name": "Special Rules", "$text": "Shock (Pinning, Stunned, Suppressed)", "typeId": "ebe0-7b28-b40c-694e"},
               {"name": "Traits", "$text": "-", "typeId": "76e3-c188-bc65-3467"}
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Raven's Talons",
-        "id": "8682-12f8-dccc-c0e2",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {
-            "name": "Impact (X)",
-            "id": "c048-b007-d758-e65a",
-            "hidden": false,
-            "targetId": "6ead-c31c-ab09-2f8c",
-            "type": "rule",
-            "modifiers": [{"field": "name", "type": "set", "value": "Impact (IM)"}]
-          },
-          {
-            "name": "Rending (X)",
-            "id": "01d4-7249-dd94-30b9",
-            "hidden": false,
-            "targetId": "167f-2a64-6e61-505b",
-            "type": "rule",
-            "modifiers": [{"field": "name", "type": "set", "value": "Rending (6+)"}]
-          },
-          {
-            "name": "Breaching (X)",
-            "id": "126e-164c-473b-5b58",
-            "hidden": false,
-            "targetId": "b094-0b64-eb57-aed6",
-            "type": "rule",
-            "modifiers": [{"field": "name", "type": "set", "value": "Breaching (6+)"}]
-          }
-        ],
-        "profiles": [
-          {
-            "name": "Raven's Talons",
-            "id": "2d0f-6dd9-a8a9-e2b7",
-            "hidden": false,
-            "typeId": "3587-6dcd-005c-c263",
-            "typeName": "Melee Weapon",
-            "characteristics": [
-              {"name": "IM", "$text": "I", "typeId": "6eec-4093-f946-1014"},
-              {"name": "AM", "$text": "A", "typeId": "03d0-6094-84f0-e27e"},
-              {"name": "SM", "$text": "S", "typeId": "4505-de6f-d4ae-6280"},
-              {"name": "AP", "$text": "3", "typeId": "a014-126b-3b7b-27e8"},
-              {"name": "D", "$text": "1", "typeId": "6a9d-4feb-065a-33e7"},
-              {"name": "Special Rules", "$text": "Impact (IM), Rending (6+), Breaching (6+)", "typeId": "ebe0-7b28-b40c-694e"},
-              {"name": "Traits", "$text": "Power", "typeId": "76e3-c188-bc65-3467"}
             ]
           }
         ]
@@ -8285,9 +8464,11 @@
         ],
         "profiles": [
           {
-            "name": "Raven's Talons",
+            "name": "Pair of Raven's Talons",
             "id": "d2af-1668-4298-8c2b",
             "hidden": false,
+            "page": "277",
+            "publicationId": "4e8d-9c4c-93a6-aea2",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -8324,6 +8505,8 @@
             "name": "Inferno Pistol",
             "id": "338a-4406-71b6-1c00",
             "hidden": false,
+            "page": "208",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -8367,6 +8550,8 @@
             "name": "Blade of Perdition",
             "id": "1c7c-3a1a-db73-5556",
             "hidden": false,
+            "page": "208",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -8410,6 +8595,8 @@
             "name": "Axe of Perdition",
             "id": "40fc-777e-2ee0-c10a",
             "hidden": false,
+            "page": "208",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -8453,6 +8640,8 @@
             "name": "Maul of Perdition",
             "id": "9507-c79b-406d-bf37",
             "hidden": false,
+            "page": "208",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -8497,6 +8686,8 @@
             "name": "Spear of Perdition",
             "id": "34be-be22-5317-21de",
             "hidden": false,
+            "page": "208",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -8548,6 +8739,8 @@
             "name": "Iliastus Assault Cannon - Sustained Fire",
             "id": "6efd-8a54-82b4-dff5",
             "hidden": false,
+            "page": "209",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -8574,6 +8767,8 @@
             "name": "Iliastus Assault Cannon - Maximal Fire",
             "id": "68c4-6f8a-a867-5ea6",
             "hidden": false,
+            "page": "209",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -8632,9 +8827,11 @@
         ],
         "profiles": [
           {
-            "name": "Twin Iliastus A.C. - Sustained Fire",
+            "name": "Twin Iliastus Assault Cannon. - Sustained Fire",
             "id": "4162-07da-39be-f88d",
             "hidden": false,
+            "page": "209",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -8648,9 +8845,11 @@
             ]
           },
           {
-            "name": "Twin Iliastus A.C. - Maximal Fire",
+            "name": "Twin Iliastus Assault Cannon. - Maximal Fire",
             "id": "1af7-0c7e-c16a-a62d",
             "hidden": false,
+            "page": "209",
+            "publicationId": "4e8d-9c4c-93a6-aea2",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -8705,6 +8904,8 @@
             "name": "Banestrike shotgun",
             "id": "0ccd-f987-e730-fcfa",
             "hidden": false,
+            "page": "299",
+            "publicationId": "e54c-7040-0f35-d85d",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -8741,6 +8942,8 @@
             "name": "Power dagger",
             "id": "acd7-604a-124e-bef9",
             "hidden": false,
+            "page": "293",
+            "publicationId": "e54c-7040-0f35-d85d",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -8786,6 +8989,8 @@
             "name": "Venom Sphere",
             "id": "ab1c-b430-1182-3326",
             "hidden": false,
+            "page": "293",
+            "publicationId": "e54c-7040-0f35-d85d",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -8825,6 +9030,8 @@
             "name": "Forge-crafted flamer",
             "id": "cb68-2441-dcfd-7b6b",
             "hidden": false,
+            "page": "263",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -8856,6 +9063,8 @@
             "name": "Forge-crafted hand flamer",
             "id": "3576-6af4-2d83-80d3",
             "hidden": false,
+            "page": "263",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -8895,6 +9104,8 @@
             "name": "Forge-crafted heavy flamer",
             "id": "7bdf-faa6-af1d-eaa4",
             "hidden": false,
+            "page": "263",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -8932,6 +9143,8 @@
             "name": "Forge-crafted power axe",
             "id": "5711-a7d3-34cb-903a",
             "hidden": false,
+            "page": "263",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -8959,6 +9172,8 @@
             "name": "Forge-crafted Power Fist",
             "id": "8c7e-450d-bfac-d787",
             "hidden": false,
+            "page": "263",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -8996,6 +9211,8 @@
             "name": "Forge-crafted power lance",
             "id": "9ce4-89e0-50cc-1bae",
             "hidden": false,
+            "page": "263",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -9015,6 +9232,8 @@
         "id": "9ff1-2ac7-67f6-bbcc",
         "hidden": false,
         "import": true,
+        "page": "263",
+        "publicationId": "b905-0414-1057-bb34",
         "type": "upgrade",
         "categoryLinks": [{"name": "Forge Crafted Weapon in Unit", "id": "2b33-8e55-6f11-52a8", "primary": false, "targetId": "f9f6-d169-cb95-6285"}],
         "infoLinks": [
@@ -9033,6 +9252,8 @@
             "name": "Forge-crafted power maul",
             "id": "7204-86a7-eb03-d277",
             "hidden": false,
+            "page": "263",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -9070,6 +9291,8 @@
             "name": "Forge-crafted power sword",
             "id": "dabe-0a66-bacd-dc05",
             "hidden": false,
+            "page": "263",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -9103,6 +9326,8 @@
             "name": "Forge-crafted thunder hammer",
             "id": "225d-be9d-52d2-7a9a",
             "hidden": false,
+            "page": "263",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -9155,6 +9380,8 @@
             "id": "b1d0-80be-f4a6-340f",
             "hidden": false,
             "noindex": false,
+            "page": "269",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -9171,6 +9398,8 @@
             "name": "Pyroclast flame projector (focussed)",
             "id": "53dc-74d2-3eda-0adb",
             "hidden": false,
+            "page": "269",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -9237,6 +9466,8 @@
             "name": "Graviton crusher",
             "id": "9d1c-c10a-30ac-eb02",
             "hidden": false,
+            "page": "147",
+            "publicationId": "e54c-7040-0f35-d85d",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -9280,6 +9511,8 @@
             "name": "Chainglaive",
             "id": "0bcf-8755-0366-3e27",
             "hidden": false,
+            "page": "163",
+            "publicationId": "e54c-7040-0f35-d85d",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -9323,6 +9556,8 @@
             "name": "Headsman's axe",
             "id": "f886-2cd8-25e6-83cc",
             "hidden": false,
+            "page": "163",
+            "publicationId": "e54c-7040-0f35-d85d",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -9391,6 +9626,8 @@
         "id": "e8b5-34e0-9d9c-9b20",
         "hidden": false,
         "import": true,
+        "page": "217",
+        "publicationId": "e54c-7040-0f35-d85d",
         "type": "upgrade",
         "infoLinks": [
           {
@@ -9408,6 +9645,8 @@
             "name": "Achea pattern force sword",
             "id": "3f6c-10f5-a004-fa89",
             "hidden": false,
+            "page": "217",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -9443,6 +9682,8 @@
             "name": "Banestrike bolter",
             "id": "ffed-e272-a74d-9dfd",
             "hidden": false,
+            "page": "245",
+            "publicationId": "e54c-7040-0f35-d85d",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -9478,6 +9719,8 @@
             "name": "Banestrike Bolt Cannon",
             "id": "6bf1-ad52-c7db-d096",
             "hidden": false,
+            "page": "246",
+            "publicationId": "e54c-7040-0f35-d85d",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -9513,6 +9756,8 @@
             "name": "Banestrike combi-bolter",
             "id": "475b-a746-e3a3-359a",
             "hidden": false,
+            "page": "245",
+            "publicationId": "e54c-7040-0f35-d85d",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -9556,6 +9801,8 @@
             "name": "Carsoran power axe",
             "id": "6864-41b1-f259-cda7",
             "hidden": false,
+            "page": "245",
+            "publicationId": "e54c-7040-0f35-d85d",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -9599,6 +9846,8 @@
             "name": "Carsoran power tabar",
             "id": "cbcb-5f6f-4deb-bb64",
             "hidden": false,
+            "page": "245",
+            "publicationId": "e54c-7040-0f35-d85d",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -9635,6 +9884,8 @@
             "name": "Solarite Power Gauntlet",
             "id": "5722-286a-611c-0509",
             "hidden": false,
+            "page": "185",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -9756,6 +10007,8 @@
             "name": "Power glaive",
             "id": "9215-4cf5-1fe3-76c4",
             "hidden": false,
+            "page": "145",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -9792,6 +10045,8 @@
             "name": "Fenrisian axe",
             "id": "fb7b-fcf0-5000-1d32",
             "hidden": false,
+            "page": "165",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -9827,6 +10082,8 @@
             "name": "Great Frost Blade",
             "id": "6dff-dc81-3358-8beb",
             "hidden": false,
+            "page": "165",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -9872,6 +10129,8 @@
             "name": "Frost sword",
             "id": "2302-f076-0abb-e404",
             "hidden": false,
+            "page": "165",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -9917,6 +10176,8 @@
             "name": "Frost axe",
             "id": "1abe-ff8c-ea66-bc35",
             "hidden": false,
+            "page": "165",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -9970,6 +10231,8 @@
             "name": "Frost claw",
             "id": "4387-7e41-a4f8-2a9e",
             "hidden": false,
+            "page": "165",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -10022,6 +10285,8 @@
             "name": "Graviton pistol",
             "id": "eff1-35e6-df3b-48d7",
             "hidden": false,
+            "page": "229",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -10113,6 +10378,8 @@
             "name": "Plasma repeater (Maximal)",
             "id": "3fa7-e160-2ac0-9c46",
             "hidden": false,
+            "page": "5",
+            "publicationId": "5469-14da-d0a1-6092",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -10130,6 +10397,8 @@
             "id": "1983-3886-069d-b16c",
             "hidden": false,
             "noindex": false,
+            "page": "5",
+            "publicationId": "5469-14da-d0a1-6092",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -10232,6 +10501,8 @@
             "name": "Shrapnel pistol",
             "id": "4357-5f22-f3f2-e2f2",
             "hidden": false,
+            "page": "7",
+            "publicationId": "5469-14da-d0a1-6092",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -10267,6 +10538,8 @@
             "name": "Shrapnel bolter",
             "id": "2e65-885e-38b6-8ad6",
             "hidden": false,
+            "page": "7",
+            "publicationId": "5469-14da-d0a1-6092",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -10310,6 +10583,8 @@
             "name": "Shrapnel Cannon",
             "id": "e0b9-e84c-a9e6-fbd8",
             "hidden": false,
+            "page": "7",
+            "publicationId": "5469-14da-d0a1-6092",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -10364,6 +10639,8 @@
             "name": "Graviton shredder",
             "id": "4736-449e-aa25-c8fb",
             "hidden": false,
+            "page": "13",
+            "publicationId": "5469-14da-d0a1-6092",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -10400,6 +10677,8 @@
             "name": "Alchem flamer",
             "id": "c362-77c1-d1fb-58d1",
             "hidden": false,
+            "page": "17",
+            "publicationId": "5469-14da-d0a1-6092",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -10429,29 +10708,16 @@
             "type": "rule",
             "modifiers": [{"comment": "2", "field": "name", "type": "set", "value": "Poisoned (2+)"}]
           },
-          {"name": "Template", "id": "179b-60a4-b463-a8f8", "hidden": false, "targetId": "7df2-9e88-3285-cf6a", "type": "rule"}
+          {"name": "Template", "id": "179b-60a4-b463-a8f8", "hidden": false, "targetId": "7df2-9e88-3285-cf6a", "type": "rule"},
+          {"name": "Bolter (Primary)", "id": "5744-a0ee-5330-c3d4", "hidden": false, "targetId": "5aa0-dda1-1e3a-3479", "type": "profile"}
         ],
         "profiles": [
-          {
-            "name": "Bolter (Primary)",
-            "id": "705f-1559-9eea-86f1",
-            "hidden": false,
-            "typeId": "c591-09ed-3e6f-eb2b",
-            "typeName": "Ranged Weapon",
-            "characteristics": [
-              {"name": "R", "$text": "24", "typeId": "cdb0-8654-6840-1037"},
-              {"name": "FP", "$text": "2", "typeId": "5037-1f27-1790-e355"},
-              {"name": "RS", "$text": "4", "typeId": "b9da-ee13-79f9-fa63"},
-              {"name": "AP", "$text": "5", "typeId": "7a23-0248-2b94-5951"},
-              {"name": "D", "$text": "1", "typeId": "88c3-1ca5-7dc1-f291"},
-              {"name": "Special Rules", "$text": "Combi", "typeId": "5aad-137a-8ee2-63fd"},
-              {"name": "Traits", "$text": "Bolt", "typeId": "1247-79d2-6cc1-8a03"}
-            ]
-          },
           {
             "name": "Alchem flamer (Secondary)",
             "id": "ea45-977e-1ae1-bdcf",
             "hidden": false,
+            "page": "17",
+            "publicationId": "5469-14da-d0a1-6092",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -10488,6 +10754,8 @@
             "name": "Asphyx pistol",
             "id": "1b4a-bf90-d05d-82dc",
             "hidden": false,
+            "page": "18",
+            "publicationId": "5469-14da-d0a1-6092",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -10523,6 +10791,8 @@
             "name": "Asphyx bolter",
             "id": "510f-240f-547b-dd8e",
             "hidden": false,
+            "page": "18",
+            "publicationId": "5469-14da-d0a1-6092",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -10560,6 +10830,8 @@
             "name": "Æther-fire pistol",
             "id": "9b96-7fe2-b89d-bfa4",
             "hidden": false,
+            "page": "18",
+            "publicationId": "5469-14da-d0a1-6092",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -10595,6 +10867,8 @@
             "name": "Æther-fire blaster",
             "id": "a08e-eace-92ac-3236",
             "hidden": false,
+            "page": "18",
+            "publicationId": "5469-14da-d0a1-6092",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -10638,6 +10912,8 @@
             "name": "Æther-fire magna-cannon",
             "id": "f5fc-ba60-2eab-528e",
             "hidden": false,
+            "page": "18",
+            "publicationId": "5469-14da-d0a1-6092",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -10682,6 +10958,8 @@
             "name": "Warpfire pistol",
             "id": "95af-5b11-634d-c047",
             "hidden": false,
+            "page": "20",
+            "publicationId": "5469-14da-d0a1-6092",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -10725,6 +11003,8 @@
             "name": "Warpfire blaster",
             "id": "9290-b73c-f685-fccf",
             "hidden": false,
+            "page": "20",
+            "publicationId": "5469-14da-d0a1-6092",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -10784,6 +11064,8 @@
             "name": "Warpfire projector",
             "id": "5924-caae-33cc-54a0",
             "hidden": false,
+            "page": "20",
+            "publicationId": "5469-14da-d0a1-6092",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -10827,6 +11109,8 @@
             "name": "Tainted Weapon",
             "id": "23ae-c819-22a9-5634",
             "hidden": false,
+            "page": "20",
+            "publicationId": "5469-14da-d0a1-6092",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -10869,6 +11153,8 @@
             "name": "Escaton power claw",
             "id": "2a0c-a8c8-6c99-d10d",
             "hidden": false,
+            "page": "171",
+            "publicationId": "e54c-7040-0f35-d85d",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -10878,118 +11164,6 @@
               {"name": "AP", "$text": "2", "typeId": "a014-126b-3b7b-27e8"},
               {"name": "D", "$text": "2", "typeId": "6a9d-4feb-065a-33e7"},
               {"name": "Special Rules", "$text": "Shred (6+)", "typeId": "ebe0-7b28-b40c-694e"},
-              {"name": "Traits", "$text": "Power", "typeId": "76e3-c188-bc65-3467"}
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Meteor hammer",
-        "id": "586b-810a-cc59-6867",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [{"name": "Impact (X)", "id": "0d8a-96cc-ade2-51bf", "hidden": false, "targetId": "6ead-c31c-ab09-2f8c", "type": "rule"}],
-        "profiles": [
-          {
-            "name": "Meteor hammer",
-            "id": "6431-c22d-bb2c-43da",
-            "hidden": false,
-            "typeId": "3587-6dcd-005c-c263",
-            "typeName": "Melee Weapon",
-            "characteristics": [
-              {"name": "IM", "$text": "I", "typeId": "6eec-4093-f946-1014"},
-              {"name": "AM", "$text": "-1", "typeId": "03d0-6094-84f0-e27e"},
-              {"name": "SM", "$text": "+2", "typeId": "4505-de6f-d4ae-6280"},
-              {"name": "AP", "$text": "3", "typeId": "a014-126b-3b7b-27e8"},
-              {"name": "D", "$text": "2", "typeId": "6a9d-4feb-065a-33e7"},
-              {"name": "Special Rules", "$text": "Impact (IM)", "typeId": "ebe0-7b28-b40c-694e"},
-              {"name": "Traits", "$text": "Power", "typeId": "76e3-c188-bc65-3467"}
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Excoriator chainaxe",
-        "id": "4ca9-a785-ec48-ab23",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {
-            "name": "Breaching (X)",
-            "id": "eb23-56cf-6787-0b0b",
-            "hidden": false,
-            "targetId": "b094-0b64-eb57-aed6",
-            "type": "rule",
-            "modifiers": [{"comment": "6", "field": "name", "type": "set", "value": "Breaching (6+)"}]
-          },
-          {
-            "name": "Shred (X)",
-            "id": "52cf-cb31-71ec-7940",
-            "hidden": false,
-            "targetId": "d01e-f96b-b5c1-8fb1",
-            "type": "rule",
-            "modifiers": [{"comment": "6", "field": "name", "type": "set", "value": "Shred (6+)"}]
-          }
-        ],
-        "profiles": [
-          {
-            "name": "Excoriator chainaxe",
-            "id": "3317-e9f5-1ae1-2ba6",
-            "hidden": false,
-            "typeId": "3587-6dcd-005c-c263",
-            "typeName": "Melee Weapon",
-            "characteristics": [
-              {"name": "IM", "$text": "-2", "typeId": "6eec-4093-f946-1014"},
-              {"name": "AM", "$text": "A", "typeId": "03d0-6094-84f0-e27e"},
-              {"name": "SM", "$text": "+2", "typeId": "4505-de6f-d4ae-6280"},
-              {"name": "AP", "$text": "3", "typeId": "a014-126b-3b7b-27e8"},
-              {"name": "D", "$text": "1", "typeId": "6a9d-4feb-065a-33e7"},
-              {"name": "Special Rules", "$text": "Breaching (6+), Shred (6+)", "typeId": "ebe0-7b28-b40c-694e"},
-              {"name": "Traits", "$text": "Chain", "typeId": "76e3-c188-bc65-3467"}
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Barb-hook lash",
-        "id": "3096-0988-511f-84fd",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {
-            "name": "Critical Hit (X)",
-            "id": "81b0-9747-976a-66ce",
-            "hidden": false,
-            "targetId": "fe5a-a52a-468f-3f88",
-            "type": "rule",
-            "modifiers": [{"comment": "6", "field": "name", "type": "set", "value": "Critical Hit (6+)"}]
-          },
-          {
-            "name": "Phage (X)",
-            "id": "4518-8a6a-ec08-c21b",
-            "hidden": false,
-            "targetId": "3e26-d357-69d6-1341",
-            "type": "rule",
-            "modifiers": [{"comment": "S", "field": "name", "type": "set", "value": "Phage (S)"}]
-          }
-        ],
-        "profiles": [
-          {
-            "name": "Barb-hook lash",
-            "id": "a9e4-b505-b309-8c80",
-            "hidden": false,
-            "typeId": "3587-6dcd-005c-c263",
-            "typeName": "Melee Weapon",
-            "characteristics": [
-              {"name": "IM", "$text": "+1", "typeId": "6eec-4093-f946-1014"},
-              {"name": "AM", "$text": "A", "typeId": "03d0-6094-84f0-e27e"},
-              {"name": "SM", "$text": "S", "typeId": "4505-de6f-d4ae-6280"},
-              {"name": "AP", "$text": "3", "typeId": "a014-126b-3b7b-27e8"},
-              {"name": "D", "$text": "1", "typeId": "6a9d-4feb-065a-33e7"},
-              {"name": "Special Rules", "$text": "Critical Hit (6+), Phage (S)", "typeId": "ebe0-7b28-b40c-694e"},
               {"name": "Traits", "$text": "Power", "typeId": "76e3-c188-bc65-3467"}
             ]
           }
@@ -11048,6 +11222,8 @@
             "name": "Obsidite Rotor Cannon (Slug rounds)",
             "id": "ac08-4cd1-ac00-d644",
             "hidden": false,
+            "page": "138",
+            "publicationId": "5469-14da-d0a1-6092",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -11064,6 +11240,8 @@
             "name": "Obsidite Rotor Cannon (Obsidite rounds)",
             "id": "c6f7-543a-032f-6630",
             "hidden": false,
+            "page": "138",
+            "publicationId": "5469-14da-d0a1-6092",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -11110,6 +11288,8 @@
             "name": "Needle Pistol",
             "id": "349c-54ea-ea87-de13",
             "hidden": false,
+            "page": "53",
+            "publicationId": "5469-14da-d0a1-6092",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -11213,8 +11393,8 @@
             "name": "Earthshaker cannon",
             "id": "b74b-391b-54d0-8a32",
             "hidden": false,
-            "page": 50,
-            "publicationId": "a5ca-d2f8-fa5a-c120",
+            "page": "109",
+            "publicationId": "adda-966f-f129-ed26",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -11338,8 +11518,8 @@
             "name": "Medusa mortar",
             "id": "a537-b9ca-9b60-ac3a",
             "hidden": false,
-            "page": 50,
-            "publicationId": "a5ca-d2f8-fa5a-c120",
+            "page": "109",
+            "publicationId": "adda-966f-f129-ed26",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -11508,6 +11688,8 @@
             "name": "Gravis Missile Launcher - Frag",
             "id": "e51c-e4b2-39a4-5615",
             "hidden": false,
+            "page": "71",
+            "publicationId": "5469-14da-d0a1-6092",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -11524,6 +11706,8 @@
             "name": "Gravis Missile Launcher - Krak",
             "id": "7651-092c-3306-438a",
             "hidden": false,
+            "page": "71",
+            "publicationId": "5469-14da-d0a1-6092",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -11561,6 +11745,8 @@
             "name": "Volcano Cannon",
             "id": "8b5d-2370-3f29-8ad6",
             "hidden": false,
+            "page": "93",
+            "publicationId": "5469-14da-d0a1-6092",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -11597,6 +11783,8 @@
             "name": "Graviton gauntlet",
             "id": "009f-bd72-d379-4bb2",
             "hidden": false,
+            "page": "90",
+            "publicationId": "5469-14da-d0a1-6092",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -11607,43 +11795,6 @@
               {"name": "D", "$text": "2", "typeId": "6a9d-4feb-065a-33e7"},
               {"name": "Special Rules", "$text": "Shock (Pinned)", "typeId": "ebe0-7b28-b40c-694e"},
               {"name": "Traits", "$text": "Graviton, Power", "typeId": "76e3-c188-bc65-3467"}
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Graviton mace",
-        "id": "5b4a-2c87-eb0f-37a5",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {"name": "Armourbane", "id": "1978-0606-fca1-782b", "hidden": false, "targetId": "36ee-4c54-bced-a696", "type": "rule"},
-          {
-            "name": "Shock (X)",
-            "id": "9a69-70d4-7138-3b8f",
-            "comment": "Pinned",
-            "hidden": false,
-            "targetId": "c6fd-28d0-3f80-672c",
-            "type": "rule",
-            "modifiers": [{"field": "name", "type": "set", "value": "Shock (Pinned)"}]
-          }
-        ],
-        "profiles": [
-          {
-            "name": "Graviton mace",
-            "id": "f69d-772b-0869-8fda",
-            "hidden": false,
-            "typeId": "3587-6dcd-005c-c263",
-            "typeName": "Melee Weapon",
-            "characteristics": [
-              {"name": "IM", "$text": "-1", "typeId": "6eec-4093-f946-1014"},
-              {"name": "AM", "$text": "A", "typeId": "03d0-6094-84f0-e27e"},
-              {"name": "SM", "$text": "+3", "typeId": "4505-de6f-d4ae-6280"},
-              {"name": "AP", "$text": "3", "typeId": "a014-126b-3b7b-27e8"},
-              {"name": "D", "$text": "1", "typeId": "6a9d-4feb-065a-33e7"},
-              {"name": "Special Rules", "$text": "Armourbane, Shock (Pinned)", "typeId": "ebe0-7b28-b40c-694e"},
-              {"name": "Traits", "$text": "Graviton", "typeId": "76e3-c188-bc65-3467"}
             ]
           }
         ]
@@ -11689,6 +11840,8 @@
             "name": "Æther-fire cannon",
             "id": "d334-9834-ded1-a0e7",
             "hidden": false,
+            "page": "234",
+            "publicationId": "e54c-7040-0f35-d85d",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -11727,7 +11880,7 @@
             "name": "Alchem caster",
             "id": "5fae-c049-f3ff-66c2",
             "hidden": false,
-            "page": 207,
+            "page": "208",
             "publicationId": "e54c-7040-0f35-d85d",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
@@ -11804,6 +11957,8 @@
             "name": "Paragon bolter",
             "id": "1843-7f0a-b3ab-190f",
             "hidden": false,
+            "page": "142",
+            "publicationId": "5469-14da-d0a1-6092",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -12153,8 +12308,8 @@
             "name": "Multi-laser",
             "id": "3e25-11c1-4c6e-815c",
             "hidden": false,
-            "page": 52,
-            "publicationId": "a5ca-d2f8-fa5a-c120",
+            "page": "111",
+            "publicationId": "adda-966f-f129-ed26",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -12228,8 +12383,8 @@
             "name": "Blast pistol",
             "id": "0909-9126-48fe-a3f4",
             "hidden": false,
-            "page": 52,
-            "publicationId": "a5ca-d2f8-fa5a-c120",
+            "page": "111",
+            "publicationId": "adda-966f-f129-ed26",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -12309,8 +12464,8 @@
             "name": "Heavy stubber",
             "id": "677a-7aaa-42fc-881f",
             "hidden": false,
-            "page": 51,
-            "publicationId": "a5ca-d2f8-fa5a-c120",
+            "page": "110",
+            "publicationId": "adda-966f-f129-ed26",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -12666,8 +12821,8 @@
             "name": "Gravis multi-laser array",
             "id": "005e-f53b-4a83-82e5",
             "hidden": false,
-            "page": 52,
-            "publicationId": "a5ca-d2f8-fa5a-c120",
+            "page": "111",
+            "publicationId": "adda-966f-f129-ed26",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -12772,6 +12927,8 @@
             "name": "Thunderblast battlecannon",
             "id": "8d71-2266-079d-385a",
             "hidden": false,
+            "page": "51",
+            "publicationId": "a5ca-d2f8-fa5a-c120",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -13037,8 +13194,8 @@
             "name": "Battlecannon",
             "id": "6e09-44e5-40aa-9ac1",
             "hidden": false,
-            "page": 51,
-            "publicationId": "a5ca-d2f8-fa5a-c120",
+            "page": "110",
+            "publicationId": "adda-966f-f129-ed26",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -13149,12 +13306,16 @@
         "comment": "Militia",
         "hidden": false,
         "import": true,
+        "page": "57",
+        "publicationId": "a5ca-d2f8-fa5a-c120",
         "type": "upgrade",
         "profiles": [
           {
             "name": "Paired close combat weapons",
             "id": "e73d-d305-b214-7e57",
             "hidden": false,
+            "page": "57",
+            "publicationId": "a5ca-d2f8-fa5a-c120",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -13455,25 +13616,8 @@
             "type": "rule",
             "modifiers": [{"field": "name", "type": "set", "value": "Overload (1)"}]
           },
-          {"name": "Template", "id": "d5fd-14d2-a7a5-c924", "hidden": false, "targetId": "7df2-9e88-3285-cf6a", "type": "rule"}
-        ],
-        "profiles": [
-          {
-            "name": "Particle shredder",
-            "id": "a8d3-3e66-bd11-37d2",
-            "hidden": false,
-            "typeId": "c591-09ed-3e6f-eb2b",
-            "typeName": "Ranged Weapon",
-            "characteristics": [
-              {"name": "R", "$text": "Template", "typeId": "cdb0-8654-6840-1037"},
-              {"name": "FP", "$text": "1", "typeId": "5037-1f27-1790-e355"},
-              {"name": "RS", "$text": "6", "typeId": "b9da-ee13-79f9-fa63"},
-              {"name": "AP", "$text": "3", "typeId": "7a23-0248-2b94-5951"},
-              {"name": "D", "$text": "1", "typeId": "88c3-1ca5-7dc1-f291"},
-              {"name": "Special Rules", "$text": "Template, Breaching (6+), Overload (1)", "typeId": "5aad-137a-8ee2-63fd"},
-              {"name": "Traits", "$text": "Assault, Particle", "typeId": "1247-79d2-6cc1-8a03"}
-            ]
-          }
+          {"name": "Template", "id": "d5fd-14d2-a7a5-c924", "hidden": false, "targetId": "7df2-9e88-3285-cf6a", "type": "rule"},
+          {"name": "Particle shredder", "id": "efa5-b089-f0cd-c50a", "hidden": false, "targetId": "2a46-f113-88c3-d2e6", "type": "profile"}
         ]
       },
       {
@@ -13487,6 +13631,8 @@
             "name": "Paired Saturnine Disruption Fists",
             "id": "1e88-c3a1-174e-1ddc",
             "hidden": false,
+            "page": "46",
+            "publicationId": "651c-de51-f503-188e",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -13523,6 +13669,8 @@
             "name": "Pair of industrial weapons",
             "id": "f076-1359-4ea3-1a93",
             "hidden": false,
+            "page": "56",
+            "publicationId": "a5ca-d2f8-fa5a-c120",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -13568,6 +13716,8 @@
             "name": "Deathlock",
             "id": "8bef-3047-bcd1-3e24",
             "hidden": false,
+            "page": "10",
+            "publicationId": "59a2-2e27-256e-89e5",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -13614,6 +13764,8 @@
             "name": "Doomlock",
             "id": "b285-de4f-b8f3-b650",
             "hidden": false,
+            "page": "10",
+            "publicationId": "59a2-2e27-256e-89e5",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -13650,6 +13802,8 @@
             "name": "Halo Blade",
             "id": "9ba5-dd36-e921-498a",
             "hidden": false,
+            "page": "10",
+            "publicationId": "59a2-2e27-256e-89e5",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -13676,6 +13830,8 @@
             "name": "Reclaimed autogun",
             "id": "794e-1d58-4dde-ed3c",
             "hidden": false,
+            "page": "10",
+            "publicationId": "59a2-2e27-256e-89e5",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -13702,6 +13858,8 @@
             "name": "Reclaimed autopistol",
             "id": "9a4c-25d8-ff21-cdf2",
             "hidden": false,
+            "page": "10",
+            "publicationId": "59a2-2e27-256e-89e5",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -13728,6 +13886,8 @@
             "name": "Reclaimed lasgun",
             "id": "bfd1-82af-7df3-a676",
             "hidden": false,
+            "page": "10",
+            "publicationId": "59a2-2e27-256e-89e5",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -13754,6 +13914,8 @@
             "name": "Reclaimed laspistol",
             "id": "9569-6d4c-f65c-a3d0",
             "hidden": false,
+            "page": "10",
+            "publicationId": "59a2-2e27-256e-89e5",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -13790,6 +13952,8 @@
             "name": "Reclaimed Shotgun",
             "id": "5140-e021-5c1e-787e",
             "hidden": false,
+            "page": "10",
+            "publicationId": "59a2-2e27-256e-89e5",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -13826,6 +13990,8 @@
             "name": "Reclaimed heavy stubber",
             "id": "4cc3-5bc5-ea5d-9668",
             "hidden": false,
+            "page": "10",
+            "publicationId": "59a2-2e27-256e-89e5",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -13862,6 +14028,8 @@
             "name": "Reclaimed melee weapon",
             "id": "3deb-2989-08cb-92c1",
             "hidden": false,
+            "page": "10",
+            "publicationId": "59a2-2e27-256e-89e5",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -13926,6 +14094,8 @@
             "name": "Voltlock handgun",
             "id": "76f9-d4fe-4ca8-88d3",
             "hidden": false,
+            "page": "41",
+            "publicationId": "19d2-81e2-4215-702c",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -13971,6 +14141,8 @@
             "name": "Rad Charges",
             "id": "57cc-f0dc-d775-4301",
             "hidden": false,
+            "page": "40",
+            "publicationId": "19d2-81e2-4215-702c",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -14007,6 +14179,8 @@
             "name": "Haywire grenades",
             "id": "daf8-0f4b-863c-b9da",
             "hidden": false,
+            "page": "40",
+            "publicationId": "19d2-81e2-4215-702c",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -14044,6 +14218,8 @@
             "name": "Auctorit sceptre",
             "id": "b8ed-701d-42c6-720a",
             "hidden": false,
+            "page": "40",
+            "publicationId": "19d2-81e2-4215-702c",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -14080,6 +14256,8 @@
             "name": "Phase claw",
             "id": "0895-f993-cd93-5e78",
             "hidden": false,
+            "page": "40",
+            "publicationId": "19d2-81e2-4215-702c",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -14152,6 +14330,8 @@
             "name": "Voltlock arquebus",
             "id": "ffa4-2239-3f26-a899",
             "hidden": false,
+            "page": "41",
+            "publicationId": "19d2-81e2-4215-702c",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -14178,6 +14358,8 @@
             "name": "Voltlock arquebus",
             "id": "d000-6be6-5086-26b9",
             "hidden": false,
+            "page": "41",
+            "publicationId": "19d2-81e2-4215-702c",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -14232,6 +14414,8 @@
             "name": "Whirlwind missile launcher - HE missiles",
             "id": "eaa5-604c-c6a4-dc17",
             "hidden": false,
+            "page": "48",
+            "publicationId": "8f40-03eb-b2db-6054",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -14288,6 +14472,8 @@
             "name": "Mole mortar",
             "id": "d7bf-641e-3a9c-aee5",
             "hidden": false,
+            "page": "46",
+            "publicationId": "0eca-ceab-6bad-9248",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -14334,6 +14520,8 @@
             "name": "Purge Incinerator",
             "id": "212d-9b33-a45b-6f24",
             "hidden": false,
+            "page": "43",
+            "publicationId": "c731-1e58-7a7f-930c",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -14369,6 +14557,8 @@
             "name": "Breaching shotgun",
             "id": "ba4a-0e99-e813-cf4a",
             "hidden": false,
+            "page": "45",
+            "publicationId": "c731-1e58-7a7f-930c",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -14404,6 +14594,8 @@
             "name": "Storm Maul",
             "id": "7156-4a49-9fb6-a8a0",
             "hidden": false,
+            "page": "45",
+            "publicationId": "c731-1e58-7a7f-930c",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -14458,6 +14650,8 @@
             "name": "Razorclaw",
             "id": "5b93-3453-50d5-d5be",
             "hidden": false,
+            "page": "47",
+            "publicationId": "3e49-c51c-1b8d-fefe",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -14494,6 +14688,8 @@
             "name": "Hooklash",
             "id": "e006-3fe7-19a6-d8c2",
             "hidden": false,
+            "page": "47",
+            "publicationId": "3e49-c51c-1b8d-fefe",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -14694,6 +14890,8 @@
                 "name": "Meteor hammer",
                 "id": "bb48-1756-46f0-3af8",
                 "hidden": false,
+                "page": "181",
+                "publicationId": "e54c-7040-0f35-d85d",
                 "typeId": "3587-6dcd-005c-c263",
                 "typeName": "Melee Weapon",
                 "characteristics": [
@@ -14768,6 +14966,8 @@
                 "name": "Excoriator chainaxe",
                 "id": "2a3f-8393-bf2d-12f7",
                 "hidden": false,
+                "page": "181",
+                "publicationId": "e54c-7040-0f35-d85d",
                 "typeId": "3587-6dcd-005c-c263",
                 "typeName": "Melee Weapon",
                 "characteristics": [
@@ -14824,6 +15024,8 @@
                 "name": "Paired falax blades",
                 "id": "0f8f-b73b-4a75-bc87",
                 "hidden": false,
+                "page": "181",
+                "publicationId": "e54c-7040-0f35-d85d",
                 "typeId": "3587-6dcd-005c-c263",
                 "typeName": "Melee Weapon",
                 "characteristics": [
@@ -14898,6 +15100,8 @@
                 "name": "Barb-hook lash",
                 "id": "25f2-eb9d-fc87-babb",
                 "hidden": false,
+                "page": "181",
+                "publicationId": "e54c-7040-0f35-d85d",
                 "typeId": "3587-6dcd-005c-c263",
                 "typeName": "Melee Weapon",
                 "characteristics": [

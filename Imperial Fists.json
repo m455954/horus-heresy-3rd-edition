@@ -394,6 +394,8 @@
                     "name": "The Black Sword",
                     "id": "63e9-673a-4624-452b",
                     "hidden": false,
+                    "page": "192",
+                    "publicationId": "b905-0414-1057-bb34",
                     "typeId": "3587-6dcd-005c-c263",
                     "typeName": "Melee Weapon",
                     "characteristics": [
@@ -598,6 +600,8 @@
                     "name": "Storm's Teeth",
                     "id": "9375-98d0-95eb-f6aa",
                     "hidden": false,
+                    "page": "190",
+                    "publicationId": "b905-0414-1057-bb34",
                     "typeId": "3587-6dcd-005c-c263",
                     "typeName": "Melee Weapon",
                     "characteristics": [
@@ -639,6 +643,8 @@
                     "name": "The Voice of Terra",
                     "id": "0b5d-7c26-e71c-a90a",
                     "hidden": false,
+                    "page": "190",
+                    "publicationId": "b905-0414-1057-bb34",
                     "typeId": "c591-09ed-3e6f-eb2b",
                     "typeName": "Ranged Weapon",
                     "characteristics": [
@@ -679,6 +685,8 @@
             "name": "Solarite Power Gauntlet",
             "id": "b8e0-3934-eb64-b463",
             "hidden": false,
+            "page": "185",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -843,6 +851,8 @@
                     "name": "Subjugator",
                     "id": "68ce-b5ea-2050-bfc9",
                     "hidden": false,
+                    "page": "195",
+                    "publicationId": "b905-0414-1057-bb34",
                     "typeId": "3587-6dcd-005c-c263",
                     "typeName": "Melee Weapon",
                     "characteristics": [
@@ -884,6 +894,8 @@
                     "name": "Incineratus",
                     "id": "7533-4916-e548-f0c8",
                     "hidden": false,
+                    "page": "195",
+                    "publicationId": "b905-0414-1057-bb34",
                     "typeId": "c591-09ed-3e6f-eb2b",
                     "typeName": "Ranged Weapon",
                     "characteristics": [
@@ -1661,6 +1673,8 @@
                     "name": "Durenda",
                     "id": "9eb9-8cb8-f6a7-1dd1",
                     "hidden": false,
+                    "page": "196",
+                    "publicationId": "b905-0414-1057-bb34",
                     "typeId": "3587-6dcd-005c-c263",
                     "typeName": "Melee Weapon",
                     "characteristics": [
@@ -1881,6 +1895,8 @@
                 "name": "Hammerblow",
                 "id": "966d-889f-b903-c57c",
                 "hidden": false,
+                "page": "197",
+                "publicationId": "b905-0414-1057-bb34",
                 "typeId": "3587-6dcd-005c-c263",
                 "typeName": "Melee Weapon",
                 "characteristics": [
@@ -2644,6 +2660,8 @@
                     "name": "The Headsman and the Hunter",
                     "id": "c862-7be0-6573-ad12",
                     "hidden": false,
+                    "page": "194",
+                    "publicationId": "b905-0414-1057-bb34",
                     "typeId": "3587-6dcd-005c-c263",
                     "typeName": "Melee Weapon",
                     "characteristics": [

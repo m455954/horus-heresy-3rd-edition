@@ -343,6 +343,8 @@
                     "name": "Exitus rifle",
                     "id": "5cb8-e606-9dc6-c57d",
                     "hidden": false,
+                    "page": "80",
+                    "publicationId": "da4e-9dbd-5ed9-a0e5",
                     "typeId": "c591-09ed-3e6f-eb2b",
                     "typeName": "Ranged Weapon",
                     "characteristics": [
@@ -384,6 +386,8 @@
                     "name": "Assassin’s blade",
                     "id": "462f-0d0e-c2ca-d0e4",
                     "hidden": false,
+                    "page": "80",
+                    "publicationId": "da4e-9dbd-5ed9-a0e5",
                     "typeId": "3587-6dcd-005c-c263",
                     "typeName": "Melee Weapon",
                     "characteristics": [
@@ -426,6 +430,8 @@
                     "name": "Exitus pistol",
                     "id": "982a-b128-f64e-3cf8",
                     "hidden": false,
+                    "page": "80",
+                    "publicationId": "da4e-9dbd-5ed9-a0e5",
                     "typeId": "c591-09ed-3e6f-eb2b",
                     "typeName": "Ranged Weapon",
                     "characteristics": [
@@ -693,6 +699,8 @@
                         "name": "Needle pistol (Secondary)",
                         "id": "5ec8-c4f3-1495-d094",
                         "hidden": false,
+                        "page": "74",
+                        "publicationId": "da4e-9dbd-5ed9-a0e5",
                         "typeId": "c591-09ed-3e6f-eb2b",
                         "typeName": "Ranged Weapon",
                         "characteristics": [
@@ -744,6 +752,8 @@
                     "name": "Neuro-gauntlet",
                     "id": "1053-9fed-9182-f183",
                     "hidden": false,
+                    "page": "74",
+                    "publicationId": "da4e-9dbd-5ed9-a0e5",
                     "typeId": "3587-6dcd-005c-c263",
                     "typeName": "Melee Weapon",
                     "characteristics": [
@@ -777,6 +787,8 @@
             "name": "Bolt pistol (Primary)",
             "id": "1a77-1a46-78b0-66ca",
             "hidden": false,
+            "page": "68",
+            "publicationId": "da4e-9dbd-5ed9-a0e5",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -954,6 +966,8 @@
                     "name": "Neural Shredder",
                     "id": "acd4-eef1-a517-3177",
                     "hidden": false,
+                    "page": "70",
+                    "publicationId": "da4e-9dbd-5ed9-a0e5",
                     "typeId": "c591-09ed-3e6f-eb2b",
                     "typeName": "Ranged Weapon",
                     "characteristics": [
@@ -1022,6 +1036,8 @@
                     "name": "Poison Blades",
                     "id": "831e-619d-cc09-88a8",
                     "hidden": false,
+                    "page": "70",
+                    "publicationId": "da4e-9dbd-5ed9-a0e5",
                     "typeId": "c591-09ed-3e6f-eb2b",
                     "typeName": "Ranged Weapon",
                     "characteristics": [
@@ -1072,6 +1088,8 @@
                     "name": "Phase Sword",
                     "id": "2e98-db82-6251-aac1",
                     "hidden": false,
+                    "page": "70",
+                    "publicationId": "da4e-9dbd-5ed9-a0e5",
                     "typeId": "3587-6dcd-005c-c263",
                     "typeName": "Melee Weapon",
                     "characteristics": [
@@ -1286,6 +1304,8 @@
                     "name": "Animus speculum",
                     "id": "f1cf-c07d-ca37-dc48",
                     "hidden": false,
+                    "page": "72",
+                    "publicationId": "da4e-9dbd-5ed9-a0e5",
                     "typeId": "c591-09ed-3e6f-eb2b",
                     "typeName": "Ranged Weapon",
                     "characteristics": [
@@ -1336,6 +1356,8 @@
                     "name": "Psyk-out bombs",
                     "id": "863b-ec79-b0d1-8541",
                     "hidden": false,
+                    "page": "72",
+                    "publicationId": "da4e-9dbd-5ed9-a0e5",
                     "typeId": "3587-6dcd-005c-c263",
                     "typeName": "Melee Weapon",
                     "characteristics": [
@@ -1582,6 +1604,8 @@
                         "name": "Needlespine launcher (Secondary)",
                         "id": "2c9e-c9f7-34c7-6038",
                         "hidden": false,
+                        "page": "68",
+                        "publicationId": "da4e-9dbd-5ed9-a0e5",
                         "typeId": "c591-09ed-3e6f-eb2b",
                         "typeName": "Ranged Weapon",
                         "characteristics": [
@@ -1634,6 +1658,8 @@
                     "name": "Nemesii blade",
                     "id": "52e6-ac62-6265-b7aa",
                     "hidden": false,
+                    "page": "68",
+                    "publicationId": "da4e-9dbd-5ed9-a0e5",
                     "typeId": "3587-6dcd-005c-c263",
                     "typeName": "Melee Weapon",
                     "characteristics": [
@@ -1845,6 +1871,8 @@
                     "name": "Toxin ejector",
                     "id": "e6e5-7a31-b27e-cdb3",
                     "hidden": false,
+                    "page": "78",
+                    "publicationId": "da4e-9dbd-5ed9-a0e5",
                     "typeId": "c591-09ed-3e6f-eb2b",
                     "typeName": "Ranged Weapon",
                     "characteristics": [
@@ -1913,6 +1941,8 @@
                     "name": "Poison globes",
                     "id": "cb24-1a5f-0983-ec70",
                     "hidden": false,
+                    "page": "78",
+                    "publicationId": "da4e-9dbd-5ed9-a0e5",
                     "typeId": "c591-09ed-3e6f-eb2b",
                     "typeName": "Ranged Weapon",
                     "characteristics": [
@@ -1963,6 +1993,8 @@
                     "name": "Hookfang",
                     "id": "ef70-23e2-7508-e1c2",
                     "hidden": false,
+                    "page": "78",
+                    "publicationId": "da4e-9dbd-5ed9-a0e5",
                     "typeId": "3587-6dcd-005c-c263",
                     "typeName": "Melee Weapon",
                     "characteristics": [
@@ -2206,6 +2238,8 @@
                     "name": "Laspistol",
                     "id": "ff82-4294-922f-fccb",
                     "hidden": false,
+                    "page": "76",
+                    "publicationId": "da4e-9dbd-5ed9-a0e5",
                     "typeId": "c591-09ed-3e6f-eb2b",
                     "typeName": "Ranged Weapon",
                     "characteristics": [
@@ -2265,6 +2299,8 @@
                     "name": "Sympatic dataspikes",
                     "id": "3a5c-7aa5-8e63-54b8",
                     "hidden": false,
+                    "page": "76",
+                    "publicationId": "da4e-9dbd-5ed9-a0e5",
                     "typeId": "3587-6dcd-005c-c263",
                     "typeName": "Melee Weapon",
                     "characteristics": [

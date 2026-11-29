@@ -434,6 +434,8 @@
                 "name": "Forgebreaker",
                 "id": "6976-aec9-c284-97c3",
                 "hidden": false,
+                "page": "232",
+                "publicationId": "b905-0414-1057-bb34",
                 "typeId": "3587-6dcd-005c-c263",
                 "typeName": "Melee Weapon",
                 "characteristics": [
@@ -498,6 +500,8 @@
                 "name": "The Medusan Carapace - Alpha-12",
                 "id": "cfa0-a1de-325f-7fd8",
                 "hidden": false,
+                "page": "232",
+                "publicationId": "b905-0414-1057-bb34",
                 "typeId": "c591-09ed-3e6f-eb2b",
                 "typeName": "Ranged Weapon",
                 "characteristics": [
@@ -514,6 +518,8 @@
                 "name": "The Medusan Carapace Epsilon-415",
                 "id": "deb1-8042-beda-d985",
                 "hidden": false,
+                "page": "232",
+                "publicationId": "b905-0414-1057-bb34",
                 "typeId": "c591-09ed-3e6f-eb2b",
                 "typeName": "Ranged Weapon",
                 "characteristics": [
@@ -530,6 +536,8 @@
                 "name": "The Medusan Carapace - Phi-71",
                 "id": "4b79-371b-68cf-9972",
                 "hidden": false,
+                "page": "232",
+                "publicationId": "b905-0414-1057-bb34",
                 "typeId": "c591-09ed-3e6f-eb2b",
                 "typeName": "Ranged Weapon",
                 "characteristics": [
@@ -625,6 +633,8 @@
             "name": "Artificer Power Axe",
             "id": "10b1-d3fc-0619-8116",
             "hidden": false,
+            "page": "229",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -1515,6 +1525,8 @@
                 "name": "Storm's Wrath",
                 "id": "9547-aff3-81a2-e30b",
                 "hidden": false,
+                "page": "234",
+                "publicationId": "b905-0414-1057-bb34",
                 "typeId": "c591-09ed-3e6f-eb2b",
                 "typeName": "Ranged Weapon",
                 "characteristics": [
@@ -1555,6 +1567,8 @@
                 "name": "Albian power gladius",
                 "id": "6079-8c27-16c7-8ae7",
                 "hidden": false,
+                "page": "234",
+                "publicationId": "b905-0414-1057-bb34",
                 "typeId": "3587-6dcd-005c-c263",
                 "typeName": "Melee Weapon",
                 "characteristics": [

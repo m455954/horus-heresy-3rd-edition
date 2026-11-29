@@ -548,6 +548,8 @@
                     "name": "The Sword of Oblivion",
                     "id": "070c-20ba-a134-c0df",
                     "hidden": false,
+                    "page": "60",
+                    "publicationId": "da4e-9dbd-5ed9-a0e5",
                     "typeId": "3587-6dcd-005c-c263",
                     "typeName": "Melee Weapon",
                     "characteristics": [
@@ -1085,6 +1087,8 @@
             "name": "Execution blade",
             "id": "1eca-c9a9-14e9-5c73",
             "hidden": false,
+            "page": "119",
+            "publicationId": "da4e-9dbd-5ed9-a0e5",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -1256,6 +1260,8 @@
                     "name": "Hellion heavy cannon array",
                     "id": "eb92-cfa2-8978-e316",
                     "hidden": false,
+                    "page": "115",
+                    "publicationId": "da4e-9dbd-5ed9-a0e5",
                     "typeId": "c591-09ed-3e6f-eb2b",
                     "typeName": "Ranged Weapon",
                     "characteristics": [
@@ -1306,6 +1312,8 @@
             "name": "Vratine heavy missiles",
             "id": "5fb1-d9e4-e9c9-1add",
             "hidden": false,
+            "page": "115",
+            "publicationId": "da4e-9dbd-5ed9-a0e5",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [

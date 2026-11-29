@@ -343,6 +343,8 @@
             "name": "Aquila Macro Cannon",
             "id": "45c5-5150-066f-b01d",
             "hidden": false,
+            "page": "203",
+            "publicationId": "5469-14da-d0a1-6092",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -391,6 +393,8 @@
             "name": "Primus turbo laser",
             "id": "647f-cd54-c4bf-eb14",
             "hidden": false,
+            "page": "204",
+            "publicationId": "5469-14da-d0a1-6092",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -434,6 +438,8 @@
             "name": "Vengeance battlecannon",
             "id": "b0c9-54e3-d515-47a9",
             "hidden": false,
+            "page": "195",
+            "publicationId": "5469-14da-d0a1-6092",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -475,6 +481,8 @@
             "name": "Avenger bolt cannon",
             "id": "bf8b-534a-307e-bb1f",
             "hidden": false,
+            "page": "195",
+            "publicationId": "5469-14da-d0a1-6092",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -511,6 +519,8 @@
             "name": "Heavy bolter array",
             "id": "1769-27c8-d5b5-58ef",
             "hidden": false,
+            "page": "196",
+            "publicationId": "5469-14da-d0a1-6092",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -548,6 +558,8 @@
             "name": "Heavy flamer array",
             "id": "db93-e95e-1095-1a40",
             "hidden": false,
+            "page": "196",
+            "publicationId": "5469-14da-d0a1-6092",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -577,6 +589,8 @@
             "name": "Icarus lascannon array",
             "id": "1252-122b-ccd7-e470",
             "hidden": false,
+            "page": "200",
+            "publicationId": "5469-14da-d0a1-6092",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -606,6 +620,8 @@
             "name": "Twin Icarus lascannon",
             "id": "f5b6-a758-a1c1-43f7",
             "hidden": false,
+            "page": "201",
+            "publicationId": "5469-14da-d0a1-6092",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [

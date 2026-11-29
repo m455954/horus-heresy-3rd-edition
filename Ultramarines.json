@@ -1205,6 +1205,8 @@
             "name": "The Arbitrator",
             "id": "5a63-fa06-0178-6a7d",
             "hidden": false,
+            "page": "248",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -1248,6 +1250,8 @@
             "name": "The Gladius Incandor",
             "id": "552c-4e2d-cc3e-13dd",
             "hidden": false,
+            "page": "248",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -1274,6 +1278,8 @@
             "name": "The Hand of Dominion",
             "id": "a0e2-834d-d2fe-0014",
             "hidden": false,
+            "page": "248",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -1317,6 +1323,8 @@
             "name": "Phaeton",
             "id": "3a7a-c53c-14f1-26dc",
             "hidden": false,
+            "page": "250",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -2734,6 +2742,8 @@
             "name": "Argean power sword",
             "id": "dfe4-0dce-ca17-07ec",
             "hidden": false,
+            "page": "119",
+            "publicationId": "5469-14da-d0a1-6092",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -2803,6 +2813,8 @@
             "name": "Fulmentarus Missile Array - Splinter missiles",
             "id": "db54-4b6a-93d1-ddcb",
             "hidden": false,
+            "page": "120",
+            "publicationId": "5469-14da-d0a1-6092",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -2819,6 +2831,8 @@
             "name": "Fulmentarus Missile Array - Hellfire plasma missiles",
             "id": "b092-8237-ce8a-a77a",
             "hidden": false,
+            "page": "120",
+            "publicationId": "5469-14da-d0a1-6092",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -2855,6 +2869,8 @@
             "name": "Mortifier Bolter",
             "id": "d535-f8af-1126-f563",
             "hidden": false,
+            "page": "121",
+            "publicationId": "5469-14da-d0a1-6092",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [

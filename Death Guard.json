@@ -681,6 +681,8 @@
                     "name": "Lakrimae",
                     "id": "6160-59ad-e2eb-38a5",
                     "hidden": false,
+                    "page": "206",
+                    "publicationId": "e54c-7040-0f35-d85d",
                     "typeId": "3587-6dcd-005c-c263",
                     "typeName": "Melee Weapon",
                     "characteristics": [
@@ -733,6 +735,8 @@
                     "name": "Slaker",
                     "id": "8247-85aa-0673-14d0",
                     "hidden": false,
+                    "page": "206",
+                    "publicationId": "e54c-7040-0f35-d85d",
                     "typeId": "c591-09ed-3e6f-eb2b",
                     "typeName": "Ranged Weapon",
                     "characteristics": [

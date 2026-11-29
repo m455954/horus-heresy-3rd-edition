@@ -452,6 +452,8 @@
                     "name": "Libertas",
                     "id": "45f8-f0b5-61cf-5e01",
                     "hidden": false,
+                    "page": "142",
+                    "publicationId": "5469-14da-d0a1-6092",
                     "typeId": "3587-6dcd-005c-c263",
                     "typeName": "Melee Weapon",
                     "characteristics": [
@@ -701,6 +703,8 @@
                     "name": "Polaris",
                     "id": "30ea-88ea-e882-3b9d",
                     "hidden": false,
+                    "page": "144",
+                    "publicationId": "5469-14da-d0a1-6092",
                     "typeId": "3587-6dcd-005c-c263",
                     "typeName": "Melee Weapon",
                     "characteristics": [

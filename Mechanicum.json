@@ -1426,6 +1426,8 @@
                 "name": "The Vodian Sceptre",
                 "id": "328d-c640-5fba-f5c1",
                 "hidden": false,
+                "page": "111",
+                "publicationId": "4dc3-3347-238d-99b5",
                 "typeId": "3587-6dcd-005c-c263",
                 "typeName": "Melee Weapon",
                 "characteristics": [
@@ -1467,6 +1469,8 @@
                 "name": "Scorian talons",
                 "id": "19b9-5d4a-8d3b-cfc9",
                 "hidden": false,
+                "page": "111",
+                "publicationId": "4dc3-3347-238d-99b5",
                 "typeId": "3587-6dcd-005c-c263",
                 "typeName": "Melee Weapon",
                 "characteristics": [
@@ -3529,6 +3533,8 @@
                 "name": "Scyllax combat array",
                 "id": "38cc-880d-ecaa-9a36",
                 "hidden": false,
+                "page": "110",
+                "publicationId": "4dc3-3347-238d-99b5",
                 "typeId": "3587-6dcd-005c-c263",
                 "typeName": "Melee Weapon",
                 "characteristics": [
@@ -4591,6 +4597,8 @@
                 "name": "Domitar fists",
                 "id": "148f-4600-4d27-5121",
                 "hidden": false,
+                "page": "110",
+                "publicationId": "4dc3-3347-238d-99b5",
                 "typeId": "3587-6dcd-005c-c263",
                 "typeName": "Melee Weapon",
                 "characteristics": [
@@ -6673,6 +6681,8 @@
                         "name": "Pair of Ursarax claws",
                         "id": "6019-95c6-e43f-c81f",
                         "hidden": false,
+                        "page": "110",
+                        "publicationId": "4dc3-3347-238d-99b5",
                         "typeId": "3587-6dcd-005c-c263",
                         "typeName": "Melee Weapon",
                         "characteristics": [
@@ -6700,6 +6710,8 @@
                         "name": "Pair of Ursarax fists",
                         "id": "72a5-dace-c6be-bd9c",
                         "hidden": false,
+                        "page": "110",
+                        "publicationId": "4dc3-3347-238d-99b5",
                         "typeId": "3587-6dcd-005c-c263",
                         "typeName": "Melee Weapon",
                         "characteristics": [
@@ -6862,6 +6874,8 @@
                         "name": "Pair of Ursarax claws",
                         "id": "6e81-9414-ab61-c291",
                         "hidden": false,
+                        "page": "110",
+                        "publicationId": "4dc3-3347-238d-99b5",
                         "typeId": "3587-6dcd-005c-c263",
                         "typeName": "Melee Weapon",
                         "characteristics": [
@@ -6889,6 +6903,8 @@
                         "name": "Pair of Ursarax fists",
                         "id": "fcb4-6af7-18e3-8c50",
                         "hidden": false,
+                        "page": "110",
+                        "publicationId": "4dc3-3347-238d-99b5",
                         "typeId": "3587-6dcd-005c-c263",
                         "typeName": "Melee Weapon",
                         "characteristics": [
@@ -8312,6 +8328,8 @@
                             "name": "2) Moirax conversion beamer <15",
                             "id": "322f-ee89-4a44-ace2",
                             "hidden": false,
+                            "page": "106",
+                            "publicationId": "4dc3-3347-238d-99b5",
                             "typeId": "c591-09ed-3e6f-eb2b",
                             "typeName": "Ranged Weapon",
                             "characteristics": [
@@ -8328,6 +8346,8 @@
                             "name": "1) Moirax conversion beamer 15-30",
                             "id": "a342-3f18-e3bb-bac4",
                             "hidden": false,
+                            "page": "106",
+                            "publicationId": "4dc3-3347-238d-99b5",
                             "typeId": "c591-09ed-3e6f-eb2b",
                             "typeName": "Ranged Weapon",
                             "characteristics": [
@@ -8344,6 +8364,8 @@
                             "name": "3) Moirax conversion beamer >30-45",
                             "id": "fb5c-b594-9b14-a4d2",
                             "hidden": false,
+                            "page": "106",
+                            "publicationId": "4dc3-3347-238d-99b5",
                             "typeId": "c591-09ed-3e6f-eb2b",
                             "typeName": "Ranged Weapon",
                             "characteristics": [
@@ -10489,6 +10511,8 @@
                     "name": "Vultarax missile-launcher - Airburst",
                     "id": "247d-86a9-e8e9-8084",
                     "hidden": false,
+                    "page": "108",
+                    "publicationId": "4dc3-3347-238d-99b5",
                     "typeId": "c591-09ed-3e6f-eb2b",
                     "typeName": "Ranged Weapon",
                     "characteristics": [
@@ -10547,6 +10571,8 @@
                     "name": "Vultarax missile-launcher - Shaped Charge",
                     "id": "3d78-0a17-a25c-66dc",
                     "hidden": false,
+                    "page": "108",
+                    "publicationId": "4dc3-3347-238d-99b5",
                     "typeId": "c591-09ed-3e6f-eb2b",
                     "typeName": "Ranged Weapon",
                     "characteristics": [
@@ -10782,6 +10808,8 @@
                     "name": "Impaler harpoon",
                     "id": "8875-5015-ae38-1be4",
                     "hidden": false,
+                    "page": "109",
+                    "publicationId": "4dc3-3347-238d-99b5",
                     "typeId": "c591-09ed-3e6f-eb2b",
                     "typeName": "Ranged Weapon",
                     "characteristics": [
@@ -11561,6 +11589,8 @@
                     "name": "Soulburner petard",
                     "id": "3402-f56e-71d9-df08",
                     "hidden": false,
+                    "page": "109",
+                    "publicationId": "4dc3-3347-238d-99b5",
                     "typeId": "c591-09ed-3e6f-eb2b",
                     "typeName": "Ranged Weapon",
                     "characteristics": [
@@ -11603,6 +11633,8 @@
                     "name": "Butcher cannon",
                     "id": "b3b0-c70b-1ba8-76ae",
                     "hidden": false,
+                    "page": "105",
+                    "publicationId": "4dc3-3347-238d-99b5",
                     "typeId": "c591-09ed-3e6f-eb2b",
                     "typeName": "Ranged Weapon",
                     "characteristics": [
@@ -11721,6 +11753,8 @@
                     "name": "Soulburner petard",
                     "id": "b8b6-152a-ce89-6216",
                     "hidden": false,
+                    "page": "109",
+                    "publicationId": "4dc3-3347-238d-99b5",
                     "typeId": "c591-09ed-3e6f-eb2b",
                     "typeName": "Ranged Weapon",
                     "characteristics": [
@@ -11763,6 +11797,8 @@
                     "name": "Butcher cannon",
                     "id": "7bcf-02c6-81ef-e533",
                     "hidden": false,
+                    "page": "105",
+                    "publicationId": "4dc3-3347-238d-99b5",
                     "typeId": "c591-09ed-3e6f-eb2b",
                     "typeName": "Ranged Weapon",
                     "characteristics": [
@@ -12178,6 +12214,8 @@
                 "name": "Hellcrusher claws",
                 "id": "5c7d-538a-3505-61b8",
                 "hidden": false,
+                "page": "111",
+                "publicationId": "4dc3-3347-238d-99b5",
                 "typeId": "3587-6dcd-005c-c263",
                 "typeName": "Melee Weapon",
                 "characteristics": [
@@ -12229,6 +12267,8 @@
                 "name": "Twin hellmaw cannon",
                 "id": "a9e5-7611-2c84-2738",
                 "hidden": false,
+                "page": "109",
+                "publicationId": "4dc3-3347-238d-99b5",
                 "typeId": "c591-09ed-3e6f-eb2b",
                 "typeName": "Ranged Weapon",
                 "characteristics": [
@@ -12279,6 +12319,8 @@
                 "name": "Scorpion cannon",
                 "id": "f055-eb55-7ffa-a58e",
                 "hidden": false,
+                "page": "105",
+                "publicationId": "4dc3-3347-238d-99b5",
                 "typeId": "c591-09ed-3e6f-eb2b",
                 "typeName": "Ranged Weapon",
                 "characteristics": [
@@ -12330,6 +12372,8 @@
                 "name": "Despoiler cannon",
                 "id": "b0fa-994a-532b-2014",
                 "hidden": false,
+                "page": "109",
+                "publicationId": "4dc3-3347-238d-99b5",
                 "typeId": "c591-09ed-3e6f-eb2b",
                 "typeName": "Ranged Weapon",
                 "characteristics": [
@@ -12717,6 +12761,8 @@
                 "name": "Liquifractor",
                 "id": "b5c7-edff-89c7-0639",
                 "hidden": false,
+                "page": "73",
+                "publicationId": "4dc3-3347-238d-99b5",
                 "typeId": "c591-09ed-3e6f-eb2b",
                 "typeName": "Ranged Weapon",
                 "characteristics": [
@@ -13055,6 +13101,8 @@
                 "name": "Kytan gatling cannon",
                 "id": "83b8-209a-5570-9d95",
                 "hidden": false,
+                "page": "105",
+                "publicationId": "4dc3-3347-238d-99b5",
                 "typeId": "c591-09ed-3e6f-eb2b",
                 "typeName": "Ranged Weapon",
                 "characteristics": [
@@ -13096,6 +13144,8 @@
                 "name": "Cleaver of Slaughter",
                 "id": "4ba8-ea10-7b16-9bd1",
                 "hidden": false,
+                "page": "111",
+                "publicationId": "4dc3-3347-238d-99b5",
                 "typeId": "3587-6dcd-005c-c263",
                 "typeName": "Melee Weapon",
                 "characteristics": [
@@ -13628,6 +13678,8 @@
                     "name": "Mitra-lock",
                     "id": "8b1c-7655-87a7-0935",
                     "hidden": false,
+                    "page": "176",
+                    "publicationId": "5469-14da-d0a1-6092",
                     "typeId": "c591-09ed-3e6f-eb2b",
                     "typeName": "Ranged Weapon",
                     "characteristics": [
@@ -13906,6 +13958,8 @@
                             "name": "Paired light autocannons",
                             "id": "234d-b792-2da6-b1bc",
                             "hidden": false,
+                            "page": "177",
+                            "publicationId": "5469-14da-d0a1-6092",
                             "typeId": "c591-09ed-3e6f-eb2b",
                             "typeName": "Ranged Weapon",
                             "characteristics": [
@@ -13935,6 +13989,8 @@
                         "name": "Pair of Arc scourges",
                         "id": "a328-e8da-348a-5222",
                         "hidden": false,
+                        "page": "177",
+                        "publicationId": "5469-14da-d0a1-6092",
                         "typeId": "3587-6dcd-005c-c263",
                         "typeName": "Melee Weapon",
                         "characteristics": [
@@ -14154,6 +14210,8 @@
                             "name": "Paired light autocannons",
                             "id": "6006-c131-5724-2ec7",
                             "hidden": false,
+                            "page": "177",
+                            "publicationId": "5469-14da-d0a1-6092",
                             "typeId": "c591-09ed-3e6f-eb2b",
                             "typeName": "Ranged Weapon",
                             "characteristics": [
@@ -14183,6 +14241,8 @@
                         "name": "Pair of Arc scourges",
                         "id": "79a0-19cc-ba8d-f294",
                         "hidden": false,
+                        "page": "177",
+                        "publicationId": "5469-14da-d0a1-6092",
                         "typeId": "3587-6dcd-005c-c263",
                         "typeName": "Melee Weapon",
                         "characteristics": [
@@ -14906,6 +14966,8 @@
                         "name": "Twin irad-cleanser",
                         "id": "8b17-6a1c-238f-ffca",
                         "hidden": false,
+                        "page": "181",
+                        "publicationId": "5469-14da-d0a1-6092",
                         "typeId": "c591-09ed-3e6f-eb2b",
                         "typeName": "Ranged Weapon",
                         "characteristics": [
@@ -14987,6 +15049,8 @@
                         "name": "Graviton imploder",
                         "id": "257b-7ccc-0c63-017d",
                         "hidden": false,
+                        "page": "181",
+                        "publicationId": "5469-14da-d0a1-6092",
                         "typeId": "c591-09ed-3e6f-eb2b",
                         "typeName": "Ranged Weapon",
                         "characteristics": [

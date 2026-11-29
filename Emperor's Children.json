@@ -808,6 +808,8 @@
                     "name": "Decapitating Slashes",
                     "id": "c37e-7146-981e-c19e",
                     "hidden": false,
+                    "page": "132",
+                    "publicationId": "e54c-7040-0f35-d85d",
                     "typeId": "3587-6dcd-005c-c263",
                     "typeName": "Melee Weapon",
                     "characteristics": [
@@ -824,6 +826,8 @@
                     "name": "Sundering Blows",
                     "id": "956f-2b6c-b75b-59d3",
                     "hidden": false,
+                    "page": "132",
+                    "publicationId": "e54c-7040-0f35-d85d",
                     "typeId": "3587-6dcd-005c-c263",
                     "typeName": "Melee Weapon",
                     "characteristics": [
@@ -1062,6 +1066,8 @@
                     "name": "Glory Aeterna",
                     "id": "b8a0-e2db-94ab-c596",
                     "hidden": false,
+                    "page": "134",
+                    "publicationId": "e54c-7040-0f35-d85d",
                     "typeId": "3587-6dcd-005c-c263",
                     "typeName": "Melee Weapon",
                     "characteristics": [
@@ -1113,6 +1119,8 @@
                     "name": "Death Scream",
                     "id": "4a50-a5cc-dad8-ff2a",
                     "hidden": false,
+                    "page": "134",
+                    "publicationId": "e54c-7040-0f35-d85d",
                     "typeId": "c591-09ed-3e6f-eb2b",
                     "typeName": "Ranged Weapon",
                     "characteristics": [
@@ -1328,6 +1336,8 @@
                     "name": "Blades of Lucius",
                     "id": "be98-84d9-0773-cbf1",
                     "hidden": false,
+                    "page": "135",
+                    "publicationId": "e54c-7040-0f35-d85d",
                     "typeId": "3587-6dcd-005c-c263",
                     "typeName": "Melee Weapon",
                     "characteristics": [
@@ -1574,6 +1584,8 @@
                     "name": "Charnabal broadsword",
                     "id": "d953-5296-efc8-f010",
                     "hidden": false,
+                    "page": "136",
+                    "publicationId": "e54c-7040-0f35-d85d",
                     "typeId": "3587-6dcd-005c-c263",
                     "typeName": "Melee Weapon",
                     "characteristics": [
@@ -2828,6 +2840,8 @@
             "name": "The Cacophony",
             "id": "68e9-ee5b-694e-be33",
             "hidden": false,
+            "page": "139",
+            "publicationId": "e54c-7040-0f35-d85d",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [

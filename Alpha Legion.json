@@ -3355,6 +3355,8 @@
                 "name": "The Prince",
                 "id": "6e64-2261-cc10-4174",
                 "hidden": false,
+                "page": "298",
+                "publicationId": "e54c-7040-0f35-d85d",
                 "typeId": "3587-6dcd-005c-c263",
                 "typeName": "Melee Weapon",
                 "characteristics": [
@@ -3371,6 +3373,8 @@
                 "name": "The Prophet",
                 "id": "9192-9c9e-6c0d-050e",
                 "hidden": false,
+                "page": "298",
+                "publicationId": "e54c-7040-0f35-d85d",
                 "typeId": "3587-6dcd-005c-c263",
                 "typeName": "Melee Weapon",
                 "characteristics": [
@@ -4300,6 +4304,8 @@
                 "name": "The Instrument - Rapid shot",
                 "id": "c989-03da-02fb-bd4b",
                 "hidden": false,
+                "page": "302",
+                "publicationId": "e54c-7040-0f35-d85d",
                 "typeId": "c591-09ed-3e6f-eb2b",
                 "typeName": "Ranged Weapon",
                 "characteristics": [
@@ -4316,6 +4322,8 @@
                 "name": "The Instrument - Execution shot",
                 "id": "b667-8e38-9a67-bf57",
                 "hidden": false,
+                "page": "302",
+                "publicationId": "e54c-7040-0f35-d85d",
                 "typeId": "c591-09ed-3e6f-eb2b",
                 "typeName": "Ranged Weapon",
                 "characteristics": [
@@ -5166,6 +5174,8 @@
                 "name": "The Hydra's Spite",
                 "id": "6c95-7fb3-0cd2-760d",
                 "hidden": false,
+                "page": "297",
+                "publicationId": "e54c-7040-0f35-d85d",
                 "typeId": "c591-09ed-3e6f-eb2b",
                 "typeName": "Ranged Weapon",
                 "characteristics": [
@@ -5217,6 +5227,8 @@
                 "name": "The Pale Spear",
                 "id": "a1f3-ee5d-4c9d-1aef",
                 "hidden": false,
+                "page": "296",
+                "publicationId": "e54c-7040-0f35-d85d",
                 "typeId": "3587-6dcd-005c-c263",
                 "typeName": "Melee Weapon",
                 "characteristics": [
@@ -5258,6 +5270,8 @@
                 "name": "The Pythian Scales",
                 "id": "b2e6-5938-db71-99c8",
                 "hidden": false,
+                "page": "296",
+                "publicationId": "e54c-7040-0f35-d85d",
                 "typeId": "5ec5-e0c3-1701-6f16",
                 "typeName": "Wargear",
                 "characteristics": [
@@ -5448,6 +5462,8 @@
                 "name": "Rime-shard",
                 "id": "d9c4-2b6e-b625-80e7",
                 "hidden": false,
+                "page": "140",
+                "publicationId": "5469-14da-d0a1-6092",
                 "typeId": "3587-6dcd-005c-c263",
                 "typeName": "Melee Weapon",
                 "characteristics": [

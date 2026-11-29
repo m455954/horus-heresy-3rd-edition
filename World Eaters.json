@@ -175,6 +175,26 @@
           {"name": "Asset Point(s)", "typeId": "57e3-1031-7d4d-5ae3", "value": 0},
           {"name": "Reaction Point(s)", "typeId": "c9ba-097e-c47f-ecc2", "value": 0}
         ],
+        "entryLinks": [
+          {
+            "name": "Frag grenades",
+            "id": "65c5-293e-9efb-6ded",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 4,
+            "targetId": "60e4-ca33-2e68-9afc",
+            "type": "selectionEntry"
+          },
+          {
+            "name": "Krak grenades",
+            "id": "0efa-f81f-b7ef-69a8",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 5,
+            "targetId": "fa20-82bc-c7de-9e97",
+            "type": "selectionEntry"
+          }
+        ],
         "infoLinks": [
           {"name": "[Allegiance]", "id": "5010-6939-32d7-946e", "hidden": false, "targetId": "bb66-f1f6-4d65-5a07", "type": "profile"},
           {"name": "[Legiones Astartes]", "id": "380a-54da-e4aa-d706", "hidden": false, "targetId": "641c-ca0a-7093-4525", "type": "profile"},
@@ -338,6 +358,8 @@
                 "name": "Gorefather & Gorechild",
                 "id": "65ac-97d1-dcc3-067b",
                 "hidden": false,
+                "page": "186",
+                "publicationId": "e54c-7040-0f35-d85d",
                 "typeId": "3587-6dcd-005c-c263",
                 "typeName": "Melee Weapon",
                 "characteristics": [
@@ -357,6 +379,7 @@
             "id": "c547-1104-0c83-5e4c",
             "hidden": false,
             "import": true,
+            "sortIndex": 3,
             "type": "upgrade",
             "constraints": [
               {"id": "de10-7506-87a3-a831", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
@@ -367,6 +390,8 @@
                 "name": "The Spite Furnace",
                 "id": "723d-924c-abaa-df9d",
                 "hidden": false,
+                "page": "186",
+                "publicationId": "e54c-7040-0f35-d85d",
                 "typeId": "c591-09ed-3e6f-eb2b",
                 "typeName": "Ranged Weapon",
                 "characteristics": [
@@ -1034,6 +1059,8 @@
                         "name": "Butcher power axes",
                         "id": "1fe5-6d9f-a544-a75f",
                         "hidden": false,
+                        "page": "192",
+                        "publicationId": "e54c-7040-0f35-d85d",
                         "typeId": "3587-6dcd-005c-c263",
                         "typeName": "Melee Weapon",
                         "characteristics": [
@@ -1077,6 +1104,8 @@
                         "name": "Butcher Chainfists",
                         "id": "5cf1-a077-ddfb-2486",
                         "hidden": false,
+                        "page": "192",
+                        "publicationId": "e54c-7040-0f35-d85d",
                         "typeId": "3587-6dcd-005c-c263",
                         "typeName": "Melee Weapon",
                         "characteristics": [
@@ -1342,6 +1371,8 @@
                         "name": "Butcher power axes",
                         "id": "a605-8b83-ad46-8d00",
                         "hidden": false,
+                        "page": "192",
+                        "publicationId": "e54c-7040-0f35-d85d",
                         "typeId": "3587-6dcd-005c-c263",
                         "typeName": "Melee Weapon",
                         "characteristics": [
@@ -1564,6 +1595,8 @@
                 "name": "Fleet service pistol",
                 "id": "2bfb-ce6d-c884-7136",
                 "hidden": false,
+                "page": "190",
+                "publicationId": "e54c-7040-0f35-d85d",
                 "typeId": "c591-09ed-3e6f-eb2b",
                 "typeName": "Ranged Weapon",
                 "characteristics": [
@@ -1594,6 +1627,8 @@
                 "name": "The Conqueror's Bite",
                 "id": "8774-0fb9-3419-a907",
                 "hidden": false,
+                "page": "190",
+                "publicationId": "e54c-7040-0f35-d85d",
                 "typeId": "3587-6dcd-005c-c263",
                 "typeName": "Melee Weapon",
                 "characteristics": [
@@ -1649,6 +1684,8 @@
                 "name": "Guns of the Conquerer",
                 "id": "f71e-9247-8d4d-4b90",
                 "hidden": false,
+                "page": "191",
+                "publicationId": "e54c-7040-0f35-d85d",
                 "typeId": "c591-09ed-3e6f-eb2b",
                 "typeName": "Ranged Weapon",
                 "characteristics": [
@@ -1830,6 +1867,8 @@
                 "name": "Blades of the Red Angel - Crushing Blows",
                 "id": "a9ca-8472-2bbc-9311",
                 "hidden": false,
+                "page": "188",
+                "publicationId": "e54c-7040-0f35-d85d",
                 "typeId": "3587-6dcd-005c-c263",
                 "typeName": "Melee Weapon",
                 "characteristics": [
@@ -1846,6 +1885,8 @@
                 "name": "Blades of the Red Angel - Eviscerating Slashes",
                 "id": "f3df-77cc-5fb4-201d",
                 "hidden": false,
+                "page": "188",
+                "publicationId": "e54c-7040-0f35-d85d",
                 "typeId": "3587-6dcd-005c-c263",
                 "typeName": "Melee Weapon",
                 "characteristics": [
@@ -2075,6 +2116,8 @@
                     "name": "The Cutter",
                     "id": "ace0-384d-f1a2-b374",
                     "hidden": false,
+                    "page": "189",
+                    "publicationId": "e54c-7040-0f35-d85d",
                     "typeId": "3587-6dcd-005c-c263",
                     "typeName": "Melee Weapon",
                     "characteristics": [
@@ -2151,6 +2194,8 @@
                     "name": "Gorechild Reforged",
                     "id": "a9db-9e39-77ef-6efa",
                     "hidden": false,
+                    "page": "189",
+                    "publicationId": "e54c-7040-0f35-d85d",
                     "typeId": "3587-6dcd-005c-c263",
                     "typeName": "Melee Weapon",
                     "characteristics": [

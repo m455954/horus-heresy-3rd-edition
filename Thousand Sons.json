@@ -438,6 +438,8 @@
                     "name": "Psyfire Serpenta",
                     "id": "5ef1-d183-36c4-d65a",
                     "hidden": false,
+                    "page": "226",
+                    "publicationId": "e54c-7040-0f35-d85d",
                     "typeId": "c591-09ed-3e6f-eb2b",
                     "typeName": "Ranged Weapon",
                     "characteristics": [
@@ -478,6 +480,8 @@
                     "name": "The Blade of Ahn-nunurta",
                     "id": "9082-9904-f012-1675",
                     "hidden": false,
+                    "page": "226",
+                    "publicationId": "e54c-7040-0f35-d85d",
                     "typeId": "3587-6dcd-005c-c263",
                     "typeName": "Melee Weapon",
                     "characteristics": [
@@ -814,6 +818,8 @@
                     "name": "The Corvidaen Sceptre",
                     "id": "3c6d-bff2-5443-646e",
                     "hidden": false,
+                    "page": "228",
+                    "publicationId": "e54c-7040-0f35-d85d",
                     "typeId": "3587-6dcd-005c-c263",
                     "typeName": "Melee Weapon",
                     "characteristics": [
@@ -1081,6 +1087,8 @@
                     "name": "The Reliquary of Dust",
                     "id": "152d-9772-1f02-abc5",
                     "hidden": false,
+                    "page": "229",
+                    "publicationId": "e54c-7040-0f35-d85d",
                     "typeId": "c591-09ed-3e6f-eb2b",
                     "typeName": "Ranged Weapon",
                     "characteristics": [
@@ -1097,6 +1105,8 @@
                     "name": "The Reliquary of Dust",
                     "id": "2267-8bc0-4242-514c",
                     "hidden": false,
+                    "page": "229",
+                    "publicationId": "e54c-7040-0f35-d85d",
                     "typeId": "3587-6dcd-005c-c263",
                     "typeName": "Melee Weapon",
                     "characteristics": [
@@ -1321,6 +1331,8 @@
                 "name": "Biomantic Slam",
                 "id": "4148-d052-395b-e838",
                 "hidden": false,
+                "page": "341",
+                "publicationId": "7d63-5df4-c656-52de",
                 "typeId": "3587-6dcd-005c-c263",
                 "typeName": "Melee Weapon",
                 "characteristics": [
@@ -1338,6 +1350,8 @@
                 "name": "Immovable Force",
                 "id": "19a5-628a-ccbf-67a7",
                 "hidden": false,
+                "page": "343",
+                "publicationId": "7d63-5df4-c656-52de",
                 "typeId": "c591-09ed-3e6f-eb2b",
                 "typeName": "Ranged Weapon",
                 "characteristics": [
@@ -1355,6 +1369,8 @@
                 "name": "Wildfire",
                 "id": "f1f8-a26d-3d03-84fa",
                 "hidden": false,
+                "page": "342",
+                "publicationId": "7d63-5df4-c656-52de",
                 "typeId": "c591-09ed-3e6f-eb2b",
                 "typeName": "Ranged Weapon",
                 "characteristics": [
@@ -1404,6 +1420,8 @@
                     "name": "Prosperine Spirestave",
                     "id": "3140-b808-5f5f-0370",
                     "hidden": false,
+                    "page": "230",
+                    "publicationId": "e54c-7040-0f35-d85d",
                     "typeId": "3587-6dcd-005c-c263",
                     "typeName": "Melee Weapon",
                     "characteristics": [
@@ -2211,6 +2229,8 @@
             "name": "Paired Achea pattern force sword",
             "id": "f922-8ed8-f5f2-6e1f",
             "hidden": false,
+            "page": "232",
+            "publicationId": "e54c-7040-0f35-d85d",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -2886,6 +2906,8 @@
                     "name": "Gravis force blade",
                     "id": "9d69-997f-7ad1-2026",
                     "hidden": false,
+                    "page": "236",
+                    "publicationId": "e54c-7040-0f35-d85d",
                     "typeId": "3587-6dcd-005c-c263",
                     "typeName": "Melee Weapon",
                     "characteristics": [
@@ -3331,6 +3353,8 @@
                     "name": "Achea force claws",
                     "id": "0d8d-2b42-d63f-6a23",
                     "hidden": false,
+                    "page": "234",
+                    "publicationId": "e54c-7040-0f35-d85d",
                     "typeId": "3587-6dcd-005c-c263",
                     "typeName": "Melee Weapon",
                     "characteristics": [
@@ -3398,6 +3422,8 @@
                         "name": "Asphyx bolt cannon",
                         "id": "87e5-2f76-8682-9b53",
                         "hidden": false,
+                        "page": "234",
+                        "publicationId": "e54c-7040-0f35-d85d",
                         "typeId": "c591-09ed-3e6f-eb2b",
                         "typeName": "Ranged Weapon",
                         "characteristics": [

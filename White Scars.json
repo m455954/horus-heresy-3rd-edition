@@ -483,7 +483,8 @@
                     "name": "Storm's Voice",
                     "id": "0a5f-67eb-cce3-b98f",
                     "hidden": false,
-                    "publicationId": "7d63-5df4-c656-52de",
+                    "page": "148",
+                    "publicationId": "b905-0414-1057-bb34",
                     "typeId": "c591-09ed-3e6f-eb2b",
                     "typeName": "Ranged Weapon",
                     "characteristics": [
@@ -533,6 +534,8 @@
                     "name": "The White Tiger Dao",
                     "id": "6d9d-0295-a860-42f7",
                     "hidden": false,
+                    "page": "148",
+                    "publicationId": "b905-0414-1057-bb34",
                     "typeId": "3587-6dcd-005c-c263",
                     "typeName": "Melee Weapon",
                     "characteristics": [
@@ -595,7 +598,7 @@
             "id": "38d6-9dec-50ba-c18c",
             "hidden": false,
             "import": true,
-            "sortIndex": 1,
+            "sortIndex": 2,
             "targetId": "969e-8b5b-1410-cfc6",
             "type": "selectionEntryGroup"
           }
@@ -647,6 +650,7 @@
             "hidden": false,
             "import": true,
             "publicationId": "b905-0414-1057-bb34",
+            "sortIndex": 1,
             "type": "model",
             "categoryLinks": [
               {"name": "Infantry Model Type", "id": "59f0-3361-469d-8921", "primary": false, "targetId": "594d-fa82-13cb-a345"},
@@ -720,6 +724,7 @@
                     "name": "The Tails of the Dragon",
                     "id": "4349-72d2-440b-cf80",
                     "hidden": false,
+                    "page": "150",
                     "publicationId": "b905-0414-1057-bb34",
                     "typeId": "3587-6dcd-005c-c263",
                     "typeName": "Melee Weapon",
@@ -1247,6 +1252,7 @@
                     "name": "The Breath of the Storm",
                     "id": "1714-1ce1-8ad1-c96e",
                     "hidden": false,
+                    "page": "151",
                     "publicationId": "b905-0414-1057-bb34",
                     "typeId": "3587-6dcd-005c-c263",
                     "typeName": "Melee Weapon",
@@ -1290,6 +1296,7 @@
             "name": "Kontos Power Lance",
             "id": "b1b5-0ff2-ddcc-d28e",
             "hidden": false,
+            "page": "154",
             "publicationId": "b905-0414-1057-bb34",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
@@ -1337,6 +1344,7 @@
             "name": "Scatterbolt Launcher",
             "id": "0d44-5395-6189-ba79",
             "hidden": false,
+            "page": "154",
             "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
@@ -2493,6 +2501,8 @@
             "name": "Unseen Bolt",
             "id": "70a9-6064-63a5-8de3",
             "hidden": false,
+            "page": "153",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [

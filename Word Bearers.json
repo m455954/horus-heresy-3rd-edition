@@ -465,6 +465,8 @@
                     "name": "lluminarum",
                     "id": "d47f-4659-56d6-55bb",
                     "hidden": false,
+                    "page": "274",
+                    "publicationId": "e54c-7040-0f35-d85d",
                     "typeId": "3587-6dcd-005c-c263",
                     "typeName": "Melee Weapon",
                     "characteristics": [
@@ -515,6 +517,8 @@
                     "name": "Devotion",
                     "id": "123e-a362-40cb-1d1f",
                     "hidden": false,
+                    "page": "274",
+                    "publicationId": "e54c-7040-0f35-d85d",
                     "typeId": "c591-09ed-3e6f-eb2b",
                     "typeName": "Ranged Weapon",
                     "characteristics": [
@@ -737,6 +741,8 @@
                     "name": "Patriarch’s Claws",
                     "id": "0f6d-269c-b3d1-b612",
                     "hidden": false,
+                    "page": "276",
+                    "publicationId": "e54c-7040-0f35-d85d",
                     "typeId": "3587-6dcd-005c-c263",
                     "typeName": "Melee Weapon",
                     "characteristics": [
@@ -768,6 +774,8 @@
                     "name": "Digi-flamer",
                     "id": "da53-4b06-0bad-21ab",
                     "hidden": false,
+                    "page": "276",
+                    "publicationId": "e54c-7040-0f35-d85d",
                     "typeId": "c591-09ed-3e6f-eb2b",
                     "typeName": "Ranged Weapon",
                     "characteristics": [
@@ -998,6 +1006,8 @@
                     "name": "Crux Malifica ",
                     "id": "a179-a540-f854-2471",
                     "hidden": false,
+                    "page": "278",
+                    "publicationId": "e54c-7040-0f35-d85d",
                     "typeId": "3587-6dcd-005c-c263",
                     "typeName": "Melee Weapon",
                     "characteristics": [
@@ -1203,6 +1213,8 @@
                     "name": "Daemonic Talons",
                     "id": "2f25-68b2-0e9d-654e",
                     "hidden": false,
+                    "page": "279",
+                    "publicationId": "e54c-7040-0f35-d85d",
                     "typeId": "3587-6dcd-005c-c263",
                     "typeName": "Melee Weapon",
                     "characteristics": [
@@ -1466,6 +1478,8 @@
                     "name": "The Azurda Char’is",
                     "id": "858a-6c3c-4bad-bf7c",
                     "hidden": false,
+                    "page": "280",
+                    "publicationId": "e54c-7040-0f35-d85d",
                     "typeId": "3587-6dcd-005c-c263",
                     "typeName": "Melee Weapon",
                     "characteristics": [
@@ -1634,6 +1648,8 @@
                     "name": "Anakatis blade",
                     "id": "c75c-97d5-4581-b361",
                     "hidden": false,
+                    "page": "280",
+                    "publicationId": "e54c-7040-0f35-d85d",
                     "typeId": "3587-6dcd-005c-c263",
                     "typeName": "Melee Weapon",
                     "characteristics": [
@@ -1907,6 +1923,8 @@
                     "name": "Tainted Talons",
                     "id": "a100-88a6-6152-95a7",
                     "hidden": false,
+                    "page": "282",
+                    "publicationId": "e54c-7040-0f35-d85d",
                     "typeId": "3587-6dcd-005c-c263",
                     "typeName": "Melee Weapon",
                     "characteristics": [
@@ -2289,6 +2307,8 @@
                     "name": "Burning Warpfire",
                     "id": "0b15-ee47-7284-ce39",
                     "hidden": false,
+                    "page": "283",
+                    "publicationId": "e54c-7040-0f35-d85d",
                     "typeId": "c591-09ed-3e6f-eb2b",
                     "typeName": "Ranged Weapon",
                     "characteristics": [
@@ -2319,6 +2339,8 @@
                     "name": "Tainted Claw",
                     "id": "948e-f9b6-ad83-0a55",
                     "hidden": false,
+                    "page": "283",
+                    "publicationId": "e54c-7040-0f35-d85d",
                     "typeId": "3587-6dcd-005c-c263",
                     "typeName": "Melee Weapon",
                     "characteristics": [
@@ -2440,6 +2462,8 @@
                         "name": "Warpfire Cannon",
                         "id": "e274-fed6-3ccc-2b04",
                         "hidden": false,
+                        "page": "273",
+                        "publicationId": "e54c-7040-0f35-d85d",
                         "typeId": "c591-09ed-3e6f-eb2b",
                         "typeName": "Ranged Weapon",
                         "characteristics": [
@@ -2948,6 +2972,8 @@
             "name": "Akkadic hand flamer",
             "id": "53b8-d6cf-a81a-ecc1",
             "hidden": false,
+            "page": "284",
+            "publicationId": "e54c-7040-0f35-d85d",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -2993,6 +3019,8 @@
             "name": "Axe-rake",
             "id": "0081-1cf0-cdd8-8be7",
             "hidden": false,
+            "page": "284",
+            "publicationId": "e54c-7040-0f35-d85d",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [

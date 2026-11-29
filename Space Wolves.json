@@ -388,6 +388,7 @@
             "id": "228b-6ba2-b03f-cdc8",
             "hidden": false,
             "import": true,
+            "sortIndex": 1,
             "type": "model",
             "categoryLinks": [
               {"name": "Paragon Model Type", "id": "494f-c94d-4cd2-8eed", "primary": false, "targetId": "7799-e1d6-762b-700b"},
@@ -449,6 +450,7 @@
             "id": "afc6-47e8-44eb-442a",
             "hidden": false,
             "import": true,
+            "sortIndex": 3,
             "type": "upgrade",
             "constraints": [
               {"id": "6015-9078-0c50-f818", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
@@ -459,6 +461,8 @@
                 "name": "The Axe of Helwinter",
                 "id": "823a-612a-4e56-4e33",
                 "hidden": false,
+                "page": "168",
+                "publicationId": "b905-0414-1057-bb34",
                 "typeId": "3587-6dcd-005c-c263",
                 "typeName": "Melee Weapon",
                 "characteristics": [
@@ -478,18 +482,19 @@
             "id": "9af0-bab3-aa73-73c1",
             "hidden": false,
             "import": true,
+            "sortIndex": 2,
             "type": "upgrade",
             "constraints": [
               {"id": "12af-6a13-271d-42ed", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
-              {"id": "7b2f-42c9-f44e-d081", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1},
-              {"id": "d051-3d00-df06-111c", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
-              {"id": "011a-656c-307e-8c3b", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+              {"id": "7b2f-42c9-f44e-d081", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
             ],
             "profiles": [
               {
                 "name": "The Sword of Balenight",
                 "id": "db22-2478-d860-e4b1",
                 "hidden": false,
+                "page": "168",
+                "publicationId": "b905-0414-1057-bb34",
                 "typeId": "3587-6dcd-005c-c263",
                 "typeName": "Melee Weapon",
                 "characteristics": [
@@ -509,6 +514,7 @@
             "id": "944d-f3b9-c3c9-99c7",
             "hidden": false,
             "import": true,
+            "sortIndex": 4,
             "type": "upgrade",
             "constraints": [
               {"id": "dcc9-e2c6-3df3-3d85", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
@@ -519,6 +525,8 @@
                 "name": "Scornspitter",
                 "id": "c819-fb54-1853-4fe7",
                 "hidden": false,
+                "page": "169",
+                "publicationId": "b905-0414-1057-bb34",
                 "typeId": "c591-09ed-3e6f-eb2b",
                 "typeName": "Ranged Weapon",
                 "characteristics": [
@@ -602,9 +610,11 @@
         ],
         "profiles": [
           {
-            "name": "Dreams of the Death Wolf",
+            "name": "Death Strike",
             "id": "643d-a7d1-1d3a-403a",
             "hidden": false,
+            "page": "176",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -622,7 +632,7 @@
           {
             "name": "The Dreams of the Death Wolf",
             "id": "2426-7053-7aa7-e784",
-            "description": "During Initiative Step 1 of any Combat that includes one or more Models with this Special Rule, the Controlling Player may make one additional attack for each Model with this Special Rule that has been Removed as a Casualty during any preceding Initiative Steps of that Combat. These attacks can target any enemy Unit in that Combat and use the following profile.",
+            "description": "During Initiative Step 1 of any Combat that includes one or more Models with this Special Rule, the Controlling Player may make one additional attack for each Model with this Special Rule that has been Removed as a Casualty during any preceding Initiative Steps of that Combat. These attacks can target any enemy Unit in that Combat and use the Death Strike profile",
             "hidden": false,
             "page": "176",
             "publicationId": "b905-0414-1057-bb34"
@@ -1002,6 +1012,8 @@
                 "name": "The Fell-hand",
                 "id": "f282-70ae-2e22-c214",
                 "hidden": false,
+                "page": "171",
+                "publicationId": "b905-0414-1057-bb34",
                 "typeId": "3587-6dcd-005c-c263",
                 "typeName": "Melee Weapon",
                 "characteristics": [
@@ -1709,6 +1721,7 @@
             "id": "2a84-9208-ec4e-cf3c",
             "hidden": false,
             "import": true,
+            "sortIndex": 3,
             "targetId": "bc40-b14a-978e-0232",
             "type": "selectionEntry",
             "constraints": [
@@ -1730,7 +1743,7 @@
             "id": "57d5-e479-aade-73c4",
             "hidden": false,
             "import": true,
-            "sortIndex": 2,
+            "sortIndex": 4,
             "targetId": "969e-8b5b-1410-cfc6",
             "type": "selectionEntryGroup"
           }
@@ -1833,6 +1846,7 @@
             "id": "afa0-a9d5-abac-5f5e",
             "hidden": false,
             "import": true,
+            "sortIndex": 2,
             "type": "upgrade",
             "constraints": [
               {"id": "4d53-7a47-741e-3f90", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
@@ -1843,6 +1857,7 @@
                 "name": "Hearth-splitter",
                 "id": "b84d-d4d0-bcf8-6eb0",
                 "hidden": false,
+                "page": "170",
                 "publicationId": "b905-0414-1057-bb34",
                 "typeId": "3587-6dcd-005c-c263",
                 "typeName": "Melee Weapon",
@@ -2131,7 +2146,7 @@
                         "hidden": false,
                         "import": true,
                         "sortIndex": 1,
-                        "targetId": "5b5e-41a1-72b9-47c6",
+                        "targetId": "1deb-afd8-f63d-0fe5",
                         "type": "selectionEntry",
                         "constraints": [{"id": "9d08-235a-12fd-88a8", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
                         "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 0}]
@@ -2353,7 +2368,7 @@
                         "hidden": false,
                         "import": true,
                         "sortIndex": 1,
-                        "targetId": "5b5e-41a1-72b9-47c6",
+                        "targetId": "1deb-afd8-f63d-0fe5",
                         "type": "selectionEntry",
                         "constraints": [{"id": "620a-d950-f3dd-a617", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
                         "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 0}]
@@ -2652,6 +2667,7 @@
             "id": "dabd-53c3-171f-335b",
             "hidden": false,
             "import": true,
+            "sortIndex": 1,
             "type": "model",
             "categoryLinks": [
               {"name": "Infantry Model Type", "id": "469f-1902-4895-b5db", "primary": false, "targetId": "594d-fa82-13cb-a345"},
@@ -2693,6 +2709,7 @@
             "id": "dae7-eb0b-c4d8-04e1",
             "hidden": false,
             "import": true,
+            "sortIndex": 2,
             "type": "model",
             "categoryLinks": [
               {"name": "Infantry Model Type", "id": "89ac-beca-448d-b304", "primary": false, "targetId": "594d-fa82-13cb-a345"},
@@ -2734,6 +2751,7 @@
             "id": "8144-76a6-dc56-f2b1",
             "hidden": false,
             "import": true,
+            "sortIndex": 3,
             "type": "upgrade",
             "constraints": [
               {"id": "600a-c374-2361-d0f4", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
@@ -2744,6 +2762,8 @@
                 "name": "Tooth & Claw",
                 "id": "3bb6-c784-4dbd-1254",
                 "hidden": false,
+                "page": "174",
+                "publicationId": "b905-0414-1057-bb34",
                 "typeId": "3587-6dcd-005c-c263",
                 "typeName": "Melee Weapon",
                 "characteristics": [
@@ -2794,7 +2814,7 @@
             "hidden": false,
             "import": true,
             "sortIndex": 3,
-            "targetId": "5b5e-41a1-72b9-47c6",
+            "targetId": "1deb-afd8-f63d-0fe5",
             "type": "selectionEntry",
             "constraints": [
               {"id": "7d28-8eea-701d-3e7e", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
@@ -3008,54 +3028,6 @@
                 "targetId": "d13b-ca89-927e-15a9",
                 "type": "selectionEntry"
               }
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Frost axe",
-        "id": "5b5e-41a1-72b9-47c6",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "costs": [
-          {"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 0},
-          {"name": "Asset Point(s)", "typeId": "57e3-1031-7d4d-5ae3", "value": 0},
-          {"name": "Reaction Point(s)", "typeId": "c9ba-097e-c47f-ecc2", "value": 0}
-        ],
-        "infoLinks": [
-          {
-            "name": "Breaching (X)",
-            "id": "7981-2b8b-ec5d-d8e1",
-            "hidden": false,
-            "targetId": "b094-0b64-eb57-aed6",
-            "type": "rule",
-            "modifiers": [{"comment": "4", "field": "name", "type": "set", "value": "Breaching (4+)"}]
-          },
-          {
-            "name": "Reaping Blow (X)",
-            "id": "a8ed-675c-8387-c271",
-            "hidden": false,
-            "targetId": "951f-eee4-02b7-b014",
-            "type": "rule",
-            "modifiers": [{"comment": "1", "field": "name", "type": "set", "value": "Reaping Blow (1)"}]
-          }
-        ],
-        "profiles": [
-          {
-            "name": "Frost axe",
-            "id": "ea5b-2d6f-3c23-3a1f",
-            "hidden": false,
-            "typeId": "3587-6dcd-005c-c263",
-            "typeName": "Melee Weapon",
-            "characteristics": [
-              {"name": "IM", "$text": "-1", "typeId": "6eec-4093-f946-1014"},
-              {"name": "AM", "$text": "A", "typeId": "03d0-6094-84f0-e27e"},
-              {"name": "SM", "$text": "+1", "typeId": "4505-de6f-d4ae-6280"},
-              {"name": "AP", "$text": "3", "typeId": "a014-126b-3b7b-27e8"},
-              {"name": "D", "$text": "1", "typeId": "6a9d-4feb-065a-33e7"},
-              {"name": "Special Rules", "$text": "Breaching (4+), Reaping Blow (1)", "typeId": "ebe0-7b28-b40c-694e"},
-              {"name": "Traits", "$text": "Power", "typeId": "76e3-c188-bc65-3467"}
             ]
           }
         ]
@@ -3336,6 +3308,8 @@
             "name": "Wrath of the Death Wolf",
             "id": "1e55-1082-b12a-97cb",
             "hidden": false,
+            "page": "173",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -4881,6 +4855,8 @@
                     "name": "Wolf teeth and claws",
                     "id": "a742-74b3-3bd5-25dd",
                     "hidden": false,
+                    "page": "107",
+                    "publicationId": "5469-14da-d0a1-6092",
                     "typeId": "3587-6dcd-005c-c263",
                     "typeName": "Melee Weapon",
                     "characteristics": [

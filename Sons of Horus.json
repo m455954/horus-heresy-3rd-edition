@@ -379,6 +379,8 @@
                 "name": "The Warmaster's Talon",
                 "id": "7281-a5e0-e0b1-59bb",
                 "hidden": false,
+                "page": "250",
+                "publicationId": "e54c-7040-0f35-d85d",
                 "typeId": "c591-09ed-3e6f-eb2b",
                 "typeName": "Ranged Weapon",
                 "characteristics": [
@@ -395,6 +397,8 @@
                 "name": "The Warmaster's Talon",
                 "id": "8c20-0a53-9f0b-d957",
                 "hidden": false,
+                "page": "250",
+                "publicationId": "e54c-7040-0f35-d85d",
                 "typeId": "3587-6dcd-005c-c263",
                 "typeName": "Melee Weapon",
                 "characteristics": [
@@ -435,6 +439,8 @@
                 "name": "Worldbreaker",
                 "id": "8817-bd0a-01d3-d469",
                 "hidden": false,
+                "page": "250",
+                "publicationId": "e54c-7040-0f35-d85d",
                 "typeId": "3587-6dcd-005c-c263",
                 "typeName": "Melee Weapon",
                 "characteristics": [
@@ -647,6 +653,8 @@
                 "name": "Cthonian Power Claw",
                 "id": "f4bd-ea3d-c4cb-dc19",
                 "hidden": false,
+                "page": "254",
+                "publicationId": "e54c-7040-0f35-d85d",
                 "typeId": "3587-6dcd-005c-c263",
                 "typeName": "Melee Weapon",
                 "characteristics": [
@@ -1087,6 +1095,8 @@
                 "name": "The Axe Serpentis",
                 "id": "833b-b9ae-81a6-1417",
                 "hidden": false,
+                "page": "257",
+                "publicationId": "e54c-7040-0f35-d85d",
                 "typeId": "3587-6dcd-005c-c263",
                 "typeName": "Melee Weapon",
                 "characteristics": [
@@ -1128,6 +1138,8 @@
                 "name": "Banestrike fusillade",
                 "id": "8c93-eb3b-0711-61cc",
                 "hidden": false,
+                "page": "257",
+                "publicationId": "e54c-7040-0f35-d85d",
                 "typeId": "c591-09ed-3e6f-eb2b",
                 "typeName": "Ranged Weapon",
                 "characteristics": [
@@ -1316,6 +1328,8 @@
                 "name": "The Warmaster's Talon",
                 "id": "5165-e424-8280-baf2",
                 "hidden": false,
+                "page": "252",
+                "publicationId": "e54c-7040-0f35-d85d",
                 "typeId": "c591-09ed-3e6f-eb2b",
                 "typeName": "Ranged Weapon",
                 "characteristics": [
@@ -1332,6 +1346,8 @@
                 "name": "The Warmaster's Talon",
                 "id": "c421-4c58-1544-1c50",
                 "hidden": false,
+                "page": "252",
+                "publicationId": "e54c-7040-0f35-d85d",
                 "typeId": "3587-6dcd-005c-c263",
                 "typeName": "Melee Weapon",
                 "characteristics": [
@@ -1372,6 +1388,8 @@
                 "name": "Worldbreaker",
                 "id": "2774-b264-836c-98c6",
                 "hidden": false,
+                "page": "252",
+                "publicationId": "e54c-7040-0f35-d85d",
                 "typeId": "3587-6dcd-005c-c263",
                 "typeName": "Melee Weapon",
                 "characteristics": [
@@ -2139,6 +2157,8 @@
                 "name": "Mourn-it-all",
                 "id": "31fb-bc90-1ce9-3b11",
                 "hidden": false,
+                "page": "255",
+                "publicationId": "e54c-7040-0f35-d85d",
                 "typeId": "3587-6dcd-005c-c263",
                 "typeName": "Melee Weapon",
                 "characteristics": [
@@ -2561,6 +2581,8 @@
                 "name": "The Culling Blade",
                 "id": "2314-3de4-cc6f-2c9b",
                 "hidden": false,
+                "page": "256",
+                "publicationId": "e54c-7040-0f35-d85d",
                 "typeId": "3587-6dcd-005c-c263",
                 "typeName": "Melee Weapon",
                 "characteristics": [
@@ -4725,6 +4747,8 @@
             "name": "Staff of Dark Authority",
             "id": "c719-4ef5-724c-28ad",
             "hidden": false,
+            "page": "260",
+            "publicationId": "e54c-7040-0f35-d85d",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [

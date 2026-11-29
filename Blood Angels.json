@@ -443,6 +443,8 @@
                     "name": "Infernus",
                     "id": "ef6b-7a7f-a47f-1235",
                     "hidden": false,
+                    "page": "212",
+                    "publicationId": "b905-0414-1057-bb34",
                     "typeId": "c591-09ed-3e6f-eb2b",
                     "typeName": "Ranged Weapon",
                     "characteristics": [
@@ -501,6 +503,8 @@
                         "name": "The Blade Encarmine",
                         "id": "7684-1933-0499-23c5",
                         "hidden": false,
+                        "page": "212",
+                        "publicationId": "b905-0414-1057-bb34",
                         "typeId": "3587-6dcd-005c-c263",
                         "typeName": "Melee Weapon",
                         "characteristics": [
@@ -547,6 +551,8 @@
                         "name": "Spear of Telesto",
                         "id": "ebe5-520c-6f72-347d",
                         "hidden": false,
+                        "page": "212",
+                        "publicationId": "b905-0414-1057-bb34",
                         "typeId": "3587-6dcd-005c-c263",
                         "typeName": "Melee Weapon",
                         "characteristics": [
@@ -563,6 +569,8 @@
                         "name": "Moonsilver Blade",
                         "id": "2f14-4171-eda1-3b7b",
                         "hidden": false,
+                        "page": "213",
+                        "publicationId": "b905-0414-1057-bb34",
                         "typeId": "3587-6dcd-005c-c263",
                         "typeName": "Melee Weapon",
                         "characteristics": [
@@ -664,6 +672,7 @@
             "id": "5c44-031f-330c-0e73",
             "hidden": false,
             "import": true,
+            "sortIndex": 1,
             "type": "model",
             "categoryLinks": [
               {"name": "Infantry Model Type", "id": "6e20-23b5-4f9a-8704", "primary": false, "targetId": "594d-fa82-13cb-a345"},
@@ -805,6 +814,8 @@
                     "name": "The Encarmine Warblade",
                     "id": "9e23-2475-e9de-32d2",
                     "hidden": false,
+                    "page": "214",
+                    "publicationId": "b905-0414-1057-bb34",
                     "typeId": "3587-6dcd-005c-c263",
                     "typeName": "Melee Weapon",
                     "characteristics": [
@@ -1040,6 +1051,8 @@
                     "name": "Lament & Grief",
                     "id": "1f06-60e9-5923-b91d",
                     "hidden": false,
+                    "page": "215",
+                    "publicationId": "b905-0414-1057-bb34",
                     "typeId": "c591-09ed-3e6f-eb2b",
                     "typeName": "Ranged Weapon",
                     "characteristics": [
@@ -1080,6 +1093,8 @@
                     "name": "The Spiritum Sanguis",
                     "id": "3663-1119-d397-9628",
                     "hidden": false,
+                    "page": "215",
+                    "publicationId": "b905-0414-1057-bb34",
                     "typeId": "3587-6dcd-005c-c263",
                     "typeName": "Melee Weapon",
                     "characteristics": [
@@ -1312,6 +1327,8 @@
                     "name": "Saiphan Shard-Axe",
                     "id": "7c08-a784-b467-85a1",
                     "hidden": false,
+                    "page": "216",
+                    "publicationId": "b905-0414-1057-bb34",
                     "typeId": "3587-6dcd-005c-c263",
                     "typeName": "Melee Weapon",
                     "characteristics": [
@@ -1475,6 +1492,8 @@
                     "name": "Paired Talons of Perdition",
                     "id": "4b0a-4ba2-ba04-660b",
                     "hidden": false,
+                    "page": "221",
+                    "publicationId": "b905-0414-1057-bb34",
                     "typeId": "3587-6dcd-005c-c263",
                     "typeName": "Melee Weapon",
                     "characteristics": [
@@ -2355,6 +2374,8 @@
                         "name": "Pair of equinox blades",
                         "id": "9962-5efe-6372-5c33",
                         "hidden": false,
+                        "page": "12",
+                        "publicationId": "5469-14da-d0a1-6092",
                         "typeId": "3587-6dcd-005c-c263",
                         "typeName": "Melee Weapon",
                         "characteristics": [
@@ -2511,6 +2532,8 @@
                         "name": "Pair of equinox blades",
                         "id": "485b-f747-b40f-dbdc",
                         "hidden": false,
+                        "page": "12",
+                        "publicationId": "5469-14da-d0a1-6092",
                         "typeId": "3587-6dcd-005c-c263",
                         "typeName": "Melee Weapon",
                         "characteristics": [
@@ -3149,6 +3172,8 @@
             "name": "Coriolis Pattern Power Shield",
             "id": "ce0e-deb4-211c-87aa",
             "hidden": false,
+            "page": "218",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "5ec5-e0c3-1701-6f16",
             "typeName": "Wargear",
             "characteristics": [
@@ -3285,6 +3310,7 @@
             "name": "Erelim Grenade Launcher",
             "id": "693a-1c8c-55df-92a3",
             "hidden": false,
+            "page": "220",
             "publicationId": "b905-0414-1057-bb34",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
@@ -3924,6 +3950,8 @@
             "name": "Blade of Judgement",
             "id": "3d51-0cbc-af95-4081",
             "hidden": false,
+            "page": "113",
+            "publicationId": "5469-14da-d0a1-6092",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [

@@ -879,6 +879,8 @@
                     "name": "The Apollonian Spear",
                     "id": "70a0-484a-c0ac-2ade",
                     "hidden": false,
+                    "page": "32",
+                    "publicationId": "da4e-9dbd-5ed9-a0e5",
                     "typeId": "3587-6dcd-005c-c263",
                     "typeName": "Melee Weapon",
                     "characteristics": [
@@ -895,6 +897,8 @@
                     "name": "The Apollonian Spear",
                     "id": "2c4e-df2d-91cc-efa5",
                     "hidden": false,
+                    "page": "32",
+                    "publicationId": "da4e-9dbd-5ed9-a0e5",
                     "typeId": "c591-09ed-3e6f-eb2b",
                     "typeName": "Ranged Weapon",
                     "characteristics": [
@@ -944,6 +948,8 @@
             "name": "The Blade of Mercy",
             "id": "d789-df35-288c-f6d0",
             "hidden": false,
+            "page": "109",
+            "publicationId": "da4e-9dbd-5ed9-a0e5",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -1080,6 +1086,8 @@
             "name": "Adrathic devastator",
             "id": "6581-6252-f0f1-31ad",
             "hidden": false,
+            "page": "112",
+            "publicationId": "da4e-9dbd-5ed9-a0e5",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -1116,6 +1124,8 @@
             "name": "Adrathic combi-destructor",
             "id": "8271-e711-a336-fb13",
             "hidden": false,
+            "page": "112",
+            "publicationId": "da4e-9dbd-5ed9-a0e5",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -1170,6 +1180,8 @@
             "name": "Infernus firebomb clusters",
             "id": "a169-d116-65bb-6018",
             "hidden": false,
+            "page": "113",
+            "publicationId": "da4e-9dbd-5ed9-a0e5",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -1207,6 +1219,8 @@
             "name": "Infernus incinerator",
             "id": "cbd1-beba-e49a-249a",
             "hidden": false,
+            "page": "113",
+            "publicationId": "da4e-9dbd-5ed9-a0e5",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -1262,6 +1276,8 @@
             "name": "Galatus warblade",
             "id": "65ea-e1e0-1f4b-d918",
             "hidden": false,
+            "page": "117",
+            "publicationId": "da4e-9dbd-5ed9-a0e5",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -1278,6 +1294,8 @@
             "name": "Galatus warblade",
             "id": "5585-9029-fa70-5f0a",
             "hidden": false,
+            "page": "116",
+            "publicationId": "da4e-9dbd-5ed9-a0e5",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -1315,6 +1333,8 @@
             "name": "Iliastus accelerator culverin",
             "id": "c2df-4d86-b246-3ba7",
             "hidden": false,
+            "page": "113",
+            "publicationId": "da4e-9dbd-5ed9-a0e5",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -1352,6 +1372,8 @@
             "name": "Twin Iliastus accelerator cannon",
             "id": "6df8-ae78-e11d-0884",
             "hidden": false,
+            "page": "113",
+            "publicationId": "da4e-9dbd-5ed9-a0e5",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -1377,6 +1399,8 @@
             "name": "Twin Lastrum bolt cannon",
             "id": "9471-2301-e460-8357",
             "hidden": false,
+            "page": "114",
+            "publicationId": "da4e-9dbd-5ed9-a0e5",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -1432,6 +1456,8 @@
             "name": "Adrastus bolt caliver - Bolt volley (Primary)",
             "id": "aac3-e847-25c8-85d7",
             "hidden": false,
+            "page": "5",
+            "publicationId": "09c6-1c1d-03a7-9556",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -1448,6 +1474,8 @@
             "name": "Adrastus bolt caliver -  Adrathic beam (Secondary)",
             "id": "1e9a-e570-96ca-1ccc",
             "hidden": false,
+            "page": "5",
+            "publicationId": "09c6-1c1d-03a7-9556",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -1485,6 +1513,8 @@
             "name": "Twin Corvae las-pulser",
             "id": "0779-7864-2432-812a",
             "hidden": false,
+            "page": "113",
+            "publicationId": "da4e-9dbd-5ed9-a0e5",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -1531,6 +1561,8 @@
             "name": "Twin Arachnus blaze carronade - Burst Fire",
             "id": "df67-a5f7-5366-638a",
             "hidden": false,
+            "page": "112",
+            "publicationId": "da4e-9dbd-5ed9-a0e5",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -1547,6 +1579,8 @@
             "name": "Twin Arachnus blaze carronade - Concentrated fire",
             "id": "063c-c583-3100-cf97",
             "hidden": false,
+            "page": "112",
+            "publicationId": "da4e-9dbd-5ed9-a0e5",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -1593,6 +1627,8 @@
             "name": "Twin Arachnus storm carronade - Burst Fire",
             "id": "80d0-2634-1a17-b06c",
             "hidden": false,
+            "page": "112",
+            "publicationId": "da4e-9dbd-5ed9-a0e5",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -1609,6 +1645,8 @@
             "name": "Twin Arachnus storm carronade - Concentrated fire",
             "id": "6837-8f8d-3c45-7ce3",
             "hidden": false,
+            "page": "112",
+            "publicationId": "da4e-9dbd-5ed9-a0e5",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -1646,6 +1684,8 @@
             "name": "Arachnus storm cannon - Burst Fire",
             "id": "0c6b-9215-e60a-816a",
             "hidden": false,
+            "page": "112",
+            "publicationId": "da4e-9dbd-5ed9-a0e5",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -1662,6 +1702,8 @@
             "name": "Arachnus storm cannon - Concentrated fire",
             "id": "d59f-e650-3792-12dc",
             "hidden": false,
+            "page": "112",
+            "publicationId": "da4e-9dbd-5ed9-a0e5",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -1698,6 +1740,8 @@
             "name": "Kinetic destroyer",
             "id": "1a33-0e10-2cc9-cc13",
             "hidden": false,
+            "page": "114",
+            "publicationId": "da4e-9dbd-5ed9-a0e5",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -1734,6 +1778,8 @@
             "name": "Lastrum storm bolter",
             "id": "933c-ae67-5a17-3ae4",
             "hidden": false,
+            "page": "114",
+            "publicationId": "da4e-9dbd-5ed9-a0e5",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -1759,6 +1805,8 @@
             "name": "Lastrum bolt cannon",
             "id": "c35a-18f7-cced-9cb0",
             "hidden": false,
+            "page": "114",
+            "publicationId": "da4e-9dbd-5ed9-a0e5",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -1805,6 +1853,8 @@
             "name": "Twin Arachnus blaze cannon - Burst Fire",
             "id": "08c5-9e97-a733-df38",
             "hidden": false,
+            "page": "112",
+            "publicationId": "da4e-9dbd-5ed9-a0e5",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -1821,6 +1871,8 @@
             "name": "Twin Arachnus blaze cannon - Concentrated fire",
             "id": "3767-9257-7504-5c5e",
             "hidden": false,
+            "page": "112",
+            "publicationId": "da4e-9dbd-5ed9-a0e5",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -1866,6 +1918,8 @@
             "name": "Spiculus missile launcher",
             "id": "0dee-300e-3ec0-55dd",
             "hidden": false,
+            "page": "115",
+            "publicationId": "da4e-9dbd-5ed9-a0e5",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -1911,6 +1965,8 @@
             "name": "Spiculus heavy missile pod",
             "id": "6c38-5798-6cd2-1aa9",
             "hidden": false,
+            "page": "115",
+            "publicationId": "da4e-9dbd-5ed9-a0e5",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -1957,6 +2013,8 @@
             "name": "Solarite power lance - Defensive strike",
             "id": "bac7-0b82-a22b-bb1f",
             "hidden": false,
+            "page": "118",
+            "publicationId": "da4e-9dbd-5ed9-a0e5",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -1973,6 +2031,8 @@
             "name": "Solarite power lance - Charging strike",
             "id": "a5f2-75ad-b314-9eb7",
             "hidden": false,
+            "page": "118",
+            "publicationId": "da4e-9dbd-5ed9-a0e5",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -2009,6 +2069,8 @@
             "name": "Solarite power gauntlet",
             "id": "d759-f6a1-1834-9132",
             "hidden": false,
+            "page": "118",
+            "publicationId": "da4e-9dbd-5ed9-a0e5",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -2055,6 +2117,8 @@
             "name": "Paired Telemon caestus",
             "id": "2582-0171-340c-5bdb",
             "hidden": false,
+            "page": "118",
+            "publicationId": "da4e-9dbd-5ed9-a0e5",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -2100,6 +2164,8 @@
             "name": "Solarite power talon",
             "id": "96d3-bf3e-487a-66b1",
             "hidden": false,
+            "page": "118",
+            "publicationId": "da4e-9dbd-5ed9-a0e5",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -2146,6 +2212,8 @@
             "name": "Telemon caestus",
             "id": "a453-0b82-bf12-76b8",
             "hidden": false,
+            "page": "118",
+            "publicationId": "da4e-9dbd-5ed9-a0e5",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -2192,6 +2260,8 @@
             "name": "Achillus dreadspear",
             "id": "70f5-2460-8b00-b14a",
             "hidden": false,
+            "page": "116",
+            "publicationId": "da4e-9dbd-5ed9-a0e5",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -2208,6 +2278,8 @@
             "name": "Achillus dreadspear",
             "id": "8222-6e91-ece3-194c",
             "hidden": false,
+            "page": "117",
+            "publicationId": "da4e-9dbd-5ed9-a0e5",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -2244,6 +2316,8 @@
             "name": "Sentinel warblade",
             "id": "f682-dc42-7300-92c8",
             "hidden": false,
+            "page": "116",
+            "publicationId": "da4e-9dbd-5ed9-a0e5",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -2260,6 +2334,8 @@
             "name": "Sentinel warblade",
             "id": "135f-9da6-a46c-00ba",
             "hidden": false,
+            "page": "117",
+            "publicationId": "da4e-9dbd-5ed9-a0e5",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -2305,6 +2381,8 @@
             "name": "Guardian spear",
             "id": "eef5-e6db-b873-fcb3",
             "hidden": false,
+            "page": "116",
+            "publicationId": "da4e-9dbd-5ed9-a0e5",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -2321,6 +2399,8 @@
             "name": "Guardian spear",
             "id": "aadd-d267-6930-be7e",
             "hidden": false,
+            "page": "117",
+            "publicationId": "da4e-9dbd-5ed9-a0e5",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -2366,6 +2446,8 @@
             "name": "Adrasite spear",
             "id": "ca95-379b-adae-884a",
             "hidden": false,
+            "page": "3",
+            "publicationId": "09c6-1c1d-03a7-9556",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -2382,6 +2464,8 @@
             "name": "Adrasite spear",
             "id": "543f-8ffb-54b7-3908",
             "hidden": false,
+            "page": "3",
+            "publicationId": "09c6-1c1d-03a7-9556",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -2427,6 +2511,8 @@
             "name": "Pyrithite spear",
             "id": "c04d-f27a-2cc0-f34e",
             "hidden": false,
+            "page": "4",
+            "publicationId": "09c6-1c1d-03a7-9556",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -2443,6 +2529,8 @@
             "name": "Pyrithite spear",
             "id": "2c31-71dd-bf83-664a",
             "hidden": false,
+            "page": "4",
+            "publicationId": "09c6-1c1d-03a7-9556",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -2497,6 +2585,8 @@
             "name": "Verutum lance",
             "id": "b201-7af8-74f6-365e",
             "hidden": false,
+            "page": "116",
+            "publicationId": "da4e-9dbd-5ed9-a0e5",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -2513,6 +2603,8 @@
             "name": "Verutum lance",
             "id": "26ff-268a-38d7-ea08",
             "hidden": false,
+            "page": "117",
+            "publicationId": "da4e-9dbd-5ed9-a0e5",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -2550,6 +2642,8 @@
             "name": "Infernus firepike",
             "id": "6f7f-e9f7-8449-f1eb",
             "hidden": false,
+            "page": "113",
+            "publicationId": "da4e-9dbd-5ed9-a0e5",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -5848,6 +5942,8 @@
             "name": "Eternity Spear",
             "id": "74bd-fffa-f4e4-e61c",
             "hidden": false,
+            "page": "116",
+            "publicationId": "da4e-9dbd-5ed9-a0e5",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -5864,6 +5960,8 @@
             "name": "Eternity Spear",
             "id": "c1f9-7f23-632c-2733",
             "hidden": false,
+            "page": "117",
+            "publicationId": "da4e-9dbd-5ed9-a0e5",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -5927,6 +6025,8 @@
             "name": "Eternity Blade",
             "id": "c92b-2ba0-686a-61a1",
             "hidden": false,
+            "page": "118",
+            "publicationId": "da4e-9dbd-5ed9-a0e5",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -5965,6 +6065,8 @@
             "name": "Neutronium cascade mine",
             "id": "7726-03fc-fdfa-1a78",
             "hidden": false,
+            "page": "119",
+            "publicationId": "da4e-9dbd-5ed9-a0e5",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -6002,6 +6104,8 @@
             "name": "Twin Iliastus accelerator fusil",
             "id": "0f29-a0e8-8e90-2d49",
             "hidden": false,
+            "page": "113",
+            "publicationId": "da4e-9dbd-5ed9-a0e5",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -6057,6 +6161,8 @@
             "name": "Twin neutronium cascade projector",
             "id": "3bef-f544-d203-7e49",
             "hidden": false,
+            "page": "114",
+            "publicationId": "da4e-9dbd-5ed9-a0e5",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -6672,6 +6778,8 @@
             "name": "Neutronium magna-cascade cannon",
             "id": "55db-ec74-112f-c551",
             "hidden": false,
+            "page": "114",
+            "publicationId": "da4e-9dbd-5ed9-a0e5",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -6708,6 +6816,8 @@
             "name": "Adrathic desolator",
             "id": "e7a7-6361-321f-87e3",
             "hidden": false,
+            "page": "112",
+            "publicationId": "da4e-9dbd-5ed9-a0e5",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -7126,6 +7236,8 @@
             "name": "Arachnus Volley Cannon - Concentrated fire",
             "id": "dcf3-eebc-86ec-0b0d",
             "hidden": false,
+            "page": "36",
+            "publicationId": "3e49-c51c-1b8d-fefe",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -7142,6 +7254,8 @@
             "name": "Arachnus Volley Cannon - Burst fire",
             "id": "9eef-2ecc-7479-ca2b",
             "hidden": false,
+            "page": "36",
+            "publicationId": "3e49-c51c-1b8d-fefe",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -7468,6 +7582,8 @@
             "name": "Vaultsword",
             "id": "20ee-cbd1-3687-8710",
             "hidden": false,
+            "page": "34",
+            "publicationId": "523a-934d-6ec7-b26f",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [

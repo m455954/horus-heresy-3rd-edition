@@ -972,6 +972,8 @@
                     "name": "The Furnace's Heart",
                     "id": "f943-b390-d7d1-fbc3",
                     "hidden": false,
+                    "page": "266",
+                    "publicationId": "b905-0414-1057-bb34",
                     "typeId": "c591-09ed-3e6f-eb2b",
                     "typeName": "Ranged Weapon",
                     "characteristics": [
@@ -1013,6 +1015,8 @@
                     "name": "Dawnbringer",
                     "id": "442e-b3ed-0936-98c6",
                     "hidden": false,
+                    "page": "266",
+                    "publicationId": "b905-0414-1057-bb34",
                     "typeId": "3587-6dcd-005c-c263",
                     "typeName": "Melee Weapon",
                     "characteristics": [
@@ -1063,6 +1067,8 @@
                     "name": "Dragon's Breath Gauntlet",
                     "id": "3dea-75bc-5845-8125",
                     "hidden": false,
+                    "page": "266",
+                    "publicationId": "b905-0414-1057-bb34",
                     "typeId": "c591-09ed-3e6f-eb2b",
                     "typeName": "Ranged Weapon",
                     "characteristics": [

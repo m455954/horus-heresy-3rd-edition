@@ -2494,6 +2494,8 @@
             "name": "Phaeton Autocannon",
             "id": "0b0b-5079-9a21-a9f3",
             "hidden": false,
+            "page": "112",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -2738,6 +2740,8 @@
             "name": "Thermal lance",
             "id": "1911-359c-7787-ea1d",
             "hidden": false,
+            "page": "115",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -2781,6 +2785,8 @@
             "name": "Reaper chainblade",
             "id": "bf80-83c2-a706-6d2e",
             "hidden": false,
+            "page": "118",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -2989,6 +2995,15 @@
                         "type": "selectionEntry",
                         "constraints": [{"id": "e4a0-f99f-33a7-273b", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}],
                         "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 15}]
+                      },
+                      {
+                        "name": "Moirax conversion beamer",
+                        "id": "6396-19e4-0823-9c0b",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "1a6e-ed26-230b-ebf2",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 20}]
                       }
                     ],
                     "modifiers": [
@@ -3040,101 +3055,6 @@
                             ]
                           }
                         ]
-                      },
-                      {
-                        "name": "Moirax conversion beamer",
-                        "id": "1c15-9a9b-6593-3839",
-                        "hidden": false,
-                        "import": true,
-                        "sortIndex": 5,
-                        "type": "upgrade",
-                        "constraints": [{"id": "46bb-ac72-9a73-ce34", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}],
-                        "costs": [
-                          {"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 20},
-                          {"name": "Asset Point(s)", "typeId": "57e3-1031-7d4d-5ae3", "value": 0},
-                          {"name": "Reaction Point(s)", "typeId": "c9ba-097e-c47f-ecc2", "value": 0},
-                          {"name": "Auxiliary Detachment(s)", "typeId": "3e8e-05ee-be52-12d6", "value": 0},
-                          {"name": "Apex Detachment(s)", "typeId": "159d-855c-533d-f592", "value": 0}
-                        ],
-                        "infoLinks": [
-                          {
-                            "name": "Blast (X)",
-                            "id": "ccf9-4b1e-c352-4284",
-                            "comment": "3\"",
-                            "hidden": false,
-                            "targetId": "8687-05f8-7034-412c",
-                            "type": "rule",
-                            "modifiers": [{"field": "name", "type": "set", "value": "Blast (3\")"}]
-                          },
-                          {
-                            "name": "Heavy (X)",
-                            "id": "1516-6ffb-84b0-685e",
-                            "comment": "RS",
-                            "hidden": false,
-                            "targetId": "bc30-3b33-2683-01a2",
-                            "type": "rule",
-                            "modifiers": [{"field": "name", "type": "set", "value": "Heavy (RS)"}]
-                          },
-                          {
-                            "name": "Suppressive (X)",
-                            "id": "d9fc-487d-7d3c-3605",
-                            "comment": "1",
-                            "hidden": false,
-                            "targetId": "001f-53f3-4d87-4b43",
-                            "type": "rule",
-                            "modifiers": [{"field": "name", "type": "set", "value": "Suppressive (1)"}]
-                          }
-                        ],
-                        "profiles": [
-                          {
-                            "name": "2) Moirax conversion beamer <15",
-                            "id": "722a-b9e9-acff-52cd",
-                            "hidden": false,
-                            "typeId": "c591-09ed-3e6f-eb2b",
-                            "typeName": "Ranged Weapon",
-                            "characteristics": [
-                              {"name": "R", "$text": "<15", "typeId": "cdb0-8654-6840-1037"},
-                              {"name": "FP", "$text": "1", "typeId": "5037-1f27-1790-e355"},
-                              {"name": "RS", "$text": "6", "typeId": "b9da-ee13-79f9-fa63"},
-                              {"name": "AP", "$text": "4", "typeId": "7a23-0248-2b94-5951"},
-                              {"name": "D", "$text": "1", "typeId": "88c3-1ca5-7dc1-f291"},
-                              {"name": "Special Rules", "$text": "Heavy (RS), Blast (3\"), Suppressive (1)", "typeId": "5aad-137a-8ee2-63fd"},
-                              {"name": "Traits", "$text": "Conversion", "typeId": "1247-79d2-6cc1-8a03"}
-                            ]
-                          },
-                          {
-                            "name": "1) Moirax conversion beamer 15-30",
-                            "id": "f1d3-dcf4-6b73-f09c",
-                            "hidden": false,
-                            "typeId": "c591-09ed-3e6f-eb2b",
-                            "typeName": "Ranged Weapon",
-                            "characteristics": [
-                              {"name": "R", "$text": "15-30", "typeId": "cdb0-8654-6840-1037"},
-                              {"name": "FP", "$text": "1", "typeId": "5037-1f27-1790-e355"},
-                              {"name": "RS", "$text": "7", "typeId": "b9da-ee13-79f9-fa63"},
-                              {"name": "AP", "$text": "3", "typeId": "7a23-0248-2b94-5951"},
-                              {"name": "D", "$text": "2", "typeId": "88c3-1ca5-7dc1-f291"},
-                              {"name": "Special Rules", "$text": "Heavy (RS), Blast (3\"), Suppressive (1)", "typeId": "5aad-137a-8ee2-63fd"},
-                              {"name": "Traits", "$text": "Conversion", "typeId": "1247-79d2-6cc1-8a03"}
-                            ]
-                          },
-                          {
-                            "name": "3) Moirax conversion beamer >30-45",
-                            "id": "3d45-0050-178d-1cc7",
-                            "hidden": false,
-                            "typeId": "c591-09ed-3e6f-eb2b",
-                            "typeName": "Ranged Weapon",
-                            "characteristics": [
-                              {"name": "R", "$text": ">30-45", "typeId": "cdb0-8654-6840-1037"},
-                              {"name": "FP", "$text": "1", "typeId": "5037-1f27-1790-e355"},
-                              {"name": "RS", "$text": "8", "typeId": "b9da-ee13-79f9-fa63"},
-                              {"name": "AP", "$text": "2", "typeId": "7a23-0248-2b94-5951"},
-                              {"name": "D", "$text": "3", "typeId": "88c3-1ca5-7dc1-f291"},
-                              {"name": "Special Rules", "$text": "Heavy (RS), Blast (3\"), Suppressive (1)", "typeId": "5aad-137a-8ee2-63fd"},
-                              {"name": "Traits", "$text": "Conversion", "typeId": "1247-79d2-6cc1-8a03"}
-                            ]
-                          }
-                        ]
                       }
                     ]
                   }
@@ -3173,6 +3093,8 @@
             "name": "Gyges siege claw",
             "id": "0514-ef38-cbdb-bc11",
             "hidden": false,
+            "page": "119",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -3216,6 +3138,8 @@
             "name": "Volkite veuglaire",
             "id": "adc4-0f3f-572a-6eff",
             "hidden": false,
+            "page": "116",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -3275,6 +3199,8 @@
             "name": "Lightning lock",
             "id": "4e28-7954-1cd1-d095",
             "hidden": false,
+            "page": "115",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -3342,6 +3268,8 @@
             "name": "Graviton pulsar",
             "id": "65b4-eb95-7537-09a2",
             "hidden": false,
+            "page": "114",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -3393,6 +3321,8 @@
             "name": "Moirax conversion beamer (<15)",
             "id": "65d1-326d-d112-0577",
             "hidden": false,
+            "page": "113",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -3409,6 +3339,8 @@
             "name": "Moirax conversion beamer (15-30)",
             "id": "6b01-69e5-4ae3-d2f7",
             "hidden": false,
+            "page": "113",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -3425,6 +3357,8 @@
             "name": "Moirax conversion beamer (30-45)",
             "id": "da4d-341a-6d5e-b251",
             "hidden": false,
+            "page": "113",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -3468,6 +3402,8 @@
             "name": "Paired Gyges siege claws",
             "id": "8c16-4af7-b57a-9b27",
             "hidden": false,
+            "page": "119",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -3520,6 +3456,8 @@
             "name": "Irad-cleanser",
             "id": "1f73-aae6-06e5-bcbf",
             "hidden": false,
+            "page": "116",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -3555,6 +3493,8 @@
             "name": "Multi-laser",
             "id": "b11c-e4c1-0499-c262",
             "hidden": false,
+            "page": "115",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -3600,6 +3540,8 @@
             "name": "Twin icarus autocannon",
             "id": "4c5e-1b9f-c488-ec30",
             "hidden": false,
+            "page": "112",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -3643,6 +3585,8 @@
             "name": "Ironstorm missile pod",
             "id": "7903-90b4-1d2a-ec97",
             "hidden": false,
+            "page": "115",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -3668,6 +3612,8 @@
             "name": "Stormspear rocket pod",
             "id": "9d64-bb0a-1f40-42d1",
             "hidden": false,
+            "page": "115",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -3711,6 +3657,8 @@
             "name": "Reaper chainsword",
             "id": "e4d1-2a6e-f4bf-db03",
             "hidden": false,
+            "page": "118",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -3762,6 +3710,8 @@
             "name": "Thunderstrike Gauntlet",
             "id": "fb52-723b-6993-1236",
             "hidden": false,
+            "page": "119",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -3798,6 +3748,8 @@
             "name": "Las-impulsor (ranged)",
             "id": "8ed0-900d-6412-43bd",
             "hidden": false,
+            "page": "114",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -3814,6 +3766,8 @@
             "name": "Las-impulsor (melee)",
             "id": "5b60-57f8-d2d1-3d9b",
             "hidden": false,
+            "page": "118",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -3865,6 +3819,8 @@
             "name": "Rapid-fire battle cannon",
             "id": "619b-42ea-b8e4-3624",
             "hidden": false,
+            "page": "112",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -3916,6 +3872,8 @@
             "name": "Avenger gatling cannon",
             "id": "d4d2-3569-0f43-0b09",
             "hidden": false,
+            "page": "112",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -3967,6 +3925,8 @@
             "name": "Thermal cannon",
             "id": "baa2-998f-ecba-c02d",
             "hidden": false,
+            "page": "115",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -3992,6 +3952,8 @@
             "name": "Heavy stubber",
             "id": "9cc2-e142-0e8e-ab9a",
             "hidden": false,
+            "page": "112",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -4246,6 +4208,8 @@
             "name": "Hekaton siege claw",
             "id": "e817-9ce7-aba7-eeb6",
             "hidden": false,
+            "page": "119",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -4305,6 +4269,8 @@
             "name": "Lightning cannon",
             "id": "8d4d-484e-5ec8-44dd",
             "hidden": false,
+            "page": "115",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -4340,6 +4306,8 @@
             "name": "Phased plasma fusil",
             "id": "762d-392b-dfec-ee4d",
             "hidden": false,
+            "page": "116",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -4400,6 +4368,8 @@
             "name": "Irad-scourer",
             "id": "19dd-b3d8-8ddf-4229",
             "hidden": false,
+            "page": "116",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -4648,6 +4618,8 @@
             "name": "Volkite chierovile",
             "id": "255c-ea34-a775-5913",
             "hidden": false,
+            "page": "116",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -5384,6 +5356,8 @@
             "name": "Twin castigator bolt cannon",
             "id": "7e92-bd3c-2cb8-5593",
             "hidden": false,
+            "page": "113",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -5427,6 +5401,8 @@
             "name": "Tempest warblade",
             "id": "8e7d-138b-b2ab-c979",
             "hidden": false,
+            "page": "119",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -5486,6 +5462,8 @@
             "name": "Acheron infernus cannon",
             "id": "f01d-905b-2e8d-b1a5",
             "hidden": false,
+            "page": "114",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -5512,6 +5490,8 @@
             "name": "Reaper chainfist",
             "id": "5dd1-f6c7-3ad1-9e46",
             "hidden": false,
+            "page": "118",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -5563,6 +5543,8 @@
             "name": "Shock lance (melee)",
             "id": "53a5-efd7-2fe7-8b87",
             "hidden": false,
+            "page": "118",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -5579,6 +5561,8 @@
             "name": "Shock lance (ranged)",
             "id": "f190-f7be-988a-ae0c",
             "hidden": false,
+            "page": "112",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -5639,6 +5623,8 @@
             "name": "Graviton singularity cannon",
             "id": "d437-622e-1141-c200",
             "hidden": false,
+            "page": "114",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -5675,6 +5661,8 @@
             "name": "Atrapos phasecutter (ranged)",
             "id": "9d07-6942-de44-935d",
             "hidden": false,
+            "page": "114",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -5691,6 +5679,8 @@
             "name": "Atrapos phasecutter (melee)",
             "id": "6935-43d7-a18f-cf11",
             "hidden": false,
+            "page": "118",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -6191,6 +6181,8 @@
             "name": "Neutron wave battery",
             "id": "c4af-9bbb-54f5-c857",
             "hidden": false,
+            "page": "115",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -6234,6 +6226,8 @@
             "name": "Ironstorm missile battery",
             "id": "a3c0-4558-9ad7-835c",
             "hidden": false,
+            "page": "115",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -6277,6 +6271,8 @@
             "name": "Conversion beam desolator array (<18)",
             "id": "eebf-5d65-c846-a31b",
             "hidden": false,
+            "page": "113",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -6293,6 +6289,8 @@
             "name": "Conversion beam desolator array (18-42)",
             "id": "3150-ac45-51ea-084b",
             "hidden": false,
+            "page": "113",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -6309,6 +6307,8 @@
             "name": "Conversion beam desolator array (42-72)",
             "id": "8c5b-7972-9064-5af7",
             "hidden": false,
+            "page": "113",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -6376,6 +6376,8 @@
             "name": "Karacnos mortar",
             "id": "9c46-dcbf-253a-1413",
             "hidden": false,
+            "page": "116",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [

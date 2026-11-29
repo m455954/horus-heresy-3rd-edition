@@ -5345,6 +5345,8 @@
                             "name": "Quad Launcher (Phosphex Canister Shot)",
                             "id": "cc77-38f6-40d5-1cdd",
                             "hidden": true,
+                            "page": "337",
+                            "publicationId": "b905-0414-1057-bb34",
                             "typeId": "c591-09ed-3e6f-eb2b",
                             "typeName": "Ranged Weapon",
                             "characteristics": [
@@ -9597,6 +9599,8 @@
                             "name": "Quad Launcher (Phosphex Canister Shot)",
                             "id": "0b39-e8e0-d702-0486",
                             "hidden": true,
+                            "page": "337",
+                            "publicationId": "b905-0414-1057-bb34",
                             "typeId": "c591-09ed-3e6f-eb2b",
                             "typeName": "Ranged Weapon",
                             "characteristics": [
@@ -12776,6 +12780,8 @@
                             "name": "Quad Launcher (Phosphex Canister Shot)",
                             "id": "838e-f112-1eec-761c",
                             "hidden": true,
+                            "page": "337",
+                            "publicationId": "b905-0414-1057-bb34",
                             "typeId": "c591-09ed-3e6f-eb2b",
                             "typeName": "Ranged Weapon",
                             "characteristics": [
@@ -69695,6 +69701,8 @@
                             "name": "Morbus bombard (Phosphex shell)",
                             "id": "2d42-b61d-5dd4-ae66",
                             "hidden": true,
+                            "page": "337",
+                            "publicationId": "b905-0414-1057-bb34",
                             "typeId": "c591-09ed-3e6f-eb2b",
                             "typeName": "Ranged Weapon",
                             "characteristics": [
@@ -116332,6 +116340,8 @@
                         "name": "Whirlwind missile launcher - Pyrex missiles",
                         "id": "4bdf-a23b-d686-c00f",
                         "hidden": false,
+                        "page": "48",
+                        "publicationId": "8f40-03eb-b2db-6054",
                         "typeId": "c591-09ed-3e6f-eb2b",
                         "typeName": "Ranged Weapon",
                         "characteristics": [
@@ -120986,12 +120996,12 @@
             ]
           },
           {
-            "name": "Raven's Talons",
+            "name": "Pair of Raven's Talons",
             "id": "69d2-f872-ec5f-93fc",
             "hidden": true,
             "import": true,
             "sortIndex": 18,
-            "targetId": "8682-12f8-dccc-c0e2",
+            "targetId": "ab57-e7ca-3fc7-b256",
             "type": "selectionEntry",
             "constraints": [{"id": "4dda-cc6d-a060-c6ef", "field": "selections", "scope": "parent", "shared": false, "type": "max", "value": 1}],
             "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 10}],
@@ -122498,12 +122508,12 @@
             ]
           },
           {
-            "name": "Raven's Talons",
+            "name": "Pair of Raven's Talons",
             "id": "4e4e-5b9f-1d1c-5fdb",
             "hidden": true,
             "import": true,
             "sortIndex": 3,
-            "targetId": "8682-12f8-dccc-c0e2",
+            "targetId": "ab57-e7ca-3fc7-b256",
             "type": "selectionEntry",
             "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 5}],
             "modifiers": [
@@ -127962,12 +127972,12 @@
             ]
           },
           {
-            "name": "Raven's Talons",
+            "name": "Pair of Raven's Talons",
             "id": "ec80-995a-c476-a71f",
             "hidden": true,
             "import": true,
             "sortIndex": 16,
-            "targetId": "8682-12f8-dccc-c0e2",
+            "targetId": "ab57-e7ca-3fc7-b256",
             "type": "selectionEntry",
             "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 10}],
             "modifiers": [

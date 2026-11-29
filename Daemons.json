@@ -736,6 +736,8 @@
             "name": "Totem of Dominion",
             "id": "ac3e-c058-27f7-9eb0",
             "hidden": false,
+            "page": "23",
+            "publicationId": "d1b4-f252-0bf3-2163",
             "typeId": "5ec5-e0c3-1701-6f16",
             "typeName": "Wargear",
             "characteristics": [
@@ -775,6 +777,8 @@
             "name": "Vile deluge",
             "id": "f264-d8c2-510c-58bd",
             "hidden": false,
+            "page": "24",
+            "publicationId": "d1b4-f252-0bf3-2163",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -800,6 +804,8 @@
             "name": "Immaterial projectiles",
             "id": "f1c6-9d72-515b-9ee6",
             "hidden": false,
+            "page": "24",
+            "publicationId": "d1b4-f252-0bf3-2163",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -845,6 +851,8 @@
             "name": "Sovereign blade",
             "id": "1d54-0380-f6a3-4cdb",
             "hidden": false,
+            "page": "25",
+            "publicationId": "d1b4-f252-0bf3-2163",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -890,6 +898,8 @@
             "name": "Sovereign greatblade",
             "id": "d827-8e66-afbc-1bbf",
             "hidden": false,
+            "page": "25",
+            "publicationId": "d1b4-f252-0bf3-2163",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -935,6 +945,8 @@
             "name": "Hierarch blade",
             "id": "c09d-dadd-0d74-7050",
             "hidden": false,
+            "page": "25",
+            "publicationId": "d1b4-f252-0bf3-2163",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -980,6 +992,8 @@
             "name": "Harbinger blade",
             "id": "efb9-e343-2d71-eebd",
             "hidden": false,
+            "page": "25",
+            "publicationId": "d1b4-f252-0bf3-2163",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -1016,6 +1030,8 @@
             "name": "Hierarch greatblade",
             "id": "6295-03f0-658f-9eb5",
             "hidden": false,
+            "page": "25",
+            "publicationId": "d1b4-f252-0bf3-2163",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -1052,6 +1068,8 @@
             "name": "Immaterial Armaments",
             "id": "9c6f-f9b6-5fae-2c07",
             "hidden": false,
+            "page": "25",
+            "publicationId": "d1b4-f252-0bf3-2163",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -1088,6 +1106,8 @@
             "name": "Daemon claws",
             "id": "2928-c9e3-0753-b98a",
             "hidden": false,
+            "page": "25",
+            "publicationId": "d1b4-f252-0bf3-2163",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -1124,6 +1144,8 @@
             "name": "Infernal blade",
             "id": "395d-dce6-59d0-1064",
             "hidden": false,
+            "page": "25",
+            "publicationId": "d1b4-f252-0bf3-2163",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -1160,6 +1182,8 @@
             "name": "Infernal greatblade",
             "id": "44ae-4697-a613-730f",
             "hidden": false,
+            "page": "25",
+            "publicationId": "d1b4-f252-0bf3-2163",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -1196,6 +1220,8 @@
             "name": "Infernal lance",
             "id": "af21-4ef2-07f7-51b1",
             "hidden": false,
+            "page": "25",
+            "publicationId": "d1b4-f252-0bf3-2163",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -1232,6 +1258,8 @@
             "name": "Maw & talon",
             "id": "092b-26f7-dc2d-4dad",
             "hidden": false,
+            "page": "25",
+            "publicationId": "d1b4-f252-0bf3-2163",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -1268,6 +1296,8 @@
             "name": "Great maw & talon",
             "id": "f862-9ec3-087f-6bef",
             "hidden": false,
+            "page": "25",
+            "publicationId": "d1b4-f252-0bf3-2163",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -1293,6 +1323,8 @@
             "name": "Pulverising limbs",
             "id": "aa7e-5775-0163-e404",
             "hidden": false,
+            "page": "25",
+            "publicationId": "d1b4-f252-0bf3-2163",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -4679,6 +4711,8 @@
                     "name": "Ironlash",
                     "id": "2974-5a7c-611a-af95",
                     "hidden": false,
+                    "page": "19",
+                    "publicationId": "d1b4-f252-0bf3-2163",
                     "typeId": "c591-09ed-3e6f-eb2b",
                     "typeName": "Ranged Weapon",
                     "characteristics": [
@@ -4695,6 +4729,8 @@
                     "name": "Baneaxe",
                     "id": "7ac2-962c-c19e-9594",
                     "hidden": false,
+                    "page": "19",
+                    "publicationId": "d1b4-f252-0bf3-2163",
                     "typeId": "3587-6dcd-005c-c263",
                     "typeName": "Melee Weapon",
                     "characteristics": [
@@ -4933,6 +4969,8 @@
                     "name": "Reaping Claws",
                     "id": "73f7-7273-d5de-c38d",
                     "hidden": false,
+                    "page": "20",
+                    "publicationId": "d1b4-f252-0bf3-2163",
                     "typeId": "3587-6dcd-005c-c263",
                     "typeName": "Melee Weapon",
                     "characteristics": [
@@ -4984,6 +5022,8 @@
                     "name": "Noxious Vomit",
                     "id": "881e-49f0-b86f-b98b",
                     "hidden": false,
+                    "page": "20",
+                    "publicationId": "d1b4-f252-0bf3-2163",
                     "typeId": "c591-09ed-3e6f-eb2b",
                     "typeName": "Ranged Weapon",
                     "characteristics": [
@@ -5193,6 +5233,8 @@
                     "name": "Blade of Samus",
                     "id": "36b6-4b46-6cbe-ffac",
                     "hidden": false,
+                    "page": "21",
+                    "publicationId": "d1b4-f252-0bf3-2163",
                     "typeId": "3587-6dcd-005c-c263",
                     "typeName": "Melee Weapon",
                     "characteristics": [
@@ -5530,6 +5572,8 @@
                         "name": "Changeblade",
                         "id": "7452-d179-5c6b-97a0",
                         "hidden": false,
+                        "page": "41",
+                        "publicationId": "523a-934d-6ec7-b26f",
                         "typeId": "3587-6dcd-005c-c263",
                         "typeName": "Melee Weapon",
                         "characteristics": [
@@ -5577,6 +5621,8 @@
                         "name": "Great Changeblade",
                         "id": "ddda-3d68-28c2-133f",
                         "hidden": false,
+                        "page": "41",
+                        "publicationId": "523a-934d-6ec7-b26f",
                         "typeId": "3587-6dcd-005c-c263",
                         "typeName": "Melee Weapon",
                         "characteristics": [
@@ -5862,6 +5908,8 @@
                     "name": "Ætherblade",
                     "id": "b89e-ac6f-3920-b208",
                     "hidden": false,
+                    "page": "42",
+                    "publicationId": "523a-934d-6ec7-b26f",
                     "typeId": "3587-6dcd-005c-c263",
                     "typeName": "Melee Weapon",
                     "characteristics": [
@@ -5891,6 +5939,8 @@
                     "name": "Staff of Change",
                     "id": "7e84-66d2-2413-f92e",
                     "hidden": false,
+                    "page": "42",
+                    "publicationId": "523a-934d-6ec7-b26f",
                     "typeId": "3587-6dcd-005c-c263",
                     "typeName": "Melee Weapon",
                     "characteristics": [
@@ -6172,6 +6222,8 @@
                     "name": "Staff of Tzeentch",
                     "id": "56f6-58df-3ef5-f952",
                     "hidden": false,
+                    "page": "46",
+                    "publicationId": "523a-934d-6ec7-b26f",
                     "typeId": "3587-6dcd-005c-c263",
                     "typeName": "Melee Weapon",
                     "characteristics": [
@@ -6222,6 +6274,8 @@
                     "name": "Baleful glare",
                     "id": "c813-61e3-1073-bfad",
                     "hidden": false,
+                    "page": "46",
+                    "publicationId": "523a-934d-6ec7-b26f",
                     "typeId": "c591-09ed-3e6f-eb2b",
                     "typeName": "Ranged Weapon",
                     "characteristics": [
@@ -6542,6 +6596,8 @@
                     "name": "Changefire",
                     "id": "6c98-58a0-59b1-6d6c",
                     "hidden": false,
+                    "page": "43",
+                    "publicationId": "523a-934d-6ec7-b26f",
                     "typeId": "c591-09ed-3e6f-eb2b",
                     "typeName": "Ranged Weapon",
                     "characteristics": [
@@ -6729,6 +6785,8 @@
                     "name": "Changefire",
                     "id": "d280-37bc-d779-3738",
                     "hidden": false,
+                    "page": "43",
+                    "publicationId": "523a-934d-6ec7-b26f",
                     "typeId": "c591-09ed-3e6f-eb2b",
                     "typeName": "Ranged Weapon",
                     "characteristics": [
@@ -6966,6 +7024,8 @@
                     "name": "Razorspines",
                     "id": "fc0d-b2f8-2c19-d5c3",
                     "hidden": false,
+                    "page": "44",
+                    "publicationId": "523a-934d-6ec7-b26f",
                     "typeId": "3587-6dcd-005c-c263",
                     "typeName": "Melee Weapon",
                     "characteristics": [
@@ -7291,6 +7351,8 @@
                     "name": "Warpfire",
                     "id": "bcd1-f0e5-dbd7-cbae",
                     "hidden": false,
+                    "page": "45",
+                    "publicationId": "523a-934d-6ec7-b26f",
                     "typeId": "c591-09ed-3e6f-eb2b",
                     "typeName": "Ranged Weapon",
                     "characteristics": [
@@ -7340,6 +7402,8 @@
                     "name": "Coruscating grasp",
                     "id": "f40e-999e-010a-93c6",
                     "hidden": false,
+                    "page": "45",
+                    "publicationId": "523a-934d-6ec7-b26f",
                     "typeId": "3587-6dcd-005c-c263",
                     "typeName": "Melee Weapon",
                     "characteristics": [
@@ -7688,6 +7752,8 @@
                         "name": "Tormentor Blade",
                         "id": "3bb6-4030-5a0b-01ad",
                         "hidden": false,
+                        "page": "40",
+                        "publicationId": "3e49-c51c-1b8d-fefe",
                         "typeId": "3587-6dcd-005c-c263",
                         "typeName": "Melee Weapon",
                         "characteristics": [
@@ -7743,6 +7809,8 @@
                         "name": "Tormentor Greatblade",
                         "id": "0309-d7b8-7315-dd9a",
                         "hidden": false,
+                        "page": "40",
+                        "publicationId": "3e49-c51c-1b8d-fefe",
                         "typeId": "3587-6dcd-005c-c263",
                         "typeName": "Melee Weapon",
                         "characteristics": [
@@ -8037,6 +8105,8 @@
                     "name": "Ripclaws",
                     "id": "1c27-b585-a3dc-a6aa",
                     "hidden": false,
+                    "page": "41",
+                    "publicationId": "3e49-c51c-1b8d-fefe",
                     "typeId": "3587-6dcd-005c-c263",
                     "typeName": "Melee Weapon",
                     "characteristics": [
@@ -8514,6 +8584,8 @@
                     "name": "Great Razorclaws",
                     "id": "2b0b-3460-0a28-eca2",
                     "hidden": false,
+                    "page": "43",
+                    "publicationId": "3e49-c51c-1b8d-fefe",
                     "typeId": "3587-6dcd-005c-c263",
                     "typeName": "Melee Weapon",
                     "characteristics": [
@@ -8694,6 +8766,8 @@
                     "name": "Great Razorclaws",
                     "id": "c406-1ea6-0751-bca6",
                     "hidden": false,
+                    "page": "43",
+                    "publicationId": "3e49-c51c-1b8d-fefe",
                     "typeId": "3587-6dcd-005c-c263",
                     "typeName": "Melee Weapon",
                     "characteristics": [
@@ -8956,6 +9030,8 @@
             "name": "Razorclaws",
             "id": "6a38-c837-1993-ab2a",
             "hidden": false,
+            "page": "42",
+            "publicationId": "3e49-c51c-1b8d-fefe",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -9213,6 +9289,8 @@
                         "name": "Shimmerblade",
                         "id": "89e8-7fea-dd62-21f2",
                         "hidden": false,
+                        "page": "45",
+                        "publicationId": "3e49-c51c-1b8d-fefe",
                         "typeId": "3587-6dcd-005c-c263",
                         "typeName": "Melee Weapon",
                         "characteristics": [
@@ -9276,6 +9354,8 @@
                         "name": "Shimmerspear and shield",
                         "id": "b111-71a2-5dc7-a2f4",
                         "hidden": false,
+                        "page": "45",
+                        "publicationId": "3e49-c51c-1b8d-fefe",
                         "typeId": "3587-6dcd-005c-c263",
                         "typeName": "Melee Weapon",
                         "characteristics": [

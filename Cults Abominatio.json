@@ -195,6 +195,8 @@
                     "name": "Boneshard spitter",
                     "id": "017c-f67d-9b47-63cc",
                     "hidden": false,
+                    "page": "207",
+                    "publicationId": "5469-14da-d0a1-6092",
                     "typeId": "c591-09ed-3e6f-eb2b",
                     "typeName": "Ranged Weapon",
                     "characteristics": [
@@ -234,6 +236,8 @@
                     "name": "Transmutative claw",
                     "id": "4628-7f1f-1a88-ffc0",
                     "hidden": false,
+                    "page": "207",
+                    "publicationId": "5469-14da-d0a1-6092",
                     "typeId": "3587-6dcd-005c-c263",
                     "typeName": "Melee Weapon",
                     "characteristics": [

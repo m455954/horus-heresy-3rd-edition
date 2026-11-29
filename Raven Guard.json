@@ -319,6 +319,8 @@
                     "name": "Wrath & Justice",
                     "id": "f0e0-4212-0d76-ee13",
                     "hidden": false,
+                    "page": "280",
+                    "publicationId": "b905-0414-1057-bb34",
                     "typeId": "c591-09ed-3e6f-eb2b",
                     "typeName": "Ranged Weapon",
                     "characteristics": [
@@ -359,6 +361,8 @@
                     "name": "Talionis",
                     "id": "70dc-a44e-281d-a060",
                     "hidden": false,
+                    "page": "280",
+                    "publicationId": "b905-0414-1057-bb34",
                     "typeId": "3587-6dcd-005c-c263",
                     "typeName": "Melee Weapon",
                     "characteristics": [
@@ -399,6 +403,8 @@
                     "name": "The Corvidine Talons",
                     "id": "162f-cbca-a4b2-f44b",
                     "hidden": false,
+                    "page": "280",
+                    "publicationId": "b905-0414-1057-bb34",
                     "typeId": "3587-6dcd-005c-c263",
                     "typeName": "Melee Weapon",
                     "characteristics": [
@@ -657,6 +663,8 @@
                     "name": "Fulcrum Hand Cannons (Ranged)",
                     "id": "83c4-9172-5463-ea4a",
                     "hidden": false,
+                    "page": "283",
+                    "publicationId": "b905-0414-1057-bb34",
                     "typeId": "c591-09ed-3e6f-eb2b",
                     "typeName": "Ranged Weapon",
                     "characteristics": [
@@ -673,6 +681,8 @@
                     "name": "Fulcrum Hand Cannons (Melee)",
                     "id": "7386-75bf-2b0a-e0ca",
                     "hidden": false,
+                    "page": "283",
+                    "publicationId": "b905-0414-1057-bb34",
                     "typeId": "3587-6dcd-005c-c263",
                     "typeName": "Melee Weapon",
                     "characteristics": [

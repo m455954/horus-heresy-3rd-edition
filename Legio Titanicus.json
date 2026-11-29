@@ -932,6 +932,8 @@
             "name": "Arc lance",
             "id": "0bcf-4b5b-076d-96c3",
             "hidden": false,
+            "page": "118",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -968,6 +970,8 @@
             "name": "Arc maul",
             "id": "b894-1cd3-80c7-86dc",
             "hidden": false,
+            "page": "118",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -1309,6 +1313,8 @@
             "name": "Galvanic caster",
             "id": "de47-6960-299f-634a",
             "hidden": false,
+            "page": "112",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -1355,6 +1361,8 @@
             "name": "Arc pistol",
             "id": "8d1d-11de-80db-cfde",
             "hidden": false,
+            "page": "112",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -1611,6 +1619,8 @@
             "name": "Vulcan mega-bolter",
             "id": "ba18-1e73-33cf-a27a",
             "hidden": false,
+            "page": "117",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -1656,6 +1666,8 @@
             "name": "Titan inferno cannon",
             "id": "3d74-cddf-201c-904b",
             "hidden": false,
+            "page": "117",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -1702,6 +1714,8 @@
             "name": "Titan plasma blastgun (Sustained)",
             "id": "89f3-657d-d06a-a161",
             "hidden": false,
+            "page": "117",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -1718,6 +1732,8 @@
             "name": "Titan plasma blastgun (Maximal)",
             "id": "bcaf-c4eb-f350-ac4d",
             "hidden": false,
+            "page": "117",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -1755,6 +1771,8 @@
             "name": "Titan turbo laser destructor",
             "id": "a6a2-07c3-afaa-87d6",
             "hidden": false,
+            "page": "117",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -2127,6 +2145,8 @@
             "name": "Apocalypse missile launcher",
             "id": "5fd3-a483-c592-af12",
             "hidden": false,
+            "page": "117",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -2153,6 +2173,8 @@
             "name": "Titan gatling blaster",
             "id": "fc80-1515-34ee-e8d4",
             "hidden": false,
+            "page": "117",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -2179,6 +2201,8 @@
             "name": "Titan laser blaster",
             "id": "f142-a90a-35a2-b99d",
             "hidden": false,
+            "page": "117",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -2224,6 +2248,8 @@
             "name": "Titan melta cannon",
             "id": "a0e4-bfed-9fbc-0f75",
             "hidden": false,
+            "page": "117",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -2250,6 +2276,8 @@
             "name": "Titan power fist",
             "id": "df6a-de28-325c-0dd0",
             "hidden": false,
+            "page": "117",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -2288,6 +2316,8 @@
             "name": "Titan volcano cannon",
             "id": "eec4-c39f-49da-aa29",
             "hidden": false,
+            "page": "117",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -2675,6 +2705,8 @@
             "name": "Nemesis quake cannon",
             "id": "7767-253e-6647-848c",
             "hidden": false,
+            "page": "117",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -2713,6 +2745,8 @@
             "name": "Nemesis volcano cannon",
             "id": "098d-e8d6-5195-8a59",
             "hidden": false,
+            "page": "117",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -2750,6 +2784,8 @@
             "name": "Defensor autocannon",
             "id": "ed74-9e0e-3882-4acd",
             "hidden": false,
+            "page": "117",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -2775,6 +2811,8 @@
             "name": "Defensor bolt cannon",
             "id": "056b-eff6-f239-7744",
             "hidden": false,
+            "page": "117",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -3249,6 +3287,8 @@
             "name": "Mori quake cannon",
             "id": "f3a0-316f-2067-7e67",
             "hidden": false,
+            "page": "117",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -3286,6 +3326,8 @@
             "name": "Belicosa volcano cannon",
             "id": "08ff-2828-db99-13aa",
             "hidden": false,
+            "page": "117",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -3315,6 +3357,8 @@
             "name": "Macro-gatling blaster",
             "id": "08b9-92f2-ea77-9f6b",
             "hidden": false,
+            "page": "117",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -3362,6 +3406,8 @@
             "name": "Sunfury plasma annihilator (Sustained)",
             "id": "ea39-e6b6-d7ed-acce",
             "hidden": false,
+            "page": "117",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -3378,6 +3424,8 @@
             "name": "Sunfury plasma annihilator (Maximal)",
             "id": "9604-4990-9be0-2496",
             "hidden": false,
+            "page": "117",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -3404,6 +3452,8 @@
             "name": "Arioch power claw",
             "id": "8f3d-2542-454c-c29b",
             "hidden": false,
+            "page": "117",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [
@@ -3438,6 +3488,8 @@
             "name": "Defensor lascannon",
             "id": "9333-126b-adde-8107",
             "hidden": false,
+            "page": "117",
+            "publicationId": "5a4b-8b0e-caa6-c7ed",
             "typeId": "c591-09ed-3e6f-eb2b",
             "typeName": "Ranged Weapon",
             "characteristics": [

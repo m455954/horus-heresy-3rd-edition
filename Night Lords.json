@@ -302,6 +302,8 @@
                 "name": "Mercy and Forgiveness",
                 "id": "b4b2-b7cd-b62c-d2da",
                 "hidden": false,
+                "page": "166",
+                "publicationId": "e54c-7040-0f35-d85d",
                 "typeId": "3587-6dcd-005c-c263",
                 "typeName": "Melee Weapon",
                 "characteristics": [
@@ -331,6 +333,8 @@
                 "name": "The Widowmakers",
                 "id": "cc6b-16c9-d47f-e0c1",
                 "hidden": false,
+                "page": "166",
+                "publicationId": "e54c-7040-0f35-d85d",
                 "typeId": "c591-09ed-3e6f-eb2b",
                 "typeName": "Ranged Weapon",
                 "characteristics": [
@@ -546,7 +550,7 @@
               {
                 "name": "May exchange chainblade for:",
                 "id": "2317-f609-9fb9-4d27",
-                "defaultSelectionEntryId": "a6e7-cc66-4096-3e2b",
+                "defaultSelectionEntryId": "d96e-336f-f4da-a761",
                 "hidden": false,
                 "constraints": [
                   {"id": "226e-b4e5-805c-e258", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
@@ -561,34 +565,8 @@
                     "targetId": "a284-2bc5-12da-ec8a",
                     "type": "selectionEntry",
                     "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 10}]
-                  }
-                ],
-                "selectionEntries": [
-                  {
-                    "name": "Chainblade",
-                    "id": "a6e7-cc66-4096-3e2b",
-                    "hidden": false,
-                    "import": true,
-                    "type": "upgrade",
-                    "profiles": [
-                      {
-                        "name": "Chainblade",
-                        "id": "41bd-4a85-c5d3-268a",
-                        "hidden": false,
-                        "typeId": "3587-6dcd-005c-c263",
-                        "typeName": "Melee Weapon",
-                        "characteristics": [
-                          {"name": "IM", "$text": "I", "typeId": "6eec-4093-f946-1014"},
-                          {"name": "AM", "$text": "A", "typeId": "03d0-6094-84f0-e27e"},
-                          {"name": "SM", "$text": "+1", "typeId": "4505-de6f-d4ae-6280"},
-                          {"name": "AP", "$text": "3", "typeId": "a014-126b-3b7b-27e8"},
-                          {"name": "D", "$text": "1", "typeId": "6a9d-4feb-065a-33e7"},
-                          {"name": "Special Rules", "$text": "Breaching (6+), Shred (6+)", "typeId": "ebe0-7b28-b40c-694e"},
-                          {"name": "Traits", "$text": "Chain", "typeId": "76e3-c188-bc65-3467"}
-                        ]
-                      }
-                    ]
-                  }
+                  },
+                  {"name": "Chainblade", "id": "d96e-336f-f4da-a761", "hidden": false, "import": true, "targetId": "c771-887d-bb22-6a27", "type": "selectionEntry"}
                 ]
               }
             ]
@@ -708,6 +686,8 @@
                     "name": "Volkite cavitor",
                     "id": "d7eb-bde9-69db-64aa",
                     "hidden": false,
+                    "page": "171",
+                    "publicationId": "e54c-7040-0f35-d85d",
                     "typeId": "c591-09ed-3e6f-eb2b",
                     "typeName": "Ranged Weapon",
                     "characteristics": [
@@ -2446,6 +2426,8 @@
                 "name": "Night's Whisper",
                 "id": "76d5-0c5b-752e-575f",
                 "hidden": false,
+                "page": "168",
+                "publicationId": "e54c-7040-0f35-d85d",
                 "typeId": "3587-6dcd-005c-c263",
                 "typeName": "Melee Weapon",
                 "characteristics": [
@@ -2491,6 +2473,8 @@
             "name": "Chainblade",
             "id": "4c77-beec-928f-7859",
             "hidden": false,
+            "page": "171",
+            "publicationId": "e54c-7040-0f35-d85d",
             "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
@@ -3448,6 +3432,8 @@
                     "name": "Killer's blade",
                     "id": "8bc1-726c-ab49-fdc1",
                     "hidden": false,
+                    "page": "9",
+                    "publicationId": "1cef-cfb8-32c9-a1f4",
                     "typeId": "3587-6dcd-005c-c263",
                     "typeName": "Melee Weapon",
                     "characteristics": [
