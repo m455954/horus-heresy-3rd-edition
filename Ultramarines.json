@@ -1350,6 +1350,8 @@
             "name": "Icon of Calth",
             "id": "ad65-31e4-7959-060f",
             "hidden": false,
+            "page": "250",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "5ec5-e0c3-1701-6f16",
             "typeName": "Wargear",
             "characteristics": [
@@ -1374,6 +1376,8 @@
             "name": "Vox-interlink",
             "id": "a839-09fa-53f9-a8db",
             "hidden": false,
+            "page": "250",
+            "publicationId": "b905-0414-1057-bb34",
             "typeId": "5ec5-e0c3-1701-6f16",
             "typeName": "Wargear",
             "characteristics": [
@@ -2769,6 +2773,8 @@
             "name": "Peritarch Targeter",
             "id": "22ff-0ed1-f602-c1d1",
             "hidden": false,
+            "page": "120",
+            "publicationId": "5469-14da-d0a1-6092",
             "typeId": "5ec5-e0c3-1701-6f16",
             "typeName": "Wargear",
             "characteristics": [

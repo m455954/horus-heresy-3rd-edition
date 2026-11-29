@@ -13398,6 +13398,8 @@
                         "name": "Flare Launchers",
                         "id": "7dc6-6eee-836c-16c1",
                         "hidden": false,
+                        "page": "105",
+                        "publicationId": "adda-966f-f129-ed26",
                         "typeId": "5ec5-e0c3-1701-6f16",
                         "typeName": "Wargear",
                         "characteristics": [
@@ -14859,6 +14861,8 @@
             "name": "Cohorts vexilla",
             "id": "b8b4-12eb-0af8-00bc",
             "hidden": false,
+            "page": "104",
+            "publicationId": "adda-966f-f129-ed26",
             "typeId": "5ec5-e0c3-1701-6f16",
             "typeName": "Wargear",
             "characteristics": [
@@ -14887,6 +14891,8 @@
             "name": "Command Vox and vox interlocks",
             "id": "a9be-24df-3ee0-0cb9",
             "hidden": false,
+            "page": "105",
+            "publicationId": "adda-966f-f129-ed26",
             "typeId": "5ec5-e0c3-1701-6f16",
             "typeName": "Wargear",
             "characteristics": [
@@ -15050,6 +15056,8 @@
             "name": "Command Vox and vox interlocks",
             "id": "b0f4-197c-7a3b-f14a",
             "hidden": false,
+            "page": "105",
+            "publicationId": "adda-966f-f129-ed26",
             "typeId": "5ec5-e0c3-1701-6f16",
             "typeName": "Wargear",
             "characteristics": [
@@ -25243,6 +25251,8 @@
                     "name": "Ætherlabe Staff",
                     "id": "4f4a-5c76-b3cd-e6c6",
                     "hidden": false,
+                    "page": "148",
+                    "publicationId": "5469-14da-d0a1-6092",
                     "typeId": "5ec5-e0c3-1701-6f16",
                     "typeName": "Wargear",
                     "characteristics": [
@@ -32873,6 +32883,8 @@
                 "name": "Combat Decrypter",
                 "id": "4351-e652-9af6-1cc1",
                 "hidden": false,
+                "page": "46",
+                "publicationId": "c731-1e58-7a7f-930c",
                 "typeId": "5ec5-e0c3-1701-6f16",
                 "typeName": "Wargear",
                 "characteristics": [

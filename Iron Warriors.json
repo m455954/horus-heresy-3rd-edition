@@ -687,24 +687,6 @@
         ]
       },
       {
-        "name": "Legion Tactica: IW",
-        "id": "c4ef-5251-66c7-1059",
-        "hidden": false,
-        "import": true,
-        "publicationId": "e54c-7040-0f35-d85d",
-        "type": "upgrade",
-        "rules": [
-          {
-            "name": "The Bitter End",
-            "id": "cd26-01e1-0284-9fc9",
-            "description": "If the Controlling Player is making a Leadership Check or Cool Check for a Unit that includes a majority of Models with this Special Rule, they may ignore negative modifiers applied by the Panic (X), Pinning (X), Stun (X) or Suppressive (X) Special Rules.",
-            "hidden": false,
-            "page": 148,
-            "publicationId": "e54c-7040-0f35-d85d"
-          }
-        ]
-      },
-      {
         "name": "The Unfavoured",
         "id": "73cc-5abf-6891-693d",
         "hidden": false,
@@ -1845,6 +1827,8 @@
             "name": "Omni-scope",
             "id": "eeea-751f-0e50-a7e8",
             "hidden": false,
+            "page": "153",
+            "publicationId": "e54c-7040-0f35-d85d",
             "typeId": "5ec5-e0c3-1701-6f16",
             "typeName": "Wargear",
             "characteristics": [

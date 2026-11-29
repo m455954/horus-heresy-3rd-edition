@@ -282,6 +282,7 @@
                 "id": "3dc8-d4d5-000f-8611",
                 "description": "If a Model with this Special Rule is part of an Army, then the Controlling Player may apply the following additional Special Rules to all Auxiliary, Apex and Primary Detachments that have the same Faction Trait as the Model with this Special Rule.\n\n• If four or more Troops Battlefield Role Slots in the Primary Detachment of this Army are filled with Terror Squad and/or Assault Squads, then all Force Organisation Slots with the Troops Battlefield Role in the Primary Detachment are considered Prime Slots.\n\nFurthermore, if a Model with this Special Rule is part of an Army, then the following Special Rules are granted to all Models with the Infantry Type and the Night Lords Trait in the same Army:\n\n• All Models in Terror Squad Units in this Army gain the Infiltrate (12) Special Rule.",
                 "hidden": false,
+                "page": "167",
                 "publicationId": "e54c-7040-0f35-d85d"
               }
             ]

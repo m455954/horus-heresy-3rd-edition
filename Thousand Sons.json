@@ -235,7 +235,6 @@
             "id": "17fa-b67d-fc71-157a",
             "hidden": false,
             "import": true,
-            "publicationId": "e54c-7040-0f35-d85d",
             "type": "model",
             "categoryLinks": [
               {"name": "Paragon Model Type", "id": "c7a0-0e12-4106-aa16", "primary": false, "targetId": "7799-e1d6-762b-700b"},
@@ -641,7 +640,6 @@
             "id": "2a1d-62b7-0db6-cc7d",
             "hidden": false,
             "import": true,
-            "publicationId": "e54c-7040-0f35-d85d",
             "sortIndex": 1,
             "type": "model",
             "categoryLinks": [
@@ -740,7 +738,6 @@
                 "name": "Ahzek Ahriman",
                 "id": "69f8-1a11-28f0-74ee",
                 "hidden": false,
-                "publicationId": "e54c-7040-0f35-d85d",
                 "typeId": "a76f-8e23-8c3e-166d",
                 "typeName": "Profile",
                 "characteristics": [
@@ -982,7 +979,6 @@
                 "name": "Magistus Amon",
                 "id": "253d-02a2-92b0-c8ea",
                 "hidden": false,
-                "publicationId": "e54c-7040-0f35-d85d",
                 "typeId": "a76f-8e23-8c3e-166d",
                 "typeName": "Profile",
                 "characteristics": [
@@ -1160,7 +1156,6 @@
             "id": "f946-8223-508d-d1c5",
             "hidden": false,
             "import": true,
-            "publicationId": "e54c-7040-0f35-d85d",
             "sortIndex": 1,
             "type": "model",
             "categoryLinks": [
@@ -1270,7 +1265,6 @@
                 "name": "Prosperine Sorcerer",
                 "id": "434a-ff0c-7cfe-3bc2",
                 "hidden": false,
-                "publicationId": "e54c-7040-0f35-d85d",
                 "typeId": "a76f-8e23-8c3e-166d",
                 "typeName": "Profile",
                 "characteristics": [
@@ -1615,7 +1609,6 @@
                 "name": "Sekhmet Inceptor",
                 "id": "d78c-8174-64ab-9a94",
                 "hidden": false,
-                "publicationId": "e54c-7040-0f35-d85d",
                 "typeId": "a76f-8e23-8c3e-166d",
                 "typeName": "Profile",
                 "characteristics": [
@@ -1908,7 +1901,6 @@
                 "name": "Sekhmet",
                 "id": "77df-bf66-7cd6-cc08",
                 "hidden": false,
-                "publicationId": "e54c-7040-0f35-d85d",
                 "typeId": "a76f-8e23-8c3e-166d",
                 "typeName": "Profile",
                 "characteristics": [
@@ -2445,7 +2437,6 @@
                 "name": "Khenetai Blademaster",
                 "id": "32d8-c9e1-5d0b-f0c4",
                 "hidden": false,
-                "publicationId": "e54c-7040-0f35-d85d",
                 "typeId": "a76f-8e23-8c3e-166d",
                 "typeName": "Profile",
                 "characteristics": [
@@ -2607,7 +2598,6 @@
                 "name": "Khenetai Blade",
                 "id": "21cd-7a54-9083-f94c",
                 "hidden": false,
-                "publicationId": "e54c-7040-0f35-d85d",
                 "typeId": "a76f-8e23-8c3e-166d",
                 "typeName": "Profile",
                 "characteristics": [
@@ -2823,7 +2813,6 @@
                 "name": "Contemptor-Osiron Dreadnought",
                 "id": "6fa6-595e-0d36-f4bc",
                 "hidden": false,
-                "publicationId": "e54c-7040-0f35-d85d",
                 "typeId": "a76f-8e23-8c3e-166d",
                 "typeName": "Profile",
                 "characteristics": [
@@ -3269,7 +3258,6 @@
                 "name": "Castellax-Achea",
                 "id": "616d-0041-de47-322f",
                 "hidden": false,
-                "publicationId": "e54c-7040-0f35-d85d",
                 "typeId": "a76f-8e23-8c3e-166d",
                 "typeName": "Profile",
                 "characteristics": [

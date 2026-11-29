@@ -1309,7 +1309,6 @@
         "comment": "Support",
         "hidden": false,
         "import": true,
-        "publicationId": "b905-0414-1057-bb34",
         "type": "unit",
         "costs": [
           {"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 45},
@@ -2641,7 +2640,6 @@
         "id": "e2ee-052e-163c-6e65",
         "hidden": false,
         "import": true,
-        "publicationId": "b905-0414-1057-bb34",
         "type": "upgrade",
         "infoLinks": [
           {

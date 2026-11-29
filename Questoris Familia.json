@@ -1438,7 +1438,6 @@
         "childForcesLabel": "Detachments",
         "comment": "Like Lord of War but allows the additional detachments",
         "hidden": false,
-        "publicationId": "7d63-5df4-c656-52de",
         "sortIndex": 1,
         "categoryLinks": [{"name": "Army Configuration", "id": "097b-636f-8584-fa6f", "hidden": false, "targetId": "abfa-86ab-1726-077a"}],
         "constraints": [

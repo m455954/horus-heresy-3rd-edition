@@ -141,7 +141,8 @@
         "id": "7aee-7482-4d18-afad",
         "description": "Unless it is the closest enemy Model, Shooting Attacks which target a Model with this Special Rule are always made as Snap Shots.\n\n\nWhen a Unit that includes only Models with this Special Rule is the target of a Shooting Attack, all attacks made as part of that Shooting Attack must be made as Snap Shots, unless that Unit is the closest enemy Unit to the Unit making the Shooting Attack. This Special Rule has no effect on Volley Attacks and attacks made with the Precision (X) Special Rule",
         "hidden": false,
-        "publicationId": "09c6-1c1d-03a7-9556"
+        "page": "67",
+        "publicationId": "da4e-9dbd-5ed9-a0e5"
       }
     ],
     "sharedSelectionEntries": [
@@ -1690,6 +1691,8 @@
                     "name": "Nemesii Grenades",
                     "id": "3986-f053-4d1c-db61",
                     "hidden": false,
+                    "page": "68",
+                    "publicationId": "da4e-9dbd-5ed9-a0e5",
                     "typeId": "5ec5-e0c3-1701-6f16",
                     "typeName": "Wargear",
                     "characteristics": [

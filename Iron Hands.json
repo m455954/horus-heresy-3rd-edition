@@ -568,6 +568,7 @@
                 "id": "b6dc-f887-42b4-948d",
                 "description": "If a Model with this Special Rule is part of an Army, then the Controlling Player may apply the following additional Special Rules to all Auxiliary, Apex and Primary Detachments that have the same Faction Trait as the Model with this Special Rule:\n\n\n• If four or more Troops Battlefield Role Slots in the Primary Detachment of this Army are filled with Tactical Squads and/or Breacher Squads, then all Force Organisation Slots with the Troops Battlefield Role in the Primary Detachment are considered Prime Slots.\n\n\nFurthermore, if a Model with this Special Rule is part of an Army, then the following Special Rules are granted to all Models with the Infantry Type and the Iron Hands Trait in the same Army:\n\n\n• Until the end of the first Battle Turn of the Battle, all Models in this Army with the Infantry Type and the Iron Hands Trait have the Feel No Pain (6+) Special Rule.",
                 "hidden": false,
+                "page": "233",
                 "publicationId": "b905-0414-1057-bb34"
               }
             ]
@@ -645,34 +646,6 @@
               {"name": "D", "$text": "1", "typeId": "6a9d-4feb-065a-33e7"},
               {"name": "Special Rules", "$text": "Breaching (5+), Shred (5+)", "typeId": "ebe0-7b28-b40c-694e"},
               {"name": "Traits", "$text": "Power", "typeId": "76e3-c188-bc65-3467"}
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Armatus Necrotechnika",
-        "id": "e722-dff7-bfa9-3d49",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "profiles": [
-          {
-            "name": "Armatus Necrotechnika",
-            "id": "c833-d1e3-546f-acb8",
-            "hidden": false,
-            "typeId": "5ec5-e0c3-1701-6f16",
-            "typeName": "Wargear",
-            "characteristics": [
-              {
-                "name": "Summary",
-                "$text": "Vehicles may decrease the Target Number of Repair Tests if Models were removed as Casualties from nearby Units.",
-                "typeId": "8e7d-a0ae-fd85-983c"
-              },
-              {
-                "name": "Description",
-                "$text": "Any Model with the Iron Hands Trait and the Vehicle Type may have Armatus Necrotechnika selected for it for +10 points per Model.\n\n\nA Model with Armatus Necrotechnika gains the Auto-Repair (5+) Special Rule. Additionally, if any Models were Removed as Casualties from a Unit that has any Models within 6\" of a Model with Armatus Necrotechnika during the same Turn as a Repair Roll is made for that Model, the Controlling Player can add 1 to the result of the Repair Roll.",
-                "typeId": "9944-2f6d-d61b-03b5"
-              }
             ]
           }
         ]
@@ -1661,6 +1634,8 @@
             "name": "Gorgon Pattern Terminator Armour",
             "id": "6ca1-3796-f926-2712",
             "hidden": false,
+            "page": "13",
+            "publicationId": "5469-14da-d0a1-6092",
             "typeId": "5ec5-e0c3-1701-6f16",
             "typeName": "Wargear",
             "characteristics": [

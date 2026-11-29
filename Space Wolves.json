@@ -441,6 +441,7 @@
                 "id": "1f8c-a65b-9273-aec3",
                 "description": "If a Model with this Special Rule is part of an Army, then the Controlling Player may apply the following additional Special Rules to all Auxiliary, Apex and Primary Detachments that have the same Faction Trait as the Model with this Special Rule:\n\n\n• If four or more Troops Battlefield Role Slots in the Primary Detachment of this Army are filled with Grey Slayer Pack Units, then all Force Organisation Slots with the Troops Battlefield Role in the Primary Detachment are considered Prime Slots.\n\n\nFurthermore, if a Model with this Special Rule is part of an Army, then the following Special Rules are granted to all Models with the Infantry and or Paragon Type with the Space Wolves Trait in the same Army:\n\n\n• Until the end of the first Battle Turn of the Battle, all Models in this Army with the Infantry Type and the Space Wolves Trait have the Move Through Cover Special Rule.",
                 "hidden": false,
+                "page": "169",
                 "publicationId": "b905-0414-1057-bb34"
               }
             ]
@@ -1794,6 +1795,7 @@
             "id": "af30-0474-201d-7310",
             "description": "While a Model with this Special Rule is engaged in a Challenge, it's Controlling Player can select the following Gambit:\nHead-taker: If this Gambit is selected, the Opposing Player may not claim an Outside Support bonus during the Focus Step.",
             "hidden": false,
+            "page": "170",
             "publicationId": "b905-0414-1057-bb34"
           }
         ],

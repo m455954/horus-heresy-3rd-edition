@@ -4279,6 +4279,8 @@
                     "name": "Gravis Praesidium Shield",
                     "id": "57cc-58b2-d1b3-8a38",
                     "hidden": false,
+                    "page": "41",
+                    "publicationId": "da4e-9dbd-5ed9-a0e5",
                     "typeId": "5ec5-e0c3-1701-6f16",
                     "typeName": "Wargear",
                     "characteristics": [
@@ -7130,6 +7132,8 @@
                     "name": "Imperatoris vexilla",
                     "id": "713a-c8b3-6eff-a605",
                     "hidden": false,
+                    "page": "35",
+                    "publicationId": "523a-934d-6ec7-b26f",
                     "typeId": "5ec5-e0c3-1701-6f16",
                     "typeName": "Wargear",
                     "characteristics": [

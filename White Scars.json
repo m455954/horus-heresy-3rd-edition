@@ -224,7 +224,6 @@
         "id": "e166-3556-d622-2dcd",
         "hidden": false,
         "import": true,
-        "publicationId": "5469-14da-d0a1-6092",
         "targetId": "f4d1-2dac-0a5b-c516",
         "type": "selectionEntry",
         "categoryLinks": [
@@ -357,6 +356,7 @@
             "id": "2f86-3286-d05e-f297",
             "description": "If a model with this Special Rule is part of an Army, then the Controlling Player may apply the following additional Special Rules to all Auxiliary, Apex, and Primary Detachments that have the same Faction Trait as the Model with this Special Rule:\n- If four or more Troops Battlefield Role Slots in the Primary Detachment of this Army are filled then any Transport Battlefield Role Slots in the Primary Detachment may be exchanged for Recon Battlefield Role Slots. Any Recon Battlefield Role Slots included in the Primary Detachment in this way must be filled with Land Raider Explorator Units.\n\n\nFurthermore, if a Model with this Special Rule is part of an Army, then the following Special Rules are granted to all Models with the Infantry and Paragon Type with the White Scars Trait in the same Army:\n- Until the end of the first Battle Turn of a Battle, all models in this Army with the Infantry or Paragon Type and the White Scars Trait have the Fast (2) special rule.",
             "hidden": false,
+            "page": "149",
             "publicationId": "b905-0414-1057-bb34"
           },
           {
@@ -417,7 +417,6 @@
                 "name": "Jaghatai Khan",
                 "id": "40d7-0047-e9ab-b424",
                 "hidden": false,
-                "publicationId": "b905-0414-1057-bb34",
                 "typeId": "a76f-8e23-8c3e-166d",
                 "typeName": "Profile",
                 "characteristics": [
@@ -445,7 +444,6 @@
                 "id": "0838-482c-85f1-dd80",
                 "hidden": false,
                 "import": true,
-                "publicationId": "b905-0414-1057-bb34",
                 "sortIndex": 2,
                 "type": "upgrade",
                 "constraints": [
@@ -504,7 +502,6 @@
                 "id": "3352-3588-07e7-53f7",
                 "hidden": false,
                 "import": true,
-                "publicationId": "b905-0414-1057-bb34",
                 "sortIndex": 1,
                 "type": "upgrade",
                 "constraints": [
@@ -559,7 +556,6 @@
         "id": "0935-9158-92d0-5528",
         "hidden": false,
         "import": true,
-        "publicationId": "b905-0414-1057-bb34",
         "sortIndex": 2,
         "type": "unit",
         "categoryLinks": [
@@ -640,7 +636,8 @@
             "id": "5ca6-854b-4dd6-efa7",
             "description": "Once per Battle, at the start of the Reserves Sub-Phase of the Movement Phase, this Model's Controlling Player may select a single Unit which only includes Models with the White Scars Trait that is in Reserves. Reserve Rolls made for that Unit during this Sub-Phase are automatically successful.",
             "hidden": false,
-            "publicationId": "7d63-5df4-c656-52de"
+            "page": "150",
+            "publicationId": "b905-0414-1057-bb34"
           }
         ],
         "selectionEntries": [
@@ -649,7 +646,6 @@
             "id": "3612-7539-b8a1-ac02",
             "hidden": false,
             "import": true,
-            "publicationId": "b905-0414-1057-bb34",
             "sortIndex": 1,
             "type": "model",
             "categoryLinks": [
@@ -666,7 +662,6 @@
                 "name": "Qin Xa",
                 "id": "8da9-7f3d-2e61-213f",
                 "hidden": false,
-                "publicationId": "b905-0414-1057-bb34",
                 "typeId": "a76f-8e23-8c3e-166d",
                 "typeName": "Profile",
                 "characteristics": [
@@ -694,7 +689,6 @@
                 "id": "aefb-47ab-00a4-54e0",
                 "hidden": false,
                 "import": true,
-                "publicationId": "b905-0414-1057-bb34",
                 "sortIndex": 1,
                 "type": "upgrade",
                 "constraints": [
@@ -749,7 +743,6 @@
         "id": "5123-b5ea-c6dc-7bb9",
         "hidden": false,
         "import": true,
-        "publicationId": "b905-0414-1057-bb34",
         "sortIndex": 4,
         "type": "unit",
         "categoryLinks": [{"name": "Psyker", "id": "7052-7461-40ce-c2a7", "primary": false, "targetId": "9254-b1e9-98b2-6101"}],
@@ -780,7 +773,6 @@
             "id": "c45b-d7b8-0dfd-3dbe",
             "hidden": false,
             "import": true,
-            "publicationId": "b905-0414-1057-bb34",
             "sortIndex": 0,
             "type": "model",
             "categoryLinks": [
@@ -865,7 +857,6 @@
                 "name": "Stormseer",
                 "id": "aa36-64a0-92d4-22ae",
                 "hidden": false,
-                "publicationId": "b905-0414-1057-bb34",
                 "typeId": "a76f-8e23-8c3e-166d",
                 "typeName": "Profile",
                 "characteristics": [
@@ -1027,7 +1018,6 @@
         "id": "fd81-80fc-3d80-5f8b",
         "hidden": false,
         "import": true,
-        "publicationId": "b905-0414-1057-bb34",
         "sortIndex": 3,
         "type": "unit",
         "categoryLinks": [
@@ -1136,7 +1126,6 @@
             "id": "ea88-3b4e-ddd8-57fa",
             "hidden": false,
             "import": true,
-            "publicationId": "b905-0414-1057-bb34",
             "sortIndex": 0,
             "type": "model",
             "categoryLinks": [
@@ -1194,7 +1183,6 @@
                 "name": "Hibou Khan",
                 "id": "b074-b4c8-a8b7-2137",
                 "hidden": false,
-                "publicationId": "b905-0414-1057-bb34",
                 "typeId": "a76f-8e23-8c3e-166d",
                 "typeName": "Profile",
                 "characteristics": [
@@ -1222,7 +1210,6 @@
                 "id": "7e90-dcea-eaec-23a5",
                 "hidden": false,
                 "import": true,
-                "publicationId": "b905-0414-1057-bb34",
                 "sortIndex": 1,
                 "type": "upgrade",
                 "constraints": [
@@ -1277,7 +1264,6 @@
         "id": "460b-3b52-f7d1-7d69",
         "hidden": false,
         "import": true,
-        "publicationId": "b905-0414-1057-bb34",
         "sortIndex": 14,
         "type": "upgrade",
         "infoLinks": [
@@ -1317,7 +1303,6 @@
         "id": "c1c7-95ce-093a-3fee",
         "hidden": false,
         "import": true,
-        "publicationId": "b905-0414-1057-bb34",
         "sortIndex": 14,
         "type": "upgrade",
         "infoLinks": [
@@ -1460,10 +1445,9 @@
             ],
             "profiles": [
               {
-                "name": "Keshing Rider",
+                "name": "Keshig Rider",
                 "id": "919c-d310-11d1-e872",
                 "hidden": false,
-                "publicationId": "b905-0414-1057-bb34",
                 "typeId": "a76f-8e23-8c3e-166d",
                 "typeName": "Profile",
                 "characteristics": [
@@ -1654,10 +1638,9 @@
             ],
             "profiles": [
               {
-                "name": "Keshing Champion",
+                "name": "Keshig Champion",
                 "id": "7f55-3404-9203-6454",
                 "hidden": false,
-                "publicationId": "b905-0414-1057-bb34",
                 "typeId": "a76f-8e23-8c3e-166d",
                 "typeName": "Profile",
                 "characteristics": [
@@ -1799,7 +1782,6 @@
         "id": "9f57-6829-5ec9-4d69",
         "hidden": false,
         "import": true,
-        "publicationId": "7d63-5df4-c656-52de",
         "sortIndex": 6,
         "type": "unit",
         "costs": [
@@ -1950,7 +1932,6 @@
             "id": "e752-362c-0701-bda7",
             "hidden": false,
             "import": true,
-            "publicationId": "7d63-5df4-c656-52de",
             "sortIndex": 1,
             "type": "model",
             "categoryLinks": [{"name": "Infantry Model Type", "id": "7879-3eb4-4f81-8f67", "primary": false, "targetId": "594d-fa82-13cb-a345"}],
@@ -1968,7 +1949,6 @@
                 "name": "Kharash",
                 "id": "0ba9-041c-7e52-3487",
                 "hidden": false,
-                "publicationId": "b905-0414-1057-bb34",
                 "typeId": "a76f-8e23-8c3e-166d",
                 "typeName": "Profile",
                 "characteristics": [
@@ -2053,12 +2033,12 @@
                 ],
                 "entryLinks": [
                   {
-                    "name": "Power Glaive",
-                    "id": "debb-4bd2-55be-1b74",
+                    "name": "Power glaive",
+                    "id": "ba8e-b10f-7c85-9585",
                     "hidden": false,
                     "import": true,
                     "sortIndex": 1,
-                    "targetId": "ac01-88cb-3832-1ef8",
+                    "targetId": "48c8-9309-97ce-d62c",
                     "type": "selectionEntry"
                   }
                 ],
@@ -2263,7 +2243,6 @@
         "id": "6efd-34c7-2212-1474",
         "hidden": false,
         "import": true,
-        "publicationId": "b905-0414-1057-bb34",
         "sortIndex": 7,
         "type": "unit",
         "costs": [
@@ -2522,7 +2501,6 @@
         "id": "50ec-3549-586e-6bdd",
         "hidden": false,
         "import": true,
-        "publicationId": "5469-14da-d0a1-6092",
         "sortIndex": 8,
         "type": "unit",
         "costs": [
@@ -2564,7 +2542,6 @@
             "id": "6660-8360-a743-680f",
             "hidden": false,
             "import": true,
-            "publicationId": "5469-14da-d0a1-6092",
             "sortIndex": 1,
             "type": "model",
             "categoryLinks": [
@@ -2982,7 +2959,6 @@
         "id": "ebf6-f8fc-a45b-2799",
         "hidden": false,
         "import": true,
-        "publicationId": "5469-14da-d0a1-6092",
         "sortIndex": 9,
         "type": "unit",
         "categoryLinks": [{"name": "Psyker", "id": "d8be-6425-5fc7-2871", "hidden": false, "primary": false, "targetId": "9254-b1e9-98b2-6101"}],
@@ -3024,7 +3000,6 @@
             "id": "861a-9f46-d3ed-b1b1",
             "hidden": false,
             "import": true,
-            "publicationId": "b905-0414-1057-bb34",
             "sortIndex": 0,
             "type": "model",
             "categoryLinks": [
@@ -3093,7 +3068,6 @@
                 "name": "Stormseer with Jump Pack",
                 "id": "f736-7ee8-0832-5006",
                 "hidden": false,
-                "publicationId": "5469-14da-d0a1-6092",
                 "typeId": "a76f-8e23-8c3e-166d",
                 "typeName": "Profile",
                 "characteristics": [
@@ -3244,7 +3218,6 @@
         "id": "d929-8371-72d9-8cb4",
         "hidden": false,
         "import": true,
-        "publicationId": "5469-14da-d0a1-6092",
         "sortIndex": 10,
         "type": "unit",
         "categoryLinks": [{"name": "Psyker", "id": "63a0-1ce2-f44a-91f2", "hidden": false, "primary": false, "targetId": "9254-b1e9-98b2-6101"}],
@@ -3358,7 +3331,6 @@
             "id": "8ce5-7901-f912-277a",
             "hidden": false,
             "import": true,
-            "publicationId": "b905-0414-1057-bb34",
             "sortIndex": 0,
             "type": "model",
             "categoryLinks": [
@@ -3443,7 +3415,6 @@
                 "name": "Outrider Stormseer",
                 "id": "c183-c4fe-0bf6-1fc0",
                 "hidden": false,
-                "publicationId": "5469-14da-d0a1-6092",
                 "typeId": "a76f-8e23-8c3e-166d",
                 "typeName": "Profile",
                 "characteristics": [
@@ -3734,7 +3705,6 @@
         "id": "f4d1-2dac-0a5b-c516",
         "hidden": false,
         "import": true,
-        "publicationId": "5469-14da-d0a1-6092",
         "sortIndex": 12,
         "type": "unit",
         "categoryLinks": [{"name": "Psyker", "id": "c085-6e01-0978-fd1d", "primary": false, "targetId": "9254-b1e9-98b2-6101"}],
