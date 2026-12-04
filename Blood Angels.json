@@ -27,8 +27,7 @@
         "categoryLinks": [
           {"name": "Warlord", "id": "775e-64ed-2816-7692", "primary": true, "targetId": "22ee-7208-4089-b005"},
           {"name": "Blood Angels", "id": "1ac1-5daa-40db-214d", "primary": false, "targetId": "53b2-d251-a827-8e73"}
-        ],
-        "selectionEntries": [{"name": "New Entry", "id": "d036-bbb6-8fbc-f6ab", "hidden": false, "import": true, "type": "upgrade"}]
+        ]
       },
       {
         "name": "Chapter Master Raldoron",
