@@ -46815,7 +46815,8 @@
                     ]
                   }
                 ]
-              }
+              },
+              {"name": "War-engine - Upgraded by The Iron-clad", "id": "3a6e-82d3-a87d-3730", "hidden": false, "targetId": "d00a-e269-2ed3-8fc4"}
             ],
             "constraints": [
               {
