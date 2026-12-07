@@ -18789,7 +18789,7 @@
                 "characteristics": [
                   {
                     "name": "Detachment Composition",
-                    "$text": "2 Troops (1 Prime)\n1 Support\n1 Heavy Assault\nTroops must be Assault Squad units",
+                    "$text": "2 Troops (1 Prime)\n1 Support\n1 Heavy Assault\nTroops may not be Assault Squad units",
                     "typeId": "ec3f-877b-f887-18b2"
                   }
                 ]
