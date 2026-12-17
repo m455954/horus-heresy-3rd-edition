@@ -280,7 +280,43 @@
         "import": true,
         "targetId": "6781-8672-4e6e-a47a",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Lord of War", "id": "5802-9064-28e5-8919", "primary": true, "targetId": "a46f-a465-0ead-d6b8"}]
+        "categoryLinks": [{"name": "Lord of War", "id": "5802-9064-28e5-8919", "primary": true, "targetId": "a46f-a465-0ead-d6b8"}],
+        "modifierGroups": [
+          {
+            "comment": "Pride / Fury",
+            "type": "and",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "b2af-ccde-ddd4-94a9",
+                    "childName": "Primary - Pride of the Legion",
+                    "field": "forces",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "d0e2-3466-3567-4bcf",
+                    "childName": "Primary - Fury of the Ancients",
+                    "field": "forces",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ],
+            "modifiers": [{"field": "category", "type": "remove", "value": "a46f-a465-0ead-d6b8"}, {"field": "category", "type": "set-primary", "value": "657f-b4bf-b1bc-02e7"}]
+          }
+        ]
       },
       {
         "name": "Rite of War",
