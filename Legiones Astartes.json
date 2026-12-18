@@ -47134,16 +47134,23 @@
         ]
       },
       {
-        "name": "Seeker Squad",
+        "name": "Seeker Elite",
         "id": "f1c4-6d65-d660-f16f",
         "hidden": false,
         "import": true,
         "sortIndex": 26,
         "type": "unit",
         "costs": [
-          {"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 33},
-          {"name": "Asset Point(s)", "typeId": "57e3-1031-7d4d-5ae3", "value": 0},
-          {"name": "Reaction Point(s)", "typeId": "c9ba-097e-c47f-ecc2", "value": 0}
+          {"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 15},
+          {"name": "Reaction Point(s)", "typeId": "c9ba-097e-c47f-ecc2", "value": 0},
+          {"name": "Auxiliary Detachment(s)", "typeId": "3e8e-05ee-be52-12d6", "value": 0},
+          {"name": "Apex Detachment(s)", "typeId": "159d-855c-533d-f592", "value": 0},
+          {"name": "Combined Warlord and Lord of War Points", "typeId": "14bd-cad0-cd3d-8b23", "value": 0},
+          {"name": "Mech LB", "typeId": "7275-cbe8-a563-7152", "value": 0},
+          {"name": "Tank Detachments", "typeId": "2cdf-186c-a655-d907", "value": 0},
+          {"name": "ZM Primary Detachment", "typeId": "37ff-b26e-18a9-7f57", "value": 0},
+          {"name": "Primary Detachment", "typeId": "394e-d166-d4e5-022a", "value": 0},
+          {"name": "Asset Point(s)", "typeId": "57e3-1031-7d4d-5ae3", "value": 0}
         ],
         "entryLinks": [
           {
@@ -47227,7 +47234,7 @@
           {
             "name": "Infiltrate (X)",
             "id": "4ead-f392-1e08-9d36",
-            "comment": "0",
+            "comment": "9",
             "hidden": false,
             "targetId": "f330-254e-1a98-798a",
             "type": "rule",
@@ -47279,6 +47286,16 @@
             "conditions": [{"childId": "2e50-319d-ae62-a50c", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1}]
           }
         ],
+        "rules": [
+          {
+            "name": "Ambush Killers",
+            "id": "5478-5ed5-117d-71a6",
+            "description": "During any Player Turn in which a Model with this Special Rule moved into Base Contact with an enemy Model when making a Set-up Move, Melee Weapons that Model has gain the Impact (A) and Precision (5+) Special Rules.",
+            "hidden": false,
+            "page": "43",
+            "publicationId": "def0-062d-a3e8-a890"
+          }
+        ],
         "selectionEntries": [
           {
             "name": "Seeker",
@@ -47296,24 +47313,18 @@
               {"id": "1653-b202-0290-1919", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 9}
             ],
             "costs": [
-              {"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 18},
-              {"name": "Asset Point(s)", "typeId": "57e3-1031-7d4d-5ae3", "value": 0},
-              {"name": "Reaction Point(s)", "typeId": "c9ba-097e-c47f-ecc2", "value": 0}
+              {"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 24},
+              {"name": "Reaction Point(s)", "typeId": "c9ba-097e-c47f-ecc2", "value": 0},
+              {"name": "Auxiliary Detachment(s)", "typeId": "3e8e-05ee-be52-12d6", "value": 0},
+              {"name": "Apex Detachment(s)", "typeId": "159d-855c-533d-f592", "value": 0},
+              {"name": "Combined Warlord and Lord of War Points", "typeId": "14bd-cad0-cd3d-8b23", "value": 0},
+              {"name": "Mech LB", "typeId": "7275-cbe8-a563-7152", "value": 0},
+              {"name": "Tank Detachments", "typeId": "2cdf-186c-a655-d907", "value": 0},
+              {"name": "ZM Primary Detachment", "typeId": "37ff-b26e-18a9-7f57", "value": 0},
+              {"name": "Primary Detachment", "typeId": "394e-d166-d4e5-022a", "value": 0},
+              {"name": "Asset Point(s)", "typeId": "57e3-1031-7d4d-5ae3", "value": 0}
             ],
             "entryLinks": [
-              {
-                "name": "Legion Equipment",
-                "id": "3bcb-1fb0-493f-4812",
-                "hidden": false,
-                "import": true,
-                "sortIndex": 4,
-                "targetId": "0e69-ccf1-cde7-acaf",
-                "type": "selectionEntryGroup",
-                "constraints": [
-                  {"id": "e34d-1e4f-bfdf-8f81", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
-                  {"id": "1807-eb89-54d4-c80c", "field": "selections", "includeChildSelections": true, "scope": "unit", "shared": true, "type": "max", "value": 2}
-                ]
-              },
               {
                 "name": "Shattered Legion Armoury Selection",
                 "id": "f64d-1af9-de73-e1c8",
@@ -47346,7 +47357,7 @@
                 "id": "dc40-53c1-a8b2-74e3",
                 "hidden": false,
                 "import": true,
-                "sortIndex": 2,
+                "sortIndex": 3,
                 "targetId": "2942-f783-d627-33c5",
                 "type": "selectionEntry",
                 "constraints": [
@@ -47457,7 +47468,7 @@
                 "id": "d141-008e-38cd-dedf",
                 "hidden": true,
                 "import": true,
-                "sortIndex": 2,
+                "sortIndex": 3,
                 "targetId": "e1d9-d2ce-e0fe-4f54",
                 "type": "selectionEntryGroup",
                 "modifiers": [
@@ -47480,6 +47491,19 @@
                     ]
                   },
                   {"field": "name", "join": " - ", "type": "append", "value": "Bolt pistol"}
+                ]
+              },
+              {
+                "name": "Power dagger",
+                "id": "6147-5410-0fb7-a31e",
+                "hidden": false,
+                "import": true,
+                "sortIndex": 4,
+                "targetId": "d8d4-f400-7730-792a",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "e666-b0e7-78c3-b424", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "36b8-d43e-d9dc-23f3", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
                 ]
               }
             ],
@@ -47585,7 +47609,7 @@
                 "id": "e55a-45d2-63d4-c139",
                 "defaultSelectionEntryId": "7b92-0472-493f-4a78",
                 "hidden": false,
-                "sortIndex": 3,
+                "sortIndex": 2,
                 "constraints": [
                   {"id": "1251-aa19-73ec-bd4c", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
                   {"id": "6618-2bff-e376-cd84", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -47721,7 +47745,7 @@
                 "id": "845d-05bf-1533-8d8d",
                 "defaultSelectionEntryId": "e8bd-08f3-7a1d-3324",
                 "hidden": true,
-                "sortIndex": 2,
+                "sortIndex": 3,
                 "constraints": [
                   {"id": "7a34-d86b-4149-a463", "automatic": true, "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
                   {"id": "8e73-bac9-2a04-64de", "automatic": true, "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -47979,7 +48003,7 @@
                 "id": "fe28-03c6-9e9b-12e4",
                 "hidden": false,
                 "import": true,
-                "sortIndex": 4,
+                "sortIndex": 5,
                 "targetId": "2eb4-687e-a515-ee3d",
                 "type": "selectionEntry",
                 "constraints": [{"id": "03b7-e756-d877-e245", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
@@ -48048,6 +48072,19 @@
                     ]
                   },
                   {"field": "name", "join": " - ", "type": "append", "value": "Bolt pistol"}
+                ]
+              },
+              {
+                "name": "Power dagger",
+                "id": "a1eb-8c33-4099-72f4",
+                "hidden": false,
+                "import": true,
+                "sortIndex": 4,
+                "targetId": "d8d4-f400-7730-792a",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "389b-1d2b-3969-25fa", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "fcb3-4832-c774-9154", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
                 ]
               }
             ],
@@ -48197,7 +48234,7 @@
                 "id": "1b95-bff8-f046-3173",
                 "defaultSelectionEntryId": "4909-c9bb-6096-5f6e",
                 "hidden": false,
-                "sortIndex": 3,
+                "sortIndex": 2,
                 "constraints": [
                   {"id": "a003-c9e4-8dc3-60b9", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
                   {"id": "60fa-8de0-9626-a400", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -48219,15 +48256,6 @@
                     "import": true,
                     "sortIndex": 4,
                     "targetId": "f335-622e-6b0a-6b08",
-                    "type": "selectionEntryGroup"
-                  },
-                  {
-                    "name": "Legion Sergeant Melee Weapons",
-                    "id": "8ccd-adcf-36c7-1a38",
-                    "hidden": false,
-                    "import": true,
-                    "sortIndex": 5,
-                    "targetId": "b8d7-8ff0-721e-a963",
                     "type": "selectionEntryGroup"
                   },
                   {
@@ -48360,7 +48388,7 @@
                 "id": "7937-2701-1645-88eb",
                 "defaultSelectionEntryId": "9973-3d5a-205f-70ff",
                 "hidden": false,
-                "sortIndex": 2,
+                "sortIndex": 3,
                 "constraints": [
                   {"id": "9bcb-2b7c-4fd5-8ca7", "automatic": true, "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
                   {"id": "9a34-5a7e-0ca1-7498", "automatic": true, "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -48405,16 +48433,8 @@
                     "targetId": "32d1-2c70-882f-9467",
                     "type": "selectionEntry",
                     "constraints": [{"id": "de09-014d-0e73-28d0", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                    "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 5}],
                     "modifiers": [{"field": "9893-c379-920b-8982", "type": "set", "value": 5}]
-                  },
-                  {
-                    "name": "Legion Sergeant Melee Weapons",
-                    "id": "9575-573e-299f-56d6",
-                    "hidden": false,
-                    "import": true,
-                    "sortIndex": 3,
-                    "targetId": "b8d7-8ff0-721e-a963",
-                    "type": "selectionEntryGroup"
                   },
                   {
                     "name": "Legion Pistols",

@@ -69417,7 +69417,7 @@
         "publicationDate": "May 16th, 2026",
         "publisher": "Journal Tactica: The Battle of Tallarn – Part One",
         "publisherUrl": "https://www.warhammer.com/en-GB/shop/journal-tactica-the-battle-of-tallarn-p1-2026-eng",
-        "shortName": "Tallarn"
+        "shortName": "Tallarn 1"
       },
       {
         "name": "Journal Tactica: Zone Mortalis",
@@ -69445,6 +69445,13 @@
         "publisher": "Liber Custodes: The Forces of the Emperor",
         "publisherUrl": "https://www.warhammer.com/en-GB/shop/horus-heresy-liber-custodes-2026-hb-eng",
         "shortName": "Custodes"
+      },
+      {
+        "name": "Journal Tactica: The Battle of Tallarn (Part Two)",
+        "id": "def0-062d-a3e8-a890",
+        "hidden": false,
+        "publisher": "Journal Tactica: The Battle of Tallarn – Part Two",
+        "shortName": "Tallarn 2"
       }
     ],
     "selectionEntries": [
