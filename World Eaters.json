@@ -523,6 +523,7 @@
                 "import": true,
                 "targetId": "81e7-7cd6-752a-09a5",
                 "type": "selectionEntry",
+                "constraints": [{"id": "b2a8-29f6-2a88-f2d8", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
                 "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 5}],
                 "modifiers": [
                   {

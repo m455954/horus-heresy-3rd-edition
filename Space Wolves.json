@@ -2069,6 +2069,7 @@
                 "import": true,
                 "targetId": "81e7-7cd6-752a-09a5",
                 "type": "selectionEntry",
+                "constraints": [{"id": "a052-3fda-df62-4393", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
                 "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 5}],
                 "modifiers": [
                   {
