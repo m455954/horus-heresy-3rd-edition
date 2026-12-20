@@ -2024,6 +2024,25 @@
               {"id": "01a9-34fb-e59f-1b71-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
               {"id": "01a9-34fb-e59f-1b71-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
             ],
+            "entryLinks": [
+              {
+                "name": "Venom Sphere",
+                "id": "7dbc-b8f6-1224-d9f4",
+                "hidden": true,
+                "import": true,
+                "targetId": "81e7-7cd6-752a-09a5",
+                "type": "selectionEntry",
+                "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 5}],
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": false,
+                    "conditions": [{"childId": "8813-5298-c368-ee16", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1}]
+                  }
+                ]
+              }
+            ],
             "profiles": [
               {
                 "name": "Palatine Prefector",

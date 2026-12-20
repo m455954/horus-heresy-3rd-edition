@@ -5249,6 +5249,25 @@
               {"id": "18c0-ce4d-f653-9218", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 3},
               {"id": "b90c-4fa0-8a4b-f54f", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 3}
             ],
+            "entryLinks": [
+              {
+                "name": "Venom Sphere",
+                "id": "871a-75ff-e929-08c7",
+                "hidden": true,
+                "import": true,
+                "targetId": "81e7-7cd6-752a-09a5",
+                "type": "selectionEntry",
+                "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 5}],
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": false,
+                    "conditions": [{"childId": "8813-5298-c368-ee16", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1}]
+                  }
+                ]
+              }
+            ],
             "profiles": [
               {
                 "name": "Firewing Enigmatii",
