@@ -3705,6 +3705,24 @@
                   {"id": "2522-b640-3850-7622", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
                   {"id": "7292-ccc5-2cea-89e6", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
                 ]
+              },
+              {
+                "name": "Venom Sphere",
+                "id": "3ad3-d8b4-7cbb-711a",
+                "hidden": true,
+                "import": true,
+                "targetId": "81e7-7cd6-752a-09a5",
+                "type": "selectionEntry",
+                "constraints": [{"id": "3f32-dbbc-f31e-8bcd", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 5}],
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": false,
+                    "conditions": [{"childId": "8813-5298-c368-ee16", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1}]
+                  }
+                ]
               }
             ],
             "profiles": [
@@ -3869,6 +3887,24 @@
                 "constraints": [
                   {"id": "5c8d-00d5-9333-2aea", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
                   {"id": "2e0d-25e7-48f1-1483", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              },
+              {
+                "name": "Venom Sphere",
+                "id": "629c-3d5a-8b24-df53",
+                "hidden": true,
+                "import": true,
+                "targetId": "81e7-7cd6-752a-09a5",
+                "type": "selectionEntry",
+                "constraints": [{"id": "fff6-a01d-282b-c223", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 5}],
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": false,
+                    "conditions": [{"childId": "8813-5298-c368-ee16", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1}]
+                  }
                 ]
               }
             ],
