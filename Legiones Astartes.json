@@ -1962,27 +1962,7 @@
         "import": true,
         "targetId": "26d7-23ba-4059-8079",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "High Command", "id": "089e-d3e4-6f20-0ea9", "primary": true, "targetId": "d9a6-9b5f-b18a-4d63"}],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "3796-6952-fa80-ff9d",
-                "childName": "Primary - Orbital Drop Assault",
-                "field": "forces",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          }
-        ]
+        "categoryLinks": [{"name": "High Command", "id": "089e-d3e4-6f20-0ea9", "primary": true, "targetId": "d9a6-9b5f-b18a-4d63"}]
       },
       {
         "name": "Mounted Centurion",
@@ -1991,27 +1971,7 @@
         "import": true,
         "targetId": "2fb4-53c3-4e84-b9ec",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Command", "id": "920c-fe61-12b2-d264", "primary": true, "targetId": "6dbf-654a-f06f-2d69"}],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "3796-6952-fa80-ff9d",
-                "childName": "Primary - Orbital Drop Assault",
-                "field": "forces",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          }
-        ]
+        "categoryLinks": [{"name": "Command", "id": "920c-fe61-12b2-d264", "primary": true, "targetId": "6dbf-654a-f06f-2d69"}]
       },
       {
         "name": "Librarian With Jump Pack",
@@ -2029,27 +1989,7 @@
         "import": true,
         "targetId": "e9e2-0c90-42f6-8853",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Command", "id": "ac6a-3979-e1a5-febd", "primary": true, "targetId": "6dbf-654a-f06f-2d69"}],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "3796-6952-fa80-ff9d",
-                "childName": "Primary - Orbital Drop Assault",
-                "field": "forces",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          }
-        ]
+        "categoryLinks": [{"name": "Command", "id": "ac6a-3979-e1a5-febd", "primary": true, "targetId": "6dbf-654a-f06f-2d69"}]
       },
       {
         "name": "Librarian In Terminator Armour",
@@ -2076,27 +2016,7 @@
         "import": true,
         "targetId": "7ab5-b907-4fa0-9caa",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Command", "id": "73cd-68a6-e37d-fad2", "primary": true, "targetId": "6dbf-654a-f06f-2d69"}],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "3796-6952-fa80-ff9d",
-                "childName": "Primary - Orbital Drop Assault",
-                "field": "forces",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          }
-        ]
+        "categoryLinks": [{"name": "Command", "id": "73cd-68a6-e37d-fad2", "primary": true, "targetId": "6dbf-654a-f06f-2d69"}]
       },
       {
         "name": "Esoterist In Terminator Armour",
@@ -2123,27 +2043,7 @@
         "import": true,
         "targetId": "81ff-36e6-4de3-a46b",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Command", "id": "0f24-fdfd-bf66-8087", "primary": true, "targetId": "6dbf-654a-f06f-2d69"}],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "3796-6952-fa80-ff9d",
-                "childName": "Primary - Orbital Drop Assault",
-                "field": "forces",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          }
-        ]
+        "categoryLinks": [{"name": "Command", "id": "0f24-fdfd-bf66-8087", "primary": true, "targetId": "6dbf-654a-f06f-2d69"}]
       },
       {
         "name": "Legion Champion In Terminator Armour",
@@ -2170,27 +2070,7 @@
         "import": true,
         "targetId": "6924-162b-45e1-ac5a",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Command", "id": "d78a-2abe-47a9-01c2", "primary": true, "targetId": "6dbf-654a-f06f-2d69"}],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "3796-6952-fa80-ff9d",
-                "childName": "Primary - Orbital Drop Assault",
-                "field": "forces",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          }
-        ]
+        "categoryLinks": [{"name": "Command", "id": "d78a-2abe-47a9-01c2", "primary": true, "targetId": "6dbf-654a-f06f-2d69"}]
       },
       {
         "name": "Chaplain In Terminator Armour",
@@ -2217,27 +2097,7 @@
         "import": true,
         "targetId": "eb91-e184-4e8a-a0e0",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Command", "id": "8c08-0eb5-67bb-add6", "primary": true, "targetId": "6dbf-654a-f06f-2d69"}],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "3796-6952-fa80-ff9d",
-                "childName": "Primary - Orbital Drop Assault",
-                "field": "forces",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          }
-        ]
+        "categoryLinks": [{"name": "Command", "id": "8c08-0eb5-67bb-add6", "primary": true, "targetId": "6dbf-654a-f06f-2d69"}]
       },
       {
         "name": "Herald In Terminator Armour",
@@ -2264,27 +2124,7 @@
         "import": true,
         "targetId": "36ee-6609-4807-b87b",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Command", "id": "2856-0a67-2edd-8f3a", "primary": true, "targetId": "6dbf-654a-f06f-2d69"}],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "3796-6952-fa80-ff9d",
-                "childName": "Primary - Orbital Drop Assault",
-                "field": "forces",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          }
-        ]
+        "categoryLinks": [{"name": "Command", "id": "2856-0a67-2edd-8f3a", "primary": true, "targetId": "6dbf-654a-f06f-2d69"}]
       },
       {
         "name": "Siege Breaker In Terminator Armour",
@@ -2311,27 +2151,7 @@
         "import": true,
         "targetId": "5a4f-828b-4fec-bf2e",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Command", "id": "ed79-d4c4-d4bd-b4bf", "primary": true, "targetId": "6dbf-654a-f06f-2d69"}],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "3796-6952-fa80-ff9d",
-                "childName": "Primary - Orbital Drop Assault",
-                "field": "forces",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          }
-        ]
+        "categoryLinks": [{"name": "Command", "id": "ed79-d4c4-d4bd-b4bf", "primary": true, "targetId": "6dbf-654a-f06f-2d69"}]
       },
       {
         "name": "Moritat Mortalis",
@@ -2449,26 +2269,6 @@
             ],
             "modifiers": [{"field": "category", "type": "set-primary", "value": "20f7-dff3-810c-f7a7"}]
           }
-        ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "3796-6952-fa80-ff9d",
-                "childName": "Primary - Orbital Drop Assault",
-                "field": "forces",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          }
         ]
       },
       {
@@ -2534,27 +2334,7 @@
         "import": true,
         "targetId": "5f81-c793-41fb-91dd",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Command", "id": "2cb5-1c39-2bfa-a267", "primary": true, "targetId": "6dbf-654a-f06f-2d69"}],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "3796-6952-fa80-ff9d",
-                "childName": "Primary - Orbital Drop Assault",
-                "field": "forces",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          }
-        ]
+        "categoryLinks": [{"name": "Command", "id": "2cb5-1c39-2bfa-a267", "primary": true, "targetId": "6dbf-654a-f06f-2d69"}]
       },
       {
         "name": "Primus Medicae In Terminator Armour",
@@ -2581,27 +2361,7 @@
         "import": true,
         "targetId": "69bd-718d-4166-aecb",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Command", "id": "0e9d-670a-6190-ea29", "primary": true, "targetId": "6dbf-654a-f06f-2d69"}],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "3796-6952-fa80-ff9d",
-                "childName": "Primary - Orbital Drop Assault",
-                "field": "forces",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          }
-        ]
+        "categoryLinks": [{"name": "Command", "id": "0e9d-670a-6190-ea29", "primary": true, "targetId": "6dbf-654a-f06f-2d69"}]
       },
       {
         "name": "Delegatus In Terminator Armour",
@@ -74768,7 +74528,7 @@
                 "field": "name",
                 "type": "set",
                 "value": "Praetor on Scimitar Jetbike",
-                "conditions": [{"childId": "81b1-1fec-a45c-27aa", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "atLeast", "value": 1}]
+                "conditions": [{"childId": "81b1-1fec-a45c-27aa", "field": "selections", "includeChildSelections": true, "scope": "parent", "shared": true, "type": "atLeast", "value": 1}]
               }
             ],
             "profiles": [
@@ -75548,7 +75308,7 @@
                 "field": "name",
                 "type": "set",
                 "value": "Centurion on Scimitar Jetbike",
-                "conditions": [{"childId": "81b1-1fec-a45c-27aa", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "atLeast", "value": 1}]
+                "conditions": [{"childId": "81b1-1fec-a45c-27aa", "field": "selections", "includeChildSelections": true, "scope": "parent", "shared": true, "type": "atLeast", "value": 1}]
               }
             ],
             "profiles": [
@@ -76830,7 +76590,7 @@
                 "field": "name",
                 "type": "set",
                 "value": "Librarian on Scimitar Jetbike",
-                "conditions": [{"childId": "81b1-1fec-a45c-27aa", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "atLeast", "value": 1}]
+                "conditions": [{"childId": "81b1-1fec-a45c-27aa", "field": "selections", "includeChildSelections": true, "scope": "parent", "shared": true, "type": "atLeast", "value": 1}]
               }
             ],
             "profiles": [

@@ -1795,7 +1795,29 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
-            "constraints": [{"id": "0e48-62e1-6476-25df", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
+            "constraints": [
+              {"id": "0e48-62e1-6476-25df", "automatic": true, "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1},
+              {"id": "b6c5-c63e-c237-e5ef", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 0}
+            ],
+            "modifiers": [
+              {
+                "field": "0e48-62e1-6476-25df",
+                "type": "set",
+                "value": 0,
+                "conditions": [
+                  {
+                    "childId": "3796-6952-fa80-ff9d",
+                    "childName": "Primary - Orbital Drop Assault",
+                    "field": "forces",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           },
           {
             "name": "Scimitar Jetbike",
@@ -1803,7 +1825,10 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
-            "constraints": [{"id": "3084-522a-8981-60ea", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "constraints": [
+              {"id": "3084-522a-8981-60ea", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1},
+              {"id": "931f-5253-c906-4bab", "automatic": true, "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 0}
+            ],
             "costs": [
               {"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 10},
               {"name": "Asset Point(s)", "typeId": "57e3-1031-7d4d-5ae3", "value": 0},
@@ -1818,6 +1843,23 @@
                 "type": "set",
                 "value": 0,
                 "conditions": [{"childId": "d929-8371-72d9-8cb4", "field": "selections", "includeChildSelections": true, "scope": "unit", "shared": true, "type": "instanceOf", "value": 1}]
+              },
+              {
+                "field": "931f-5253-c906-4bab",
+                "type": "set",
+                "value": 1,
+                "conditions": [
+                  {
+                    "childId": "3796-6952-fa80-ff9d",
+                    "childName": "Primary - Orbital Drop Assault",
+                    "field": "forces",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
               }
             ]
           }
