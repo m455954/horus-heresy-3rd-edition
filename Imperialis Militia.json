@@ -16979,7 +16979,7 @@
           {"name": "Imperialis Militia", "id": "b11d-c287-0fce-5e0c", "hidden": false, "targetId": "0ffd-e762-fef0-716d", "type": "profile"},
           {"name": "Irregulars", "id": "e037-6f04-5730-8921", "hidden": false, "targetId": "2d43-afcd-2393-d1bb", "type": "rule"}
         ],
-        "modifiers": [{"field": "category", "type": "add", "value": "7f0e-74eb-0683-b34f"}, {"field": "category", "type": "add", "value": "3760-2dfb-561a-b603"}],
+        "modifiers": [{"field": "category", "type": "add", "value": "7f0e-74eb-0683-b34f"}],
         "selectionEntryGroups": [
           {
             "name": "Unit Option",
@@ -17006,6 +17006,7 @@
                   {"name": "Skirmish Model Sub-Type", "id": "0354-b563-4486-91f3", "hidden": false, "primary": false, "targetId": "d2d6-5a84-672b-2833"}
                 ],
                 "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 18}],
+                "modifiers": [{"field": "category", "type": "add", "value": "3760-2dfb-561a-b603"}],
                 "profiles": [
                   {
                     "name": "Militia Quad",
@@ -17311,6 +17312,7 @@
                   {"name": "Auxiliary Detachment(s)", "typeId": "3e8e-05ee-be52-12d6", "value": 0},
                   {"name": "Apex Detachment(s)", "typeId": "159d-855c-533d-f592", "value": 0}
                 ],
+                "modifiers": [{"field": "category", "type": "add", "value": "3760-2dfb-561a-b603"}],
                 "profiles": [
                   {
                     "name": "Militia Trike",
