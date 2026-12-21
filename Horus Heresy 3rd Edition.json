@@ -45826,7 +45826,7 @@
               {
                 "name": "Heavy Transport",
                 "id": "cae1-a8f6-ec86-6bca",
-                "hidden": true,
+                "hidden": false,
                 "targetId": "52d0-8b78-439e-18e5",
                 "constraints": [{"id": "b860-c2ad-92a8-732a", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 0}],
                 "modifiers": [
@@ -45834,18 +45834,6 @@
                     "field": "b860-c2ad-92a8-732a",
                     "type": "increment",
                     "value": 1,
-                    "conditions": [
-                      {
-                        "childId": "122b-0eda-4e29-401e",
-                        "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
-                        "scope": "roster",
-                        "shared": true,
-                        "type": "equalTo",
-                        "value": 0
-                      }
-                    ],
                     "repeats": [
                       {
                         "childId": "5d5e-958f-e388-50b5",
@@ -45885,7 +45873,7 @@
                   {
                     "field": "hidden",
                     "type": "set",
-                    "value": false,
+                    "value": true,
                     "conditionGroups": [
                       {
                         "type": "or",
@@ -45894,11 +45882,31 @@
                             "type": "and",
                             "conditions": [
                               {
-                                "childId": "122b-0eda-4e29-401e",
+                                "childId": "5d5e-958f-e388-50b5",
+                                "childName": "Elites",
                                 "field": "selections",
-                                "includeChildForces": true,
                                 "includeChildSelections": true,
-                                "scope": "roster",
+                                "scope": "force",
+                                "shared": true,
+                                "type": "equalTo",
+                                "value": 0
+                              },
+                              {
+                                "childId": "3235-bd79-e9b1-60fa",
+                                "childName": "Heavy Assault",
+                                "field": "selections",
+                                "includeChildSelections": true,
+                                "scope": "force",
+                                "shared": true,
+                                "type": "equalTo",
+                                "value": 0
+                              },
+                              {
+                                "childId": "a38e-50ff-310f-f19e",
+                                "childName": "Retinue",
+                                "field": "selections",
+                                "includeChildSelections": true,
+                                "scope": "force",
                                 "shared": true,
                                 "type": "equalTo",
                                 "value": 0
@@ -45908,53 +45916,16 @@
                         ],
                         "conditions": [
                           {
-                            "childId": "5d5e-958f-e388-50b5",
-                            "childName": "Elites",
+                            "childId": "122b-0eda-4e29-401e",
                             "field": "selections",
+                            "includeChildForces": true,
                             "includeChildSelections": true,
-                            "scope": "force",
-                            "shared": true,
-                            "type": "atLeast",
-                            "value": 1
-                          },
-                          {
-                            "childId": "3235-bd79-e9b1-60fa",
-                            "childName": "Heavy Assault",
-                            "field": "selections",
-                            "includeChildSelections": true,
-                            "scope": "force",
-                            "shared": true,
-                            "type": "atLeast",
-                            "value": 1
-                          },
-                          {
-                            "childId": "a38e-50ff-310f-f19e",
-                            "childName": "Retinue",
-                            "field": "selections",
-                            "includeChildSelections": true,
-                            "scope": "force",
+                            "scope": "roster",
                             "shared": true,
                             "type": "atLeast",
                             "value": 1
                           }
                         ]
-                      }
-                    ]
-                  },
-                  {
-                    "field": "b860-c2ad-92a8-732a",
-                    "type": "set",
-                    "value": 0,
-                    "conditions": [
-                      {
-                        "childId": "122b-0eda-4e29-401e",
-                        "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
-                        "scope": "roster",
-                        "shared": true,
-                        "type": "atLeast",
-                        "value": 1
                       }
                     ]
                   }
@@ -47862,6 +47833,20 @@
                     ]
                   }
                 ]
+              },
+              {
+                "name": "Prime Elites",
+                "id": "bab8-0cfd-86c0-617e",
+                "hidden": false,
+                "targetId": "276f-7a07-a56c-affd",
+                "constraints": [{"id": "de4f-427f-580d-3e71", "field": "selections", "includeChildSelections": true, "scope": "parent", "shared": true, "type": "max", "value": 0}]
+              },
+              {
+                "name": "Prime Support",
+                "id": "6d18-ae0f-1c85-37c6",
+                "hidden": false,
+                "targetId": "1c79-ecdf-9a64-84c9",
+                "constraints": [{"id": "f1ac-1b63-59ce-2ed8", "field": "selections", "includeChildSelections": true, "scope": "parent", "shared": true, "type": "max", "value": 0}]
               }
             ],
             "constraints": [
@@ -69417,7 +69402,7 @@
         "publicationDate": "May 16th, 2026",
         "publisher": "Journal Tactica: The Battle of Tallarn – Part One",
         "publisherUrl": "https://www.warhammer.com/en-GB/shop/journal-tactica-the-battle-of-tallarn-p1-2026-eng",
-        "shortName": "Tallarn"
+        "shortName": "Tallarn 1"
       },
       {
         "name": "Journal Tactica: Zone Mortalis",
@@ -69445,6 +69430,13 @@
         "publisher": "Liber Custodes: The Forces of the Emperor",
         "publisherUrl": "https://www.warhammer.com/en-GB/shop/horus-heresy-liber-custodes-2026-hb-eng",
         "shortName": "Custodes"
+      },
+      {
+        "name": "Journal Tactica: The Battle of Tallarn (Part Two)",
+        "id": "def0-062d-a3e8-a890",
+        "hidden": false,
+        "publisher": "Journal Tactica: The Battle of Tallarn – Part Two",
+        "shortName": "Tallarn 2"
       }
     ],
     "selectionEntries": [
