@@ -45826,7 +45826,7 @@
               {
                 "name": "Heavy Transport",
                 "id": "cae1-a8f6-ec86-6bca",
-                "hidden": true,
+                "hidden": false,
                 "targetId": "52d0-8b78-439e-18e5",
                 "constraints": [{"id": "b860-c2ad-92a8-732a", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 0}],
                 "modifiers": [
@@ -45834,18 +45834,6 @@
                     "field": "b860-c2ad-92a8-732a",
                     "type": "increment",
                     "value": 1,
-                    "conditions": [
-                      {
-                        "childId": "122b-0eda-4e29-401e",
-                        "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
-                        "scope": "roster",
-                        "shared": true,
-                        "type": "equalTo",
-                        "value": 0
-                      }
-                    ],
                     "repeats": [
                       {
                         "childId": "5d5e-958f-e388-50b5",
@@ -45885,7 +45873,7 @@
                   {
                     "field": "hidden",
                     "type": "set",
-                    "value": false,
+                    "value": true,
                     "conditionGroups": [
                       {
                         "type": "or",
@@ -45894,11 +45882,31 @@
                             "type": "and",
                             "conditions": [
                               {
-                                "childId": "122b-0eda-4e29-401e",
+                                "childId": "5d5e-958f-e388-50b5",
+                                "childName": "Elites",
                                 "field": "selections",
-                                "includeChildForces": true,
                                 "includeChildSelections": true,
-                                "scope": "roster",
+                                "scope": "force",
+                                "shared": true,
+                                "type": "equalTo",
+                                "value": 0
+                              },
+                              {
+                                "childId": "3235-bd79-e9b1-60fa",
+                                "childName": "Heavy Assault",
+                                "field": "selections",
+                                "includeChildSelections": true,
+                                "scope": "force",
+                                "shared": true,
+                                "type": "equalTo",
+                                "value": 0
+                              },
+                              {
+                                "childId": "a38e-50ff-310f-f19e",
+                                "childName": "Retinue",
+                                "field": "selections",
+                                "includeChildSelections": true,
+                                "scope": "force",
                                 "shared": true,
                                 "type": "equalTo",
                                 "value": 0
@@ -45908,31 +45916,11 @@
                         ],
                         "conditions": [
                           {
-                            "childId": "5d5e-958f-e388-50b5",
-                            "childName": "Elites",
+                            "childId": "122b-0eda-4e29-401e",
                             "field": "selections",
+                            "includeChildForces": true,
                             "includeChildSelections": true,
-                            "scope": "force",
-                            "shared": true,
-                            "type": "atLeast",
-                            "value": 1
-                          },
-                          {
-                            "childId": "3235-bd79-e9b1-60fa",
-                            "childName": "Heavy Assault",
-                            "field": "selections",
-                            "includeChildSelections": true,
-                            "scope": "force",
-                            "shared": true,
-                            "type": "atLeast",
-                            "value": 1
-                          },
-                          {
-                            "childId": "a38e-50ff-310f-f19e",
-                            "childName": "Retinue",
-                            "field": "selections",
-                            "includeChildSelections": true,
-                            "scope": "force",
+                            "scope": "roster",
                             "shared": true,
                             "type": "atLeast",
                             "value": 1
