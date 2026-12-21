@@ -45940,23 +45940,6 @@
                         ]
                       }
                     ]
-                  },
-                  {
-                    "field": "b860-c2ad-92a8-732a",
-                    "type": "set",
-                    "value": 0,
-                    "conditions": [
-                      {
-                        "childId": "122b-0eda-4e29-401e",
-                        "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
-                        "scope": "roster",
-                        "shared": true,
-                        "type": "atLeast",
-                        "value": 1
-                      }
-                    ]
                   }
                 ]
               },
@@ -47868,14 +47851,14 @@
                 "id": "bab8-0cfd-86c0-617e",
                 "hidden": false,
                 "targetId": "276f-7a07-a56c-affd",
-                "constraints": [{"id": "de4f-427f-580d-3e71", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 0}]
+                "constraints": [{"id": "de4f-427f-580d-3e71", "field": "selections", "includeChildSelections": true, "scope": "parent", "shared": true, "type": "max", "value": 0}]
               },
               {
                 "name": "Prime Support",
                 "id": "6d18-ae0f-1c85-37c6",
                 "hidden": false,
                 "targetId": "1c79-ecdf-9a64-84c9",
-                "constraints": [{"id": "f1ac-1b63-59ce-2ed8", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 0}]
+                "constraints": [{"id": "f1ac-1b63-59ce-2ed8", "field": "selections", "includeChildSelections": true, "scope": "parent", "shared": true, "type": "max", "value": 0}]
               }
             ],
             "constraints": [
