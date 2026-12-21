@@ -50,6 +50,7 @@ PRIME_ADVANTAGE_SLOTS = ["Rewards of Treachery",
                          "Troops - Slaanesh only",
                          "Heavy Assault - Slaanesh only",
                          "Fast Attack - Slaanesh only",
+                         "War-engine - Thanatar Siege Maniple only",
                          ]
 
 LA_PRIME_BENEFIT_SLOT_UPGRADES = {
