@@ -29992,7 +29992,17 @@
               {"id": "a6ad-f549-050b-5619", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
               {"id": "9e17-d5d8-c686-d06c", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
             ],
-            "entryLinks": [{"name": "Aiolos missile launcher", "id": "d344-da8e-a63b-f5e0", "hidden": false, "import": true, "targetId": "8ae6-6cc4-f663-18de", "type": "selectionEntry"}],
+            "entryLinks": [
+              {
+                "name": "Aiolos missile launcher",
+                "id": "d344-da8e-a63b-f5e0",
+                "hidden": false,
+                "import": true,
+                "sortIndex": 1,
+                "targetId": "8ae6-6cc4-f663-18de",
+                "type": "selectionEntry"
+              }
+            ],
             "selectionEntries": [
               {
                 "name": "4 x Boreas air defence missiles",
