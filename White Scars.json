@@ -142,26 +142,6 @@
             ],
             "modifiers": [{"field": "category", "type": "set-primary", "value": "47de-e0a7-79d6-d1ad"}, {"field": "category", "type": "remove", "value": "345f-9ba6-9b02-ed5c"}]
           }
-        ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "3796-6952-fa80-ff9d",
-                "childName": "Primary - Orbital Drop Assault",
-                "field": "forces",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          }
         ]
       },
       {
