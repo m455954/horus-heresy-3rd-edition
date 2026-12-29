@@ -46937,8 +46937,26 @@
                 "hidden": false,
                 "sortIndex": 2,
                 "constraints": [
-                  {"id": "8304-1577-d09a-08e2", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2},
-                  {"id": "42e3-8ace-b7b8-07d2", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2}
+                  {
+                    "id": "8304-1577-d09a-08e2",
+                    "automatic": true,
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 2
+                  },
+                  {
+                    "id": "42e3-8ace-b7b8-07d2",
+                    "automatic": true,
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 2
+                  }
                 ],
                 "entryLinks": [
                   {
@@ -46973,7 +46991,18 @@
                     "id": "3157-f8ed-44e9-b8a5",
                     "hidden": false,
                     "sortIndex": 2,
-                    "constraints": [{"id": "3c3a-8fdf-597a-316d", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                    "constraints": [
+                      {
+                        "id": "3c3a-8fdf-597a-316d",
+                        "automatic": true,
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ],
                     "entryLinks": [
                       {
                         "name": "Legion Terminator Melee Weapons",
@@ -47012,7 +47041,18 @@
                     "defaultSelectionEntryId": "2751-1e6a-5a56-94ae",
                     "hidden": false,
                     "sortIndex": 1,
-                    "constraints": [{"id": "5a55-9725-f2cb-1169", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                    "constraints": [
+                      {
+                        "id": "5a55-9725-f2cb-1169",
+                        "automatic": true,
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ],
                     "entryLinks": [
                       {
                         "name": "Legion Combi-weapons",
@@ -104731,159 +104771,82 @@
             "selectionEntryGroups": [
               {
                 "name": "Options",
-                "id": "6ecf-c749-0ee7-eb9e",
+                "id": "e8d3-56b8-1b56-dbba",
                 "hidden": false,
                 "sortIndex": 2,
                 "constraints": [
-                  {"id": "0ece-7553-d141-e2ea", "automatic": true, "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 2},
-                  {"id": "12f4-5362-8ebb-31f9", "automatic": true, "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}
+                  {
+                    "id": "66e2-3383-96de-8c5b",
+                    "automatic": true,
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 2
+                  },
+                  {
+                    "id": "84c3-bb8b-1e9e-c40b",
+                    "automatic": true,
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 2
+                  }
+                ],
+                "entryLinks": [
+                  {
+                    "name": "Pair of lightning claws",
+                    "id": "2363-e91e-6a1d-3a0f",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 3,
+                    "targetId": "6754-24dd-5be0-26ff",
+                    "type": "selectionEntry",
+                    "constraints": [{"id": "0c2b-0840-b45b-fa7b", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                    "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 10}]
+                  }
                 ],
                 "modifiers": [
                   {
-                    "field": "0ece-7553-d141-e2ea",
+                    "field": "66e2-3383-96de-8c5b",
                     "type": "set",
                     "value": 1,
-                    "conditions": [{"childId": "6754-24dd-5be0-26ff", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "atLeast", "value": 1}]
+                    "conditions": [{"childId": "6754-24dd-5be0-26ff", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "equalTo", "value": 1}]
                   },
                   {
-                    "field": "12f4-5362-8ebb-31f9",
+                    "field": "66e2-3383-96de-8c5b",
                     "type": "set",
                     "value": 1,
-                    "conditions": [{"childId": "6754-24dd-5be0-26ff", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "atLeast", "value": 1}]
+                    "conditions": [{"childId": "6754-24dd-5be0-26ff", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "equalTo", "value": 1}]
                   }
                 ],
                 "selectionEntryGroups": [
                   {
-                    "name": "May have its combi-bolter exchanged for ",
-                    "id": "61fa-d2df-cf92-0df0",
-                    "defaultSelectionEntryId": "ccac-fb7f-73ac-b635",
-                    "hidden": false,
-                    "sortIndex": 1,
-                    "constraints": [
-                      {"id": "6cf3-832d-5946-dc10", "automatic": true, "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
-                      {"id": "e350-c281-57e6-8cce", "automatic": true, "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
-                    ],
-                    "entryLinks": [
-                      {
-                        "name": "Combi-bolter",
-                        "id": "ccac-fb7f-73ac-b635",
-                        "hidden": false,
-                        "import": true,
-                        "sortIndex": 1,
-                        "targetId": "042d-9e60-db9e-c147",
-                        "type": "selectionEntry",
-                        "constraints": [{"id": "d7a6-c4e0-b1e6-b0da", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
-                      },
-                      {
-                        "name": "Legion Combi-weapons",
-                        "id": "3bf6-4c4d-bead-22cd",
-                        "flatten": true,
-                        "hidden": false,
-                        "import": true,
-                        "sortIndex": 3,
-                        "targetId": "f335-622e-6b0a-6b08",
-                        "type": "selectionEntryGroup",
-                        "constraints": [{"id": "8f0c-f835-4119-e75c", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
-                      },
-                      {
-                        "name": "Proteus Pattern Storm Shield",
-                        "id": "2fc1-6da4-84b4-21bd",
-                        "hidden": false,
-                        "import": true,
-                        "sortIndex": 2,
-                        "targetId": "ff9a-9e63-cf28-5d51",
-                        "type": "selectionEntry",
-                        "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 10}]
-                      }
-                    ],
-                    "modifiers": [
-                      {
-                        "field": "6cf3-832d-5946-dc10",
-                        "type": "set",
-                        "value": 0,
-                        "conditions": [{"childId": "6754-24dd-5be0-26ff", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "atLeast", "value": 1}]
-                      },
-                      {
-                        "field": "e350-c281-57e6-8cce",
-                        "type": "set",
-                        "value": 0,
-                        "conditions": [{"childId": "6754-24dd-5be0-26ff", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "atLeast", "value": 1}]
-                      }
-                    ],
-                    "selectionEntryGroups": [
-                      {
-                        "name": "For every five Models in this Unit, one Indomitus Terminator in this Unit may have its combi-bolter exchanged for one of the following:",
-                        "id": "3137-98c9-48af-b89f",
-                        "hidden": false,
-                        "sortIndex": 4,
-                        "constraints": [{"id": "8046-4974-470c-9fdb", "field": "selections", "scope": "unit", "shared": true, "type": "max", "value": 0}],
-                        "entryLinks": [
-                          {
-                            "name": "Heavy flamer",
-                            "id": "b6fb-d4de-49ed-b56a",
-                            "hidden": false,
-                            "import": true,
-                            "targetId": "4fa7-ea45-2a89-ad86",
-                            "type": "selectionEntry",
-                            "constraints": [{"id": "1a26-6171-471d-b5cc", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
-                            "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 5}]
-                          },
-                          {
-                            "name": "Proteus Assault Cannon",
-                            "id": "db17-24ab-1df0-da9f",
-                            "hidden": false,
-                            "import": true,
-                            "targetId": "dfbb-3165-fdc7-546d",
-                            "type": "selectionEntry",
-                            "constraints": [{"id": "d25c-dbaa-a3b0-8a7e", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
-                            "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 15}]
-                          }
-                        ],
-                        "modifiers": [
-                          {
-                            "field": "8046-4974-470c-9fdb",
-                            "type": "increment",
-                            "value": 1,
-                            "repeats": [{"childId": "model", "field": "selections", "includeChildSelections": true, "repeats": 1, "roundUp": false, "scope": "unit", "shared": true, "value": 5}]
-                          }
-                        ]
-                      }
-                    ]
-                  },
-                  {
-                    "name": "May have its power fist exchanged for one of the following:",
-                    "id": "4be8-4edc-bc09-efb9",
-                    "defaultSelectionEntryId": "593d-8020-a527-e22e",
+                    "name": "May exchange power fist for:",
+                    "id": "464e-c149-2b21-f0d1",
+                    "defaultSelectionEntryId": "7093-754a-b60c-9edf",
                     "hidden": false,
                     "sortIndex": 2,
                     "constraints": [
-                      {"id": "456b-7f0f-e885-fc50", "automatic": true, "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1},
-                      {"id": "43b9-e535-8036-8913", "automatic": true, "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}
+                      {
+                        "id": "5c7b-38ff-7605-d6b0",
+                        "automatic": true,
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      },
+                      {"id": "0b4d-0691-c514-5d5d", "automatic": true, "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}
                     ],
                     "entryLinks": [
                       {
-                        "name": "Chainfist",
-                        "id": "d81e-44ae-373f-cc75",
-                        "hidden": false,
-                        "import": true,
-                        "sortIndex": 5,
-                        "targetId": "8322-1eca-e855-2683",
-                        "type": "selectionEntry",
-                        "constraints": [{"id": "a996-2cb2-0a40-9a07", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
-                      },
-                      {
-                        "name": "Thunder hammer",
-                        "id": "85ce-bba1-0793-9561",
-                        "hidden": false,
-                        "import": true,
-                        "sortIndex": 6,
-                        "targetId": "4338-dbe9-1e94-7e6d",
-                        "type": "selectionEntry",
-                        "constraints": [{"id": "c007-61c2-bd4d-751f", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
-                      },
-                      {
                         "name": "Power fist",
-                        "id": "593d-8020-a527-e22e",
+                        "id": "3c53-d736-a451-a71b",
                         "hidden": false,
                         "import": true,
                         "sortIndex": 1,
@@ -104891,75 +104854,14 @@
                         "type": "selectionEntry"
                       },
                       {
-                        "name": "Solarite Power Gauntlet",
-                        "id": "0493-300d-3b46-2fdb",
-                        "hidden": true,
-                        "import": true,
-                        "sortIndex": 3,
-                        "targetId": "ddcb-01e9-18af-c8f6",
-                        "type": "selectionEntry",
-                        "modifiers": [
-                          {
-                            "field": "hidden",
-                            "type": "set",
-                            "value": false,
-                            "conditionGroups": [
-                              {
-                                "comment": "IF",
-                                "type": "and",
-                                "conditionGroups": [
-                                  {
-                                    "type": "or",
-                                    "conditions": [
-                                      {"childId": "8045-89a4-76d4-fcef", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "instanceOf", "value": 1},
-                                      {"childId": "9871-cb62-5283-2216", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "instanceOf", "value": 1},
-                                      {"childId": "5a95-e564-96b2-8dc9", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "instanceOf", "value": 1}
-                                    ]
-                                  },
-                                  {
-                                    "type": "or",
-                                    "conditionGroups": [
-                                      {
-                                        "type": "and",
-                                        "conditions": [
-                                          {"childId": "c195-9a6a-a56b-4634", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1},
-                                          {
-                                            "childId": "de6f-f206-4bb4-d176",
-                                            "field": "selections",
-                                            "includeChildForces": true,
-                                            "includeChildSelections": true,
-                                            "scope": "roster",
-                                            "shared": true,
-                                            "type": "atLeast",
-                                            "value": 1
-                                          }
-                                        ]
-                                      },
-                                      {
-                                        "type": "and",
-                                        "conditions": [
-                                          {"childId": "ac5c-235d-214a-b519", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "atLeast", "value": 1},
-                                          {"childId": "3256-29e9-1d7a-12a7", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1}
-                                        ]
-                                      }
-                                    ],
-                                    "conditions": [{"childId": "d186-cffc-0950-f632", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1}]
-                                  }
-                                ]
-                              }
-                            ]
-                          }
-                        ]
-                      },
-                      {
                         "name": "Forge-crafted power fist",
-                        "id": "b628-cf15-51fb-190f",
+                        "id": "8a4c-4cbe-6fc5-97c4",
                         "hidden": true,
                         "import": true,
                         "sortIndex": 2,
                         "targetId": "8146-abba-1612-3d0f",
                         "type": "selectionEntry",
-                        "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 25}],
+                        "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 10}],
                         "modifiers": [
                           {
                             "comment": "SL+Sgt/Cmd/Spec/Champ Only",
@@ -105016,14 +104918,75 @@
                         ]
                       },
                       {
+                        "name": "Solarite Power Gauntlet",
+                        "id": "07f2-e7f8-42de-72cc",
+                        "hidden": true,
+                        "import": true,
+                        "sortIndex": 3,
+                        "targetId": "ddcb-01e9-18af-c8f6",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 5}],
+                        "modifiers": [
+                          {
+                            "field": "hidden",
+                            "type": "set",
+                            "value": false,
+                            "conditionGroups": [
+                              {
+                                "comment": "IF",
+                                "type": "and",
+                                "conditionGroups": [
+                                  {
+                                    "type": "or",
+                                    "conditions": [
+                                      {"childId": "8045-89a4-76d4-fcef", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "instanceOf", "value": 1},
+                                      {"childId": "9871-cb62-5283-2216", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "instanceOf", "value": 1},
+                                      {"childId": "5a95-e564-96b2-8dc9", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "instanceOf", "value": 1}
+                                    ]
+                                  },
+                                  {
+                                    "type": "or",
+                                    "conditionGroups": [
+                                      {
+                                        "type": "and",
+                                        "conditions": [
+                                          {"childId": "c195-9a6a-a56b-4634", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1},
+                                          {
+                                            "childId": "de6f-f206-4bb4-d176",
+                                            "field": "selections",
+                                            "includeChildForces": true,
+                                            "includeChildSelections": true,
+                                            "scope": "roster",
+                                            "shared": true,
+                                            "type": "atLeast",
+                                            "value": 1
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "type": "and",
+                                        "conditions": [
+                                          {"childId": "ac5c-235d-214a-b519", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "atLeast", "value": 1},
+                                          {"childId": "3256-29e9-1d7a-12a7", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1}
+                                        ]
+                                      }
+                                    ],
+                                    "conditions": [{"childId": "d186-cffc-0950-f632", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1}]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
                         "name": "Terranic greatsword",
-                        "id": "ca81-4c5d-37e4-a81a",
+                        "id": "6d72-0563-882e-104a",
                         "hidden": true,
                         "import": true,
                         "sortIndex": 4,
                         "targetId": "f1aa-3d18-caac-a960",
                         "type": "selectionEntry",
-                        "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 15}],
                         "modifiers": [
                           {
                             "comment": "SL+Cmd/Spec/Champ Only",
@@ -105078,14 +105041,96 @@
                         ]
                       },
                       {
+                        "name": "Chainfist",
+                        "id": "3920-554d-18bf-fbea",
+                        "hidden": false,
+                        "import": true,
+                        "sortIndex": 5,
+                        "targetId": "8322-1eca-e855-2683",
+                        "type": "selectionEntry",
+                        "constraints": [{"id": "9cb2-f7e7-f6ba-8de4", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
+                      },
+                      {
+                        "name": "Thunder hammer",
+                        "id": "493f-366a-3822-3915",
+                        "hidden": false,
+                        "import": true,
+                        "sortIndex": 6,
+                        "targetId": "4338-dbe9-1e94-7e6d",
+                        "type": "selectionEntry",
+                        "constraints": [{"id": "b2db-e203-fbb5-cd68", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
+                      },
+                      {
+                        "name": "Forge-crafted thunder hammer",
+                        "id": "020f-1c82-e390-20d6",
+                        "hidden": true,
+                        "import": true,
+                        "sortIndex": 7,
+                        "targetId": "d08b-34be-c6b9-8494",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 10}],
+                        "modifiers": [
+                          {
+                            "comment": "SL+Cmd/Spec/Champ Only",
+                            "field": "hidden",
+                            "type": "set",
+                            "value": false,
+                            "conditionGroups": [
+                              {
+                                "comment": "SL",
+                                "type": "and",
+                                "conditionGroups": [
+                                  {
+                                    "type": "or",
+                                    "conditions": [
+                                      {"childId": "5a95-e564-96b2-8dc9", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "instanceOf", "value": 1},
+                                      {"childId": "af7d-af64-6b7d-da9d", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "instanceOf", "value": 1},
+                                      {"childId": "9871-cb62-5283-2216", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "instanceOf", "value": 1}
+                                    ]
+                                  },
+                                  {
+                                    "type": "or",
+                                    "conditionGroups": [
+                                      {
+                                        "type": "and",
+                                        "conditions": [
+                                          {"childId": "c195-9a6a-a56b-4634", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1},
+                                          {
+                                            "childId": "fde7-fb71-1ecc-7365",
+                                            "field": "selections",
+                                            "includeChildForces": true,
+                                            "includeChildSelections": true,
+                                            "scope": "roster",
+                                            "shared": true,
+                                            "type": "atLeast",
+                                            "value": 1
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "type": "and",
+                                        "conditions": [
+                                          {"childId": "0320-4ca9-6d7c-8d3c", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "atLeast", "value": 1},
+                                          {"childId": "3256-29e9-1d7a-12a7", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1}
+                                        ]
+                                      }
+                                    ],
+                                    "conditions": [{"childId": "f148-a6e4-5a8c-3aeb", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1}]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
                         "name": "Graviton crusher",
-                        "id": "cfa3-be0e-30c2-a432",
+                        "id": "411a-821f-1d7f-fd48",
                         "hidden": true,
                         "import": true,
                         "sortIndex": 8,
                         "targetId": "78f1-345c-81d8-1cb1",
                         "type": "selectionEntry",
-                        "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 15}],
                         "modifiers": [
                           {
                             "comment": "IW+Cmd/Champ Only",
@@ -105140,99 +105185,143 @@
                         ]
                       },
                       {
-                        "name": "Forge-crafted thunder hammer",
-                        "id": "1e2e-bb93-5f07-4afe",
-                        "hidden": true,
+                        "name": "Power Weapon",
+                        "id": "6dc4-4827-6f2f-4790",
+                        "flatten": true,
+                        "hidden": false,
                         "import": true,
-                        "sortIndex": 7,
-                        "targetId": "d08b-34be-c6b9-8494",
-                        "type": "selectionEntry",
-                        "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 25}],
-                        "modifiers": [
-                          {
-                            "comment": "SL+Cmd/Spec/Champ Only",
-                            "field": "hidden",
-                            "type": "set",
-                            "value": false,
-                            "conditionGroups": [
-                              {
-                                "comment": "SL",
-                                "type": "and",
-                                "conditionGroups": [
-                                  {
-                                    "type": "or",
-                                    "conditions": [
-                                      {"childId": "5a95-e564-96b2-8dc9", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "instanceOf", "value": 1},
-                                      {"childId": "af7d-af64-6b7d-da9d", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "instanceOf", "value": 1},
-                                      {"childId": "9871-cb62-5283-2216", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "instanceOf", "value": 1}
-                                    ]
-                                  },
-                                  {
-                                    "type": "or",
-                                    "conditionGroups": [
-                                      {
-                                        "type": "and",
-                                        "conditions": [
-                                          {"childId": "c195-9a6a-a56b-4634", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1},
-                                          {
-                                            "childId": "fde7-fb71-1ecc-7365",
-                                            "field": "selections",
-                                            "includeChildForces": true,
-                                            "includeChildSelections": true,
-                                            "scope": "roster",
-                                            "shared": true,
-                                            "type": "atLeast",
-                                            "value": 1
-                                          }
-                                        ]
-                                      },
-                                      {
-                                        "type": "and",
-                                        "conditions": [
-                                          {"childId": "0320-4ca9-6d7c-8d3c", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "atLeast", "value": 1},
-                                          {"childId": "3256-29e9-1d7a-12a7", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1}
-                                        ]
-                                      }
-                                    ],
-                                    "conditions": [{"childId": "f148-a6e4-5a8c-3aeb", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1}]
-                                  }
-                                ]
-                              }
-                            ]
-                          }
-                        ]
+                        "sortIndex": 9,
+                        "targetId": "d23f-b4f0-0127-9394",
+                        "type": "selectionEntryGroup"
                       }
                     ],
                     "modifiers": [
                       {
-                        "field": "456b-7f0f-e885-fc50",
+                        "field": "5c7b-38ff-7605-d6b0",
                         "type": "set",
                         "value": 0,
-                        "conditions": [{"childId": "6754-24dd-5be0-26ff", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "atLeast", "value": 1}]
+                        "conditions": [{"childId": "6754-24dd-5be0-26ff", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "equalTo", "value": 1}]
                       },
                       {
-                        "field": "43b9-e535-8036-8913",
+                        "field": "0b4d-0691-c514-5d5d",
                         "type": "set",
                         "value": 0,
-                        "conditions": [{"childId": "6754-24dd-5be0-26ff", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "atLeast", "value": 1}]
+                        "conditions": [{"childId": "6754-24dd-5be0-26ff", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "equalTo", "value": 1}]
                       }
                     ]
                   },
                   {
-                    "name": "Any Model in this Unit may have its combi-bolter and power fist exchanged for ",
-                    "id": "29c9-f8d2-5619-83a1",
+                    "name": "May exchange combi-bolter for:",
+                    "id": "c311-4d42-0330-5dee",
+                    "collapsible": false,
+                    "defaultSelectionEntryId": "a186-609b-4467-5457",
                     "hidden": false,
-                    "constraints": [{"id": "924d-4bf3-ebe4-8487", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                    "sortIndex": 1,
+                    "constraints": [
+                      {
+                        "id": "a5ec-db75-0f8a-9f88",
+                        "automatic": true,
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      },
+                      {"id": "649e-58f4-757d-f438", "automatic": true, "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}
+                    ],
                     "entryLinks": [
                       {
-                        "name": "Pair of lightning claws",
-                        "id": "7c09-296d-abfa-bc9f",
+                        "name": "Legion Combi-weapons",
+                        "id": "9bcb-5703-1af4-089f",
+                        "flatten": true,
                         "hidden": false,
                         "import": true,
-                        "targetId": "6754-24dd-5be0-26ff",
+                        "sortIndex": 3,
+                        "targetId": "f335-622e-6b0a-6b08",
+                        "type": "selectionEntryGroup"
+                      },
+                      {
+                        "name": "Combi-bolter",
+                        "id": "e05d-9906-e147-11ae",
+                        "defaultAmount": 1,
+                        "hidden": false,
+                        "import": true,
+                        "sortIndex": 1,
+                        "targetId": "042d-9e60-db9e-c147",
+                        "type": "selectionEntry"
+                      },
+                      {
+                        "name": "Proteus Pattern Storm Shield",
+                        "id": "b12e-9da6-4021-4c11",
+                        "hidden": false,
+                        "import": true,
+                        "sortIndex": 2,
+                        "targetId": "ff9a-9e63-cf28-5d51",
                         "type": "selectionEntry",
-                        "constraints": [{"id": "c9b4-1e00-00eb-b575", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
                         "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 10}]
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a5ec-db75-0f8a-9f88",
+                        "type": "set",
+                        "value": 0,
+                        "conditions": [{"childId": "6754-24dd-5be0-26ff", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "equalTo", "value": 1}]
+                      },
+                      {
+                        "field": "649e-58f4-757d-f438",
+                        "type": "set",
+                        "value": 0,
+                        "conditions": [{"childId": "6754-24dd-5be0-26ff", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "equalTo", "value": 1}]
+                      }
+                    ],
+                    "selectionEntryGroups": [
+                      {
+                        "name": "1 in 5 may take",
+                        "id": "8567-b2d2-bdcb-3736",
+                        "hidden": false,
+                        "constraints": [{"id": "59bd-ed5f-b430-a869", "field": "selections", "scope": "unit", "shared": true, "type": "max", "value": 0}],
+                        "entryLinks": [
+                          {
+                            "name": "Heavy flamer",
+                            "id": "b304-edee-e8a0-dd32",
+                            "hidden": false,
+                            "import": true,
+                            "targetId": "4fa7-ea45-2a89-ad86",
+                            "type": "selectionEntry",
+                            "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 5}]
+                          },
+                          {
+                            "name": "Proteus Assault Cannon",
+                            "id": "82c4-9ac2-4849-3640",
+                            "hidden": false,
+                            "import": true,
+                            "targetId": "dfbb-3165-fdc7-546d",
+                            "type": "selectionEntry",
+                            "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 15}]
+                          }
+                        ],
+                        "modifiers": [
+                          {
+                            "field": "59bd-ed5f-b430-a869",
+                            "type": "increment",
+                            "value": 1,
+                            "repeats": [
+                              {
+                                "childId": "model",
+                                "childName": "model",
+                                "field": "selections",
+                                "includeChildSelections": true,
+                                "repeats": 1,
+                                "roundUp": false,
+                                "scope": "unit",
+                                "shared": true,
+                                "value": 5
+                              }
+                            ]
+                          }
+                        ]
                       }
                     ]
                   }
@@ -105437,117 +105526,82 @@
             "selectionEntryGroups": [
               {
                 "name": "Options",
-                "id": "dccc-2330-6564-3cb0",
+                "id": "41f6-4538-2ccd-b3e9",
                 "hidden": false,
                 "sortIndex": 2,
                 "constraints": [
-                  {"id": "7ce9-308c-3231-7fe2", "automatic": true, "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 2},
-                  {"id": "f60f-7dc0-3368-2696", "automatic": true, "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}
+                  {
+                    "id": "5ac2-8bb2-2fd2-b27b",
+                    "automatic": true,
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 2
+                  },
+                  {
+                    "id": "3ec5-55d7-4127-4bf7",
+                    "automatic": true,
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 2
+                  }
+                ],
+                "entryLinks": [
+                  {
+                    "name": "Pair of lightning claws",
+                    "id": "1495-ce63-6e18-be8a",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 3,
+                    "targetId": "6754-24dd-5be0-26ff",
+                    "type": "selectionEntry",
+                    "constraints": [{"id": "5f33-0554-435f-fe3d", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                    "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 10}]
+                  }
                 ],
                 "modifiers": [
                   {
-                    "field": "7ce9-308c-3231-7fe2",
+                    "field": "5ac2-8bb2-2fd2-b27b",
                     "type": "set",
                     "value": 1,
-                    "conditions": [{"childId": "6754-24dd-5be0-26ff", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "atLeast", "value": 1}]
+                    "conditions": [{"childId": "6754-24dd-5be0-26ff", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "equalTo", "value": 1}]
                   },
                   {
-                    "field": "f60f-7dc0-3368-2696",
+                    "field": "5ac2-8bb2-2fd2-b27b",
                     "type": "set",
                     "value": 1,
-                    "conditions": [{"childId": "6754-24dd-5be0-26ff", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "atLeast", "value": 1}]
+                    "conditions": [{"childId": "6754-24dd-5be0-26ff", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "equalTo", "value": 1}]
                   }
                 ],
                 "selectionEntryGroups": [
                   {
-                    "name": "May have its combi-bolter exchanged for ",
-                    "id": "4f50-330d-477b-b18b",
-                    "defaultSelectionEntryId": "433b-4029-4c05-bdc4",
-                    "hidden": false,
-                    "sortIndex": 1,
-                    "constraints": [
-                      {"id": "7e4d-ad8c-4db7-a5a6", "automatic": true, "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
-                      {"id": "71fb-0a67-4ba8-9466", "automatic": true, "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
-                    ],
-                    "entryLinks": [
-                      {
-                        "name": "Combi-bolter",
-                        "id": "433b-4029-4c05-bdc4",
-                        "hidden": false,
-                        "import": true,
-                        "targetId": "042d-9e60-db9e-c147",
-                        "type": "selectionEntry",
-                        "constraints": [{"id": "6c76-cc5a-40af-b325", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
-                      },
-                      {
-                        "name": "Legion Combi-weapons",
-                        "id": "314d-0950-49b4-a24b",
-                        "flatten": true,
-                        "hidden": false,
-                        "import": true,
-                        "targetId": "f335-622e-6b0a-6b08",
-                        "type": "selectionEntryGroup",
-                        "constraints": [{"id": "d5bd-33fc-4ab1-b892", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
-                      },
-                      {
-                        "name": "Proteus Pattern Storm Shield",
-                        "id": "31dc-2272-4dcc-b5f0",
-                        "hidden": false,
-                        "import": true,
-                        "targetId": "ff9a-9e63-cf28-5d51",
-                        "type": "selectionEntry",
-                        "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 10}]
-                      }
-                    ],
-                    "modifiers": [
-                      {
-                        "field": "7e4d-ad8c-4db7-a5a6",
-                        "type": "set",
-                        "value": 0,
-                        "conditions": [{"childId": "6754-24dd-5be0-26ff", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "atLeast", "value": 1}]
-                      },
-                      {
-                        "field": "71fb-0a67-4ba8-9466",
-                        "type": "set",
-                        "value": 0,
-                        "conditions": [{"childId": "6754-24dd-5be0-26ff", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "atLeast", "value": 1}]
-                      }
-                    ]
-                  },
-                  {
-                    "name": "May have its power fist exchanged for one of the following:",
-                    "id": "c782-7955-4aa6-88fa",
-                    "defaultSelectionEntryId": "2661-6cc7-79eb-0b70",
+                    "name": "May exchange power fist for:",
+                    "id": "532a-e9d5-5ccb-911a",
+                    "defaultSelectionEntryId": "7093-754a-b60c-9edf",
                     "hidden": false,
                     "sortIndex": 2,
                     "constraints": [
-                      {"id": "c6bd-a2d2-4b9b-8dc9", "automatic": true, "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1},
-                      {"id": "2d81-181b-81e9-05e4", "automatic": true, "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}
+                      {
+                        "id": "3278-c695-925a-ef30",
+                        "automatic": true,
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      },
+                      {"id": "6c10-43ed-b088-5c2e", "automatic": true, "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}
                     ],
                     "entryLinks": [
                       {
-                        "name": "Chainfist",
-                        "id": "984c-571c-4782-83e2",
-                        "hidden": false,
-                        "import": true,
-                        "sortIndex": 5,
-                        "targetId": "8322-1eca-e855-2683",
-                        "type": "selectionEntry",
-                        "constraints": [{"id": "d7b7-11e2-4b47-ac48", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
-                      },
-                      {
-                        "name": "Thunder hammer",
-                        "id": "ff6d-a8ea-4dea-879e",
-                        "hidden": false,
-                        "import": true,
-                        "sortIndex": 6,
-                        "targetId": "4338-dbe9-1e94-7e6d",
-                        "type": "selectionEntry",
-                        "constraints": [{"id": "d1e6-d522-4b35-b105", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
-                      },
-                      {
                         "name": "Power fist",
-                        "id": "2661-6cc7-79eb-0b70",
+                        "id": "7093-754a-b60c-9edf",
                         "hidden": false,
                         "import": true,
                         "sortIndex": 1,
@@ -105555,80 +105609,8 @@
                         "type": "selectionEntry"
                       },
                       {
-                        "name": "Power Weapon",
-                        "id": "d9f6-89ab-c713-0d4a",
-                        "flatten": true,
-                        "hidden": false,
-                        "import": true,
-                        "sortIndex": 9,
-                        "targetId": "d23f-b4f0-0127-9394",
-                        "type": "selectionEntryGroup"
-                      },
-                      {
-                        "name": "Solarite Power Gauntlet",
-                        "id": "baa4-51ae-239a-4b22",
-                        "hidden": true,
-                        "import": true,
-                        "sortIndex": 3,
-                        "targetId": "ddcb-01e9-18af-c8f6",
-                        "type": "selectionEntry",
-                        "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 5}],
-                        "modifiers": [
-                          {
-                            "field": "hidden",
-                            "type": "set",
-                            "value": false,
-                            "conditionGroups": [
-                              {
-                                "comment": "IF",
-                                "type": "and",
-                                "conditionGroups": [
-                                  {
-                                    "type": "or",
-                                    "conditions": [
-                                      {"childId": "8045-89a4-76d4-fcef", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "instanceOf", "value": 1},
-                                      {"childId": "9871-cb62-5283-2216", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "instanceOf", "value": 1},
-                                      {"childId": "5a95-e564-96b2-8dc9", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "instanceOf", "value": 1}
-                                    ]
-                                  },
-                                  {
-                                    "type": "or",
-                                    "conditionGroups": [
-                                      {
-                                        "type": "and",
-                                        "conditions": [
-                                          {"childId": "c195-9a6a-a56b-4634", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1},
-                                          {
-                                            "childId": "de6f-f206-4bb4-d176",
-                                            "field": "selections",
-                                            "includeChildForces": true,
-                                            "includeChildSelections": true,
-                                            "scope": "roster",
-                                            "shared": true,
-                                            "type": "atLeast",
-                                            "value": 1
-                                          }
-                                        ]
-                                      },
-                                      {
-                                        "type": "and",
-                                        "conditions": [
-                                          {"childId": "ac5c-235d-214a-b519", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "atLeast", "value": 1},
-                                          {"childId": "3256-29e9-1d7a-12a7", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1}
-                                        ]
-                                      }
-                                    ],
-                                    "conditions": [{"childId": "d186-cffc-0950-f632", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1}]
-                                  }
-                                ]
-                              }
-                            ]
-                          }
-                        ]
-                      },
-                      {
                         "name": "Forge-crafted power fist",
-                        "id": "2afe-cd12-c6b6-1d7a",
+                        "id": "944e-c889-8ab1-4c30",
                         "hidden": true,
                         "import": true,
                         "sortIndex": 2,
@@ -105691,8 +105673,70 @@
                         ]
                       },
                       {
+                        "name": "Solarite Power Gauntlet",
+                        "id": "63d9-cdef-9aaa-75dc",
+                        "hidden": true,
+                        "import": true,
+                        "sortIndex": 3,
+                        "targetId": "ddcb-01e9-18af-c8f6",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 5}],
+                        "modifiers": [
+                          {
+                            "field": "hidden",
+                            "type": "set",
+                            "value": false,
+                            "conditionGroups": [
+                              {
+                                "comment": "IF",
+                                "type": "and",
+                                "conditionGroups": [
+                                  {
+                                    "type": "or",
+                                    "conditions": [
+                                      {"childId": "8045-89a4-76d4-fcef", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "instanceOf", "value": 1},
+                                      {"childId": "9871-cb62-5283-2216", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "instanceOf", "value": 1},
+                                      {"childId": "5a95-e564-96b2-8dc9", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "instanceOf", "value": 1}
+                                    ]
+                                  },
+                                  {
+                                    "type": "or",
+                                    "conditionGroups": [
+                                      {
+                                        "type": "and",
+                                        "conditions": [
+                                          {"childId": "c195-9a6a-a56b-4634", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1},
+                                          {
+                                            "childId": "de6f-f206-4bb4-d176",
+                                            "field": "selections",
+                                            "includeChildForces": true,
+                                            "includeChildSelections": true,
+                                            "scope": "roster",
+                                            "shared": true,
+                                            "type": "atLeast",
+                                            "value": 1
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "type": "and",
+                                        "conditions": [
+                                          {"childId": "ac5c-235d-214a-b519", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "atLeast", "value": 1},
+                                          {"childId": "3256-29e9-1d7a-12a7", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1}
+                                        ]
+                                      }
+                                    ],
+                                    "conditions": [{"childId": "d186-cffc-0950-f632", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1}]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
                         "name": "Terranic greatsword",
-                        "id": "30df-a59f-098e-e0c1",
+                        "id": "dd03-5565-6645-42d0",
                         "hidden": true,
                         "import": true,
                         "sortIndex": 4,
@@ -105752,69 +105796,28 @@
                         ]
                       },
                       {
-                        "name": "Graviton crusher",
-                        "id": "2983-194d-fa98-cac3",
-                        "hidden": true,
+                        "name": "Chainfist",
+                        "id": "9f6a-225a-733b-4ef4",
+                        "hidden": false,
                         "import": true,
-                        "sortIndex": 8,
-                        "targetId": "78f1-345c-81d8-1cb1",
+                        "sortIndex": 5,
+                        "targetId": "8322-1eca-e855-2683",
                         "type": "selectionEntry",
-                        "modifiers": [
-                          {
-                            "comment": "IW+Cmd/Champ Only",
-                            "field": "hidden",
-                            "type": "set",
-                            "value": false,
-                            "conditionGroups": [
-                              {
-                                "comment": "IW",
-                                "type": "and",
-                                "conditionGroups": [
-                                  {
-                                    "type": "or",
-                                    "conditions": [
-                                      {"childId": "9871-cb62-5283-2216", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "instanceOf", "value": 1},
-                                      {"childId": "5a95-e564-96b2-8dc9", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "instanceOf", "value": 1}
-                                    ]
-                                  },
-                                  {
-                                    "type": "or",
-                                    "conditionGroups": [
-                                      {
-                                        "type": "and",
-                                        "conditions": [
-                                          {"childId": "c195-9a6a-a56b-4634", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1},
-                                          {
-                                            "childId": "4061-bc47-ebca-dc39",
-                                            "field": "selections",
-                                            "includeChildForces": true,
-                                            "includeChildSelections": true,
-                                            "scope": "roster",
-                                            "shared": true,
-                                            "type": "atLeast",
-                                            "value": 1
-                                          }
-                                        ]
-                                      },
-                                      {
-                                        "type": "and",
-                                        "conditions": [
-                                          {"childId": "1d11-e616-eb66-a6ce", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "atLeast", "value": 1},
-                                          {"childId": "3256-29e9-1d7a-12a7", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1}
-                                        ]
-                                      }
-                                    ],
-                                    "conditions": [{"childId": "21c0-18db-03dd-ae07", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1}]
-                                  }
-                                ]
-                              }
-                            ]
-                          }
-                        ]
+                        "constraints": [{"id": "8994-ad37-d0da-95ee", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
+                      },
+                      {
+                        "name": "Thunder hammer",
+                        "id": "39bc-1c18-793b-9105",
+                        "hidden": false,
+                        "import": true,
+                        "sortIndex": 6,
+                        "targetId": "4338-dbe9-1e94-7e6d",
+                        "type": "selectionEntry",
+                        "constraints": [{"id": "a1de-5ee9-db0f-3a66", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
                       },
                       {
                         "name": "Forge-crafted thunder hammer",
-                        "id": "05c7-e2ac-ae2c-9596",
+                        "id": "908f-ee2e-5e74-ddbc",
                         "hidden": true,
                         "import": true,
                         "sortIndex": 7,
@@ -105874,38 +105877,158 @@
                             ]
                           }
                         ]
+                      },
+                      {
+                        "name": "Graviton crusher",
+                        "id": "054e-1394-f25d-278b",
+                        "hidden": true,
+                        "import": true,
+                        "sortIndex": 8,
+                        "targetId": "78f1-345c-81d8-1cb1",
+                        "type": "selectionEntry",
+                        "modifiers": [
+                          {
+                            "comment": "IW+Cmd/Champ Only",
+                            "field": "hidden",
+                            "type": "set",
+                            "value": false,
+                            "conditionGroups": [
+                              {
+                                "comment": "IW",
+                                "type": "and",
+                                "conditionGroups": [
+                                  {
+                                    "type": "or",
+                                    "conditions": [
+                                      {"childId": "9871-cb62-5283-2216", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "instanceOf", "value": 1},
+                                      {"childId": "5a95-e564-96b2-8dc9", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "instanceOf", "value": 1}
+                                    ]
+                                  },
+                                  {
+                                    "type": "or",
+                                    "conditionGroups": [
+                                      {
+                                        "type": "and",
+                                        "conditions": [
+                                          {"childId": "c195-9a6a-a56b-4634", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1},
+                                          {
+                                            "childId": "4061-bc47-ebca-dc39",
+                                            "field": "selections",
+                                            "includeChildForces": true,
+                                            "includeChildSelections": true,
+                                            "scope": "roster",
+                                            "shared": true,
+                                            "type": "atLeast",
+                                            "value": 1
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "type": "and",
+                                        "conditions": [
+                                          {"childId": "1d11-e616-eb66-a6ce", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "atLeast", "value": 1},
+                                          {"childId": "3256-29e9-1d7a-12a7", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1}
+                                        ]
+                                      }
+                                    ],
+                                    "conditions": [{"childId": "21c0-18db-03dd-ae07", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1}]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "name": "Power Weapon",
+                        "id": "1d40-cd3d-39d8-5502",
+                        "flatten": true,
+                        "hidden": false,
+                        "import": true,
+                        "sortIndex": 9,
+                        "targetId": "d23f-b4f0-0127-9394",
+                        "type": "selectionEntryGroup"
                       }
                     ],
                     "modifiers": [
                       {
-                        "field": "c6bd-a2d2-4b9b-8dc9",
+                        "field": "3278-c695-925a-ef30",
                         "type": "set",
                         "value": 0,
-                        "conditions": [{"childId": "6754-24dd-5be0-26ff", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "atLeast", "value": 1}]
+                        "conditions": [{"childId": "6754-24dd-5be0-26ff", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "equalTo", "value": 1}]
                       },
                       {
-                        "field": "2d81-181b-81e9-05e4",
+                        "field": "6c10-43ed-b088-5c2e",
                         "type": "set",
                         "value": 0,
-                        "conditions": [{"childId": "6754-24dd-5be0-26ff", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "atLeast", "value": 1}]
+                        "conditions": [{"childId": "6754-24dd-5be0-26ff", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "equalTo", "value": 1}]
                       }
                     ]
                   },
                   {
-                    "name": "Any Model in this Unit may have its combi-bolter and power fist exchanged for ",
-                    "id": "44c7-f773-410f-9cfb",
+                    "name": "May exchange combi-bolter for:",
+                    "id": "c58c-d832-2aa9-91bc",
+                    "collapsible": false,
+                    "defaultSelectionEntryId": "a186-609b-4467-5457",
                     "hidden": false,
-                    "constraints": [{"id": "b305-7e1d-4269-8fb7", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                    "sortIndex": 1,
+                    "constraints": [
+                      {
+                        "id": "be1a-89da-137a-27ac",
+                        "automatic": true,
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      },
+                      {"id": "d6d1-9171-96c2-60b6", "automatic": true, "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}
+                    ],
                     "entryLinks": [
                       {
-                        "name": "Pair of lightning claws",
-                        "id": "5b75-8b47-4e58-b388",
+                        "name": "Legion Combi-weapons",
+                        "id": "2625-ba43-8325-f163",
+                        "flatten": true,
                         "hidden": false,
                         "import": true,
-                        "targetId": "6754-24dd-5be0-26ff",
+                        "sortIndex": 3,
+                        "targetId": "f335-622e-6b0a-6b08",
+                        "type": "selectionEntryGroup"
+                      },
+                      {
+                        "name": "Combi-bolter",
+                        "id": "a186-609b-4467-5457",
+                        "defaultAmount": 1,
+                        "hidden": false,
+                        "import": true,
+                        "sortIndex": 1,
+                        "targetId": "042d-9e60-db9e-c147",
+                        "type": "selectionEntry"
+                      },
+                      {
+                        "name": "Proteus Pattern Storm Shield",
+                        "id": "e241-ee4b-1e2c-127e",
+                        "hidden": false,
+                        "import": true,
+                        "sortIndex": 2,
+                        "targetId": "ff9a-9e63-cf28-5d51",
                         "type": "selectionEntry",
-                        "constraints": [{"id": "ba43-6944-421c-9af4", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
                         "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 10}]
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "be1a-89da-137a-27ac",
+                        "type": "set",
+                        "value": 0,
+                        "conditions": [{"childId": "6754-24dd-5be0-26ff", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "equalTo", "value": 1}]
+                      },
+                      {
+                        "field": "d6d1-9171-96c2-60b6",
+                        "type": "set",
+                        "value": 0,
+                        "conditions": [{"childId": "6754-24dd-5be0-26ff", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "equalTo", "value": 1}]
                       }
                     ]
                   }
