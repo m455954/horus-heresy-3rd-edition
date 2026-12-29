@@ -418,6 +418,14 @@
             "targetId": "3fa2-78b1-637f-7fb2",
             "type": "selectionEntry",
             "entryLinks": [{"name": "Prime Benefits", "id": "0b1b-8203-1ae6-91ef", "hidden": false, "import": true, "targetId": "81e7-47c8-64f6-51bc", "type": "selectionEntryGroup"}]
+          },
+          {
+            "name": "High Command Detachment Choice",
+            "id": "9eb1-83b5-eec1-d052",
+            "hidden": false,
+            "import": true,
+            "targetId": "969e-8b5b-1410-cfc6",
+            "type": "selectionEntryGroup"
           }
         ],
         "infoLinks": [
@@ -484,15 +492,6 @@
                 "import": true,
                 "sortIndex": 6,
                 "targetId": "0962-7abe-0cdf-ea2d",
-                "type": "selectionEntryGroup"
-              },
-              {
-                "name": "High Command Detachment Choice",
-                "id": "9eb1-83b5-eec1-d052",
-                "hidden": false,
-                "import": true,
-                "sortIndex": 9,
-                "targetId": "969e-8b5b-1410-cfc6",
                 "type": "selectionEntryGroup"
               }
             ],
@@ -1448,6 +1447,14 @@
                     ]
                   }
                 ],
+                "modifiers": [
+                  {
+                    "field": "category",
+                    "type": "add",
+                    "value": "5a95-e564-96b2-8dc9",
+                    "conditions": [{"childId": "2c90-1d52-7075-59d3", "field": "selections", "includeChildSelections": true, "scope": "unit", "shared": true, "type": "atLeast", "value": 1}]
+                  }
+                ],
                 "profiles": [
                   {
                     "name": "Master-at-Arms",
@@ -2090,6 +2097,7 @@
                 "import": true,
                 "sortIndex": 5,
                 "type": "model",
+                "categoryLinks": [{"name": "Infantry Model Type", "id": "be55-8dc1-9183-8a40", "hidden": false, "primary": false, "targetId": "594d-fa82-13cb-a345"}],
                 "costs": [
                   {"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 17},
                   {"name": "Reaction Point(s)", "typeId": "c9ba-097e-c47f-ecc2", "value": 0},
@@ -2425,6 +2433,7 @@
                 "import": true,
                 "sortIndex": 6,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Infantry Model Type", "id": "1e03-b6b6-75e0-92e7", "hidden": false, "primary": false, "targetId": "594d-fa82-13cb-a345"}],
                 "costs": [
                   {"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 17},
                   {"name": "Reaction Point(s)", "typeId": "c9ba-097e-c47f-ecc2", "value": 0},
@@ -2749,6 +2758,7 @@
                 "import": true,
                 "sortIndex": 7,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Infantry Model Type", "id": "f76c-f6e2-763c-3fc4", "hidden": false, "primary": false, "targetId": "594d-fa82-13cb-a345"}],
                 "costs": [
                   {"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 37},
                   {"name": "Reaction Point(s)", "typeId": "c9ba-097e-c47f-ecc2", "value": 0},
