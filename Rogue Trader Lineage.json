@@ -2432,7 +2432,7 @@
                 "hidden": false,
                 "import": true,
                 "sortIndex": 6,
-                "type": "upgrade",
+                "type": "model",
                 "categoryLinks": [{"name": "Infantry Model Type", "id": "1e03-b6b6-75e0-92e7", "hidden": false, "primary": false, "targetId": "594d-fa82-13cb-a345"}],
                 "costs": [
                   {"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 17},
@@ -2757,7 +2757,7 @@
                 "hidden": false,
                 "import": true,
                 "sortIndex": 7,
-                "type": "upgrade",
+                "type": "model",
                 "categoryLinks": [{"name": "Infantry Model Type", "id": "f76c-f6e2-763c-3fc4", "hidden": false, "primary": false, "targetId": "594d-fa82-13cb-a345"}],
                 "costs": [
                   {"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 37},
