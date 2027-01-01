@@ -104936,16 +104936,6 @@
                             ]
                           }
                         ]
-                      },
-                      {
-                        "name": "Power Weapon",
-                        "id": "6dc4-4827-6f2f-4790",
-                        "flatten": true,
-                        "hidden": false,
-                        "import": true,
-                        "sortIndex": 9,
-                        "targetId": "d23f-b4f0-0127-9394",
-                        "type": "selectionEntryGroup"
                       }
                     ],
                     "modifiers": [
